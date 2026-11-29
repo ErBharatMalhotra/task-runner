@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T09:39:40.164Z",
-  "count": 879,
+  "generatedAt": "2026-11-29T12:20:36.056Z",
+  "count": 892,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -211,6 +211,11 @@
       "name": "Amroha",
       "url": "https://bharatdn.com/city/amroha/",
       "population": 176253
+    },
+    "amroha-india": {
+      "name": "Amroha",
+      "url": "https://bharatdn.com/city/amroha-india/",
+      "population": 198471
     },
     "anand": {
       "name": "Anand",
@@ -727,6 +732,11 @@
       "url": "https://bharatdn.com/city/bhiwani/",
       "population": 196057
     },
+    "bhiwani-india": {
+      "name": "Bhiwani",
+      "url": "https://bharatdn.com/city/bhiwani-india/",
+      "population": 197662
+    },
     "bhopal": {
       "name": "Bhopal",
       "url": "https://bharatdn.com/city/bhopal/",
@@ -871,6 +881,11 @@
       "name": "Buxar",
       "url": "https://bharatdn.com/city/buxar/",
       "population": 102861
+    },
+    "chakradharpur-india": {
+      "name": "Chakradharpur",
+      "url": "https://bharatdn.com/city/chakradharpur-india/",
+      "population": 197953
     },
     "chalisgaon": {
       "name": "Chalisgaon",
@@ -1122,6 +1137,11 @@
       "url": "https://bharatdn.com/city/deoghar/",
       "population": 203123
     },
+    "deoghar-india": {
+      "name": "Deoghar",
+      "url": "https://bharatdn.com/city/deoghar-india/",
+      "population": 203116
+    },
     "deoli": {
       "name": "Deoli",
       "url": "https://bharatdn.com/city/deoli/",
@@ -1266,6 +1286,11 @@
       "name": "Eluru",
       "url": "https://bharatdn.com/city/eluru/",
       "population": 218020
+    },
+    "eluru-india": {
+      "name": "Eluru",
+      "url": "https://bharatdn.com/city/eluru-india/",
+      "population": 203780
     },
     "ernakulam": {
       "name": "Ernakulam",
@@ -1556,6 +1581,11 @@
       "name": "Haldia",
       "url": "https://bharatdn.com/city/haldia/",
       "population": 170695
+    },
+    "haldia-india": {
+      "name": "Haldia",
+      "url": "https://bharatdn.com/city/haldia-india/",
+      "population": 200827
     },
     "haldwani": {
       "name": "Haldwani",
@@ -2282,6 +2312,11 @@
       "url": "https://bharatdn.com/city/komarapalayam/",
       "population": 195071
     },
+    "konnagar": {
+      "name": "Konnagar",
+      "url": "https://bharatdn.com/city/konnagar/",
+      "population": 76082
+    },
     "koppal": {
       "name": "Koppal",
       "url": "https://bharatdn.com/city/koppal/",
@@ -2452,6 +2487,11 @@
       "url": "https://bharatdn.com/city/madanapalle/",
       "population": 180180
     },
+    "madhapar": {
+      "name": "Madhapar",
+      "url": "https://bharatdn.com/city/madhapar/",
+      "population": 32293
+    },
     "madhavaram": {
       "name": "Madhavaram",
       "url": "https://bharatdn.com/city/madhavaram/",
@@ -2536,6 +2576,11 @@
       "name": "Malda",
       "url": "https://bharatdn.com/city/malda/",
       "population": 170039
+    },
+    "malda-india": {
+      "name": "Malda",
+      "url": "https://bharatdn.com/city/malda-india/",
+      "population": 205521
     },
     "malegaon": {
       "name": "Malegaon",
@@ -2897,6 +2942,11 @@
       "url": "https://bharatdn.com/city/nandyal/",
       "population": 211424
     },
+    "nandyal-india": {
+      "name": "Nandyal",
+      "url": "https://bharatdn.com/city/nandyal-india/",
+      "population": 200516
+    },
     "nangloi-jat": {
       "name": "Nāngloi Jāt",
       "url": "https://bharatdn.com/city/nangloi-jat/",
@@ -3036,6 +3086,11 @@
       "name": "Ongole",
       "url": "https://bharatdn.com/city/ongole/",
       "population": 208344
+    },
+    "ongole-india": {
+      "name": "Ongole",
+      "url": "https://bharatdn.com/city/ongole-india/",
+      "population": 204746
     },
     "ooty": {
       "name": "Ooty",
@@ -3301,6 +3356,11 @@
       "name": "Puri",
       "url": "https://bharatdn.com/city/puri/",
       "population": 157613
+    },
+    "puri-india": {
+      "name": "Puri",
+      "url": "https://bharatdn.com/city/puri-india/",
+      "population": 201026
     },
     "purnia": {
       "name": "Purnia",
@@ -3601,6 +3661,11 @@
       "name": "Sambhal",
       "url": "https://bharatdn.com/city/sambhal-india/",
       "population": 220813
+    },
+    "sangamner": {
+      "name": "Sangamner",
+      "url": "https://bharatdn.com/city/sangamner/",
+      "population": 67309
     },
     "sangli": {
       "name": "Sangli",

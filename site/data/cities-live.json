@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-29T09:39:39.917Z",
-  "count": 879,
-  "shown": 879,
+  "generatedAt": "2026-11-29T12:20:35.784Z",
+  "count": 892,
+  "shown": 892,
   "latest": {
-    "slug": "jaora",
-    "name": "Jaora",
-    "lat": 23.63783,
-    "lon": 75.12711,
-    "at": "2026-11-28T12:07:22.345Z"
+    "slug": "konnagar",
+    "name": "Konnagar",
+    "lat": 22.70508,
+    "lon": 88.34446,
+    "at": "2026-11-29T12:20:35.445Z"
   },
   "cities": [
     {
@@ -4281,6 +4281,26 @@
       "releasedAt": "2026-11-28T12:07:22.058Z"
     },
     {
+      "slug": "malda-india",
+      "name": "Malda",
+      "state": "India",
+      "lat": 25.004444444,
+      "lon": 88.145833333,
+      "pop": 205521,
+      "tier": 2,
+      "releasedAt": "2026-11-29T12:20:34.720Z"
+    },
+    {
+      "slug": "ongole-india",
+      "name": "Ongole",
+      "state": "India",
+      "lat": 15.5,
+      "lon": 80.05,
+      "pop": 204746,
+      "tier": 2,
+      "releasedAt": "2026-11-29T12:20:34.776Z"
+    },
+    {
       "slug": "secunderabad",
       "name": "Secunderabad",
       "state": "Telangana",
@@ -4289,6 +4309,16 @@
       "pop": 204182,
       "tier": 2,
       "releasedAt": "2026-09-30T05:47:31.632Z"
+    },
+    {
+      "slug": "eluru-india",
+      "name": "Eluru",
+      "state": "Andhra Pradesh",
+      "lat": 16.711666666,
+      "lon": 81.103055555,
+      "pop": 203780,
+      "tier": 2,
+      "releasedAt": "2026-11-29T12:20:34.835Z"
     },
     {
       "slug": "deoghar",
@@ -4301,6 +4331,16 @@
       "releasedAt": "2026-10-11T10:13:23.009Z"
     },
     {
+      "slug": "deoghar-india",
+      "name": "Deoghar",
+      "state": "Jharkhand",
+      "lat": 24.48,
+      "lon": 86.7,
+      "pop": 203116,
+      "tier": 2,
+      "releasedAt": "2026-11-29T12:20:34.894Z"
+    },
+    {
       "slug": "chapra",
       "name": "Chāpra",
       "state": "Bihar",
@@ -4311,6 +4351,26 @@
       "releasedAt": "2026-11-04T11:22:03.099Z"
     },
     {
+      "slug": "puri-india",
+      "name": "Puri",
+      "state": "Odisha",
+      "lat": 19.8,
+      "lon": 85.816666666,
+      "pop": 201026,
+      "tier": 2,
+      "releasedAt": "2026-11-29T12:20:34.949Z"
+    },
+    {
+      "slug": "haldia-india",
+      "name": "Haldia",
+      "state": "India",
+      "lat": 22.06046,
+      "lon": 88.10975,
+      "pop": 200827,
+      "tier": 2,
+      "releasedAt": "2026-11-29T12:20:35.007Z"
+    },
+    {
       "slug": "khandwa",
       "name": "Khandwa",
       "state": "Madhya Pradesh",
@@ -4319,6 +4379,16 @@
       "pop": 200738,
       "tier": 2,
       "releasedAt": "2026-10-04T14:13:01.722Z"
+    },
+    {
+      "slug": "nandyal-india",
+      "name": "Nandyal",
+      "state": "India",
+      "lat": 15.48,
+      "lon": 78.48,
+      "pop": 200516,
+      "tier": 2,
+      "releasedAt": "2026-11-29T12:20:35.066Z"
     },
     {
       "slug": "morena",
@@ -4349,6 +4419,36 @@
       "pop": 198612,
       "tier": 2,
       "releasedAt": "2026-10-07T10:28:43.720Z"
+    },
+    {
+      "slug": "amroha-india",
+      "name": "Amroha",
+      "state": "Uttar Pradesh",
+      "lat": 28.9044,
+      "lon": 78.4675,
+      "pop": 198471,
+      "tier": 2,
+      "releasedAt": "2026-11-29T12:20:35.126Z"
+    },
+    {
+      "slug": "chakradharpur-india",
+      "name": "Chakradharpur",
+      "state": "Jharkhand",
+      "lat": 22.7,
+      "lon": 85.63,
+      "pop": 197953,
+      "tier": 2,
+      "releasedAt": "2026-11-29T12:20:35.182Z"
+    },
+    {
+      "slug": "bhiwani-india",
+      "name": "Bhiwani",
+      "state": "India",
+      "lat": 28.793055555,
+      "lon": 76.139722222,
+      "pop": 197662,
+      "tier": 2,
+      "releasedAt": "2026-11-29T12:20:35.240Z"
     },
     {
       "slug": "bhind",
@@ -7611,6 +7711,16 @@
       "releasedAt": "2026-10-15T08:30:02.413Z"
     },
     {
+      "slug": "konnagar",
+      "name": "Konnagar",
+      "state": "West Bengal",
+      "lat": 22.70508,
+      "lon": 88.34446,
+      "pop": 76082,
+      "tier": 3,
+      "releasedAt": "2026-11-29T12:20:35.445Z"
+    },
+    {
       "slug": "bodinayakkanur",
       "name": "Bodinayakkanur",
       "state": "Tamil Nadu",
@@ -7879,6 +7989,16 @@
       "pop": 67322,
       "tier": 3,
       "releasedAt": "2026-11-20T11:59:22.242Z"
+    },
+    {
+      "slug": "sangamner",
+      "name": "Sangamner",
+      "state": "Maharashtra",
+      "lat": 19.56784,
+      "lon": 74.21154,
+      "pop": 67309,
+      "tier": 3,
+      "releasedAt": "2026-11-29T12:20:35.331Z"
     },
     {
       "slug": "mannargudi",
@@ -8449,6 +8569,16 @@
       "pop": 32442,
       "tier": 3,
       "releasedAt": "2026-10-18T08:13:11.094Z"
+    },
+    {
+      "slug": "madhapar",
+      "name": "Madhapar",
+      "state": "Gujarat",
+      "lat": 23.23756,
+      "lon": 69.69946,
+      "pop": 32293,
+      "tier": 3,
+      "releasedAt": "2026-11-29T12:20:35.388Z"
     },
     {
       "slug": "bhatkal",
