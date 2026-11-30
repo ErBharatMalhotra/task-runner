@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T10:17:38.767Z",
-  "cityGuides": 892,
+  "generatedAt": "2026-11-30T14:10:31.229Z",
+  "cityGuides": 905,
   "stateHubs": 33,
   "hubs": [
     {
@@ -132,8 +132,12 @@
   ],
   "activity": [
     {
-      "at": "2026-11-30T10:17:38.730Z",
+      "at": "2026-11-30T14:10:31.188Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
+    },
+    {
+      "at": "2026-11-30T00:00:00.000Z",
+      "title": "13 city guides published — virajpet, pasighat, boisar +10 more"
     },
     {
       "at": "2026-11-29T00:00:00.000Z",
@@ -150,24 +154,20 @@
     {
       "at": "2026-11-26T00:00:00.000Z",
       "title": "13 city guides published — aymanam, phalodi, bolpur +10 more"
-    },
-    {
-      "at": "2026-11-25T00:00:00.000Z",
-      "title": "13 city guides published — angul, baraut, amalner +10 more"
     }
   ],
   "digest": [
     {
       "tag": "Network",
       "tone": "red",
-      "title": "13 new city guides — Konnagar, Madhapar, Sangamner +10 more",
+      "title": "13 new city guides — Virajpet, Pasighat, Boisar +10 more",
       "desc": "91 published in the last 7 days, each live-verified.",
-      "time": "yesterday"
+      "time": "today"
     },
     {
       "tag": "Coverage",
       "tone": "blue",
-      "title": "892 city guides · 33 state hubs live",
+      "title": "905 city guides · 33 state hubs live",
       "desc": "18 portals on one backbone — news, jobs, exam prep, tools and coaching.",
       "time": "daily"
     },

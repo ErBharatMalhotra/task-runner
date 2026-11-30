@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T10:17:38.590Z",
-  "count": 892,
+  "generatedAt": "2026-11-30T14:10:31.032Z",
+  "count": 905,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -20,6 +20,11 @@
     "adoni": {
       "name": "Adoni",
       "url": "https://bharatdn.com/city/adoni/",
+      "population": 184625
+    },
+    "adoni-india": {
+      "name": "Adoni",
+      "url": "https://bharatdn.com/city/adoni-india/",
       "population": 184625
     },
     "agar": {
@@ -160,6 +165,11 @@
     "ambala": {
       "name": "Ambāla",
       "url": "https://bharatdn.com/city/ambala/",
+      "population": 195153
+    },
+    "ambala-india": {
+      "name": "Ambala",
+      "url": "https://bharatdn.com/city/ambala-india/",
       "population": 195153
     },
     "ambala-sadar": {
@@ -366,6 +376,11 @@
       "name": "Bahraich",
       "url": "https://bharatdn.com/city/bahraich/",
       "population": 182218
+    },
+    "bahraich-india": {
+      "name": "Bahraich",
+      "url": "https://bharatdn.com/city/bahraich-india/",
+      "population": 186223
     },
     "baidyabati": {
       "name": "Baidyabati",
@@ -587,6 +602,11 @@
       "url": "https://bharatdn.com/city/bengaluru-india/",
       "population": 12327000
     },
+    "berhampore": {
+      "name": "Berhampore",
+      "url": "https://bharatdn.com/city/berhampore/",
+      "population": 195223
+    },
     "bettiah": {
       "name": "Bettiah",
       "url": "https://bharatdn.com/city/bettiah/",
@@ -762,6 +782,11 @@
       "url": "https://bharatdn.com/city/bhuj/",
       "population": 148834
     },
+    "bhuj-india": {
+      "name": "Bhuj",
+      "url": "https://bharatdn.com/city/bhuj-india/",
+      "population": 188236
+    },
     "bhusawal": {
       "name": "Bhusawal",
       "url": "https://bharatdn.com/city/bhusawal/",
@@ -816,6 +841,11 @@
       "name": "Bodinayakkanur",
       "url": "https://bharatdn.com/city/bodinayakkanur/",
       "population": 75680
+    },
+    "boisar": {
+      "name": "Boisar",
+      "url": "https://bharatdn.com/city/boisar/",
+      "population": 36151
     },
     "bokaro": {
       "name": "Bokaro",
@@ -971,6 +1001,11 @@
       "name": "Chhindwāra",
       "url": "https://bharatdn.com/city/chhindwara/",
       "population": 175052
+    },
+    "chhindwara-india": {
+      "name": "Chhindwara",
+      "url": "https://bharatdn.com/city/chhindwara-india/",
+      "population": 190008
     },
     "chidambaram": {
       "name": "Chidambaram",
@@ -2197,6 +2232,11 @@
       "url": "https://bharatdn.com/city/khammam/",
       "population": 196283
     },
+    "khammam-india": {
+      "name": "Khammam",
+      "url": "https://bharatdn.com/city/khammam-india/",
+      "population": 196283
+    },
     "khandwa": {
       "name": "Khandwa",
       "url": "https://bharatdn.com/city/khandwa/",
@@ -2507,6 +2547,11 @@
       "url": "https://bharatdn.com/city/madhyamgram/",
       "population": 161126
     },
+    "madhyamgram-india": {
+      "name": "Madhyamgram",
+      "url": "https://bharatdn.com/city/madhyamgram-india/",
+      "population": 196127
+    },
     "madikeri": {
       "name": "Madikeri",
       "url": "https://bharatdn.com/city/madikeri/",
@@ -2521,6 +2566,11 @@
       "name": "Madurai",
       "url": "https://bharatdn.com/city/madurai-india/",
       "population": 1561129
+    },
+    "mahabubnagar": {
+      "name": "Mahabubnagar",
+      "url": "https://bharatdn.com/city/mahabubnagar/",
+      "population": 190400
     },
     "mahasi": {
       "name": "Mahasi",
@@ -2691,6 +2741,11 @@
       "name": "Meerut",
       "url": "https://bharatdn.com/city/meerut-india/",
       "population": 1571434
+    },
+    "mehsana": {
+      "name": "Mehsana",
+      "url": "https://bharatdn.com/city/mehsana/",
+      "population": 184991
     },
     "mhow": {
       "name": "Mhow",
@@ -3201,6 +3256,11 @@
       "name": "Parbhani",
       "url": "https://bharatdn.com/city/parbhani/",
       "population": 307170
+    },
+    "pasighat": {
+      "name": "Pasighat",
+      "url": "https://bharatdn.com/city/pasighat/",
+      "population": 25581
     },
     "patan": {
       "name": "Pātan",
@@ -4386,6 +4446,11 @@
       "name": "Vijayawada",
       "url": "https://bharatdn.com/city/vijayawada-india/",
       "population": 1048240
+    },
+    "virajpet": {
+      "name": "Virajpet",
+      "url": "https://bharatdn.com/city/virajpet/",
+      "population": 17246
     },
     "virar": {
       "name": "Virār",
