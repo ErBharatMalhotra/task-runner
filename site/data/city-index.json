@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T17:53:14.786Z",
-  "count": 905,
+  "generatedAt": "2026-12-01T21:46:25.831Z",
+  "count": 918,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -16,6 +16,11 @@
       "name": "Adilabad",
       "url": "https://bharatdn.com/city/adilabad/",
       "population": 118526
+    },
+    "adityapur": {
+      "name": "Adityapur",
+      "url": "https://bharatdn.com/city/adityapur/",
+      "population": 174355
     },
     "adoni": {
       "name": "Adoni",
@@ -111,6 +116,11 @@
       "name": "Alappuzha",
       "url": "https://bharatdn.com/city/alappuzha/",
       "population": 240991
+    },
+    "alappuzha-municipality": {
+      "name": "Alappuzha Municipality",
+      "url": "https://bharatdn.com/city/alappuzha-municipality/",
+      "population": 177079
     },
     "alibag": {
       "name": "Alibag",
@@ -546,6 +556,11 @@
       "name": "Batāla",
       "url": "https://bharatdn.com/city/batala/",
       "population": 158621
+    },
+    "batala-india": {
+      "name": "Batala",
+      "url": "https://bharatdn.com/city/batala-india/",
+      "population": 183314
     },
     "bathinda": {
       "name": "Bathinda",
@@ -1076,6 +1091,11 @@
       "name": "Cuddalore",
       "url": "https://bharatdn.com/city/cuddalore/",
       "population": 173636
+    },
+    "cuddalore-india": {
+      "name": "Cuddalore",
+      "url": "https://bharatdn.com/city/cuddalore-india/",
+      "population": 173676
     },
     "cuttack": {
       "name": "Cuttack",
@@ -1672,6 +1692,11 @@
       "url": "https://bharatdn.com/city/hassan/",
       "population": 155006
     },
+    "hastsal": {
+      "name": "Hastsal",
+      "url": "https://bharatdn.com/city/hastsal/",
+      "population": 176877
+    },
     "hathras": {
       "name": "Hāthras",
       "url": "https://bharatdn.com/city/hathras/",
@@ -1751,6 +1776,11 @@
       "name": "Hugli",
       "url": "https://bharatdn.com/city/hugli/",
       "population": 177005
+    },
+    "hugli-chuchura": {
+      "name": "Hugli-Chuchura",
+      "url": "https://bharatdn.com/city/hugli-chuchura/",
+      "population": 179931
     },
     "hyderabad": {
       "name": "Hyderabad",
@@ -1936,6 +1966,11 @@
       "name": "Jaunpur",
       "url": "https://bharatdn.com/city/jaunpur/",
       "population": 169572
+    },
+    "jaunpur-india": {
+      "name": "Jaunpur",
+      "url": "https://bharatdn.com/city/jaunpur-india/",
+      "population": 180362
     },
     "jaura-madhya-pradesh": {
       "name": "Jaura, Madhya Pradesh",
@@ -2527,6 +2562,11 @@
       "url": "https://bharatdn.com/city/madanapalle/",
       "population": 180180
     },
+    "madanapalle-india": {
+      "name": "Madanapalle",
+      "url": "https://bharatdn.com/city/madanapalle-india/",
+      "population": 180180
+    },
     "madhapar": {
       "name": "Madhapar",
       "url": "https://bharatdn.com/city/madhapar/",
@@ -2861,6 +2901,11 @@
       "name": "Munnar",
       "url": "https://bharatdn.com/city/munnar/",
       "population": 68000
+    },
+    "muradnagar": {
+      "name": "Muradnagar",
+      "url": "https://bharatdn.com/city/muradnagar/",
+      "population": 89482
     },
     "murwara": {
       "name": "Murwāra",
@@ -3467,6 +3512,11 @@
       "url": "https://bharatdn.com/city/raiganj/",
       "population": 170252
     },
+    "raiganj-india": {
+      "name": "Raiganj",
+      "url": "https://bharatdn.com/city/raiganj-india/",
+      "population": 183612
+    },
     "raigarh": {
       "name": "Raigarh",
       "url": "https://bharatdn.com/city/raigarh/",
@@ -3652,6 +3702,11 @@
       "url": "https://bharatdn.com/city/robertsonpet/",
       "population": 162230
     },
+    "roha": {
+      "name": "Roha",
+      "url": "https://bharatdn.com/city/roha/",
+      "population": 90000
+    },
     "rohtak": {
       "name": "Rohtak",
       "url": "https://bharatdn.com/city/rohtak/",
@@ -3802,6 +3857,11 @@
       "url": "https://bharatdn.com/city/serampore/",
       "population": 226317
     },
+    "serampore-india": {
+      "name": "Serampore",
+      "url": "https://bharatdn.com/city/serampore-india/",
+      "population": 181842
+    },
     "serilingampalle": {
       "name": "Serilingampalle",
       "url": "https://bharatdn.com/city/serilingampalle/",
@@ -3861,6 +3921,11 @@
       "name": "Shirdi",
       "url": "https://bharatdn.com/city/shirdi/",
       "population": 36004
+    },
+    "shirpur": {
+      "name": "Shirpur",
+      "url": "https://bharatdn.com/city/shirpur/",
+      "population": 76905
     },
     "shirur": {
       "name": "Shirur",

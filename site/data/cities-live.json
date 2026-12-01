@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-01T17:53:14.468Z",
-  "count": 905,
-  "shown": 905,
+  "generatedAt": "2026-12-01T21:46:25.548Z",
+  "count": 918,
+  "shown": 918,
   "latest": {
-    "slug": "virajpet",
-    "name": "Virajpet",
-    "lat": 12.19644,
-    "lon": 75.80512,
-    "at": "2026-11-30T14:10:30.067Z"
+    "slug": "shirpur",
+    "name": "Shirpur",
+    "lat": 21.34821,
+    "lon": 74.88035,
+    "at": "2026-12-01T21:46:25.219Z"
   },
   "cities": [
     {
@@ -4721,6 +4721,26 @@
       "releasedAt": "2026-11-05T11:20:07.818Z"
     },
     {
+      "slug": "raiganj-india",
+      "name": "Raiganj",
+      "state": "India",
+      "lat": 25.616666666,
+      "lon": 88.116666666,
+      "pop": 183612,
+      "tier": 2,
+      "releasedAt": "2026-12-01T21:46:24.538Z"
+    },
+    {
+      "slug": "batala-india",
+      "name": "Batala",
+      "state": "Punjab",
+      "lat": 31.8186,
+      "lon": 75.2028,
+      "pop": 183314,
+      "tier": 2,
+      "releasedAt": "2026-12-01T21:46:24.592Z"
+    },
+    {
       "slug": "sirsa",
       "name": "Sirsa",
       "state": "Haryana",
@@ -4759,6 +4779,16 @@
       "pop": 181851,
       "tier": 2,
       "releasedAt": "2026-10-10T10:03:10.288Z"
+    },
+    {
+      "slug": "serampore-india",
+      "name": "Serampore",
+      "state": "West Bengal",
+      "lat": 22.75,
+      "lon": 88.34,
+      "pop": 181842,
+      "tier": 2,
+      "releasedAt": "2026-12-01T21:46:24.645Z"
     },
     {
       "slug": "sultan-pur-majra",
@@ -4801,6 +4831,16 @@
       "releasedAt": "2026-10-22T08:49:08.253Z"
     },
     {
+      "slug": "jaunpur-india",
+      "name": "Jaunpur",
+      "state": "Uttar Pradesh",
+      "lat": 25.753611111,
+      "lon": 82.686944444,
+      "pop": 180362,
+      "tier": 2,
+      "releasedAt": "2026-12-01T21:46:24.698Z"
+    },
+    {
       "slug": "shahuwadi",
       "name": "Shahuwadi",
       "state": "Maharashtra",
@@ -4821,6 +4861,16 @@
       "releasedAt": "2026-10-08T10:49:33.125Z"
     },
     {
+      "slug": "madanapalle-india",
+      "name": "Madanapalle",
+      "state": "India",
+      "lat": 13.55,
+      "lon": 78.5,
+      "pop": 180180,
+      "tier": 2,
+      "releasedAt": "2026-12-01T21:46:24.752Z"
+    },
+    {
       "slug": "shivpuri",
       "name": "Shivpuri",
       "state": "Madhya Pradesh",
@@ -4829,6 +4879,16 @@
       "pop": 179977,
       "tier": 2,
       "releasedAt": "2026-10-13T10:53:23.461Z"
+    },
+    {
+      "slug": "hugli-chuchura",
+      "name": "Hugli-Chuchura",
+      "state": "India",
+      "lat": 22.908888888,
+      "lon": 88.396666666,
+      "pop": 179931,
+      "tier": 2,
+      "releasedAt": "2026-12-01T21:46:24.806Z"
     },
     {
       "slug": "surendranagar",
@@ -4871,6 +4931,16 @@
       "releasedAt": "2026-11-05T11:20:07.895Z"
     },
     {
+      "slug": "alappuzha-municipality",
+      "name": "Alappuzha Municipality",
+      "state": "India",
+      "lat": 9.4941255,
+      "lon": 76.343911,
+      "pop": 177079,
+      "tier": 2,
+      "releasedAt": "2026-12-01T21:46:24.860Z"
+    },
+    {
       "slug": "hugli",
       "name": "Hugli",
       "state": "West Bengal",
@@ -4889,6 +4959,16 @@
       "pop": 176877,
       "tier": 2,
       "releasedAt": "2026-11-05T11:20:07.973Z"
+    },
+    {
+      "slug": "hastsal",
+      "name": "Hastsal",
+      "state": "India",
+      "lat": 28.634,
+      "lon": 77.053,
+      "pop": 176877,
+      "tier": 2,
+      "releasedAt": "2026-12-01T21:46:24.917Z"
     },
     {
       "slug": "amroha",
@@ -4931,6 +5011,16 @@
       "releasedAt": "2026-11-05T11:20:08.124Z"
     },
     {
+      "slug": "adityapur",
+      "name": "Adityapur",
+      "state": "Jharkhand",
+      "lat": 22.7808,
+      "lon": 86.1522,
+      "pop": 174355,
+      "tier": 2,
+      "releasedAt": "2026-12-01T21:46:24.971Z"
+    },
+    {
       "slug": "pathankot",
       "name": "Pathankot",
       "state": "Punjab",
@@ -4949,6 +5039,16 @@
       "pop": 174226,
       "tier": 2,
       "releasedAt": "2026-10-16T08:23:37.041Z"
+    },
+    {
+      "slug": "cuddalore-india",
+      "name": "Cuddalore",
+      "state": "Tamil Nadu",
+      "lat": 11.75,
+      "lon": 79.75,
+      "pop": 173676,
+      "tier": 2,
+      "releasedAt": "2026-12-01T21:46:25.025Z"
     },
     {
       "slug": "cuddalore",
@@ -7481,6 +7581,16 @@
       "releasedAt": "2026-10-11T13:50:45.826Z"
     },
     {
+      "slug": "roha",
+      "name": "Roha",
+      "state": "Maharashtra",
+      "lat": 18.43687,
+      "lon": 73.11964,
+      "pop": 90000,
+      "tier": 3,
+      "releasedAt": "2026-12-01T21:46:25.112Z"
+    },
+    {
       "slug": "mancherial",
       "name": "Mancherial",
       "state": "Telangana",
@@ -7489,6 +7599,16 @@
       "pop": 89935,
       "tier": 3,
       "releasedAt": "2026-11-01T10:42:47.885Z"
+    },
+    {
+      "slug": "muradnagar",
+      "name": "Muradnagar",
+      "state": "Uttar Pradesh",
+      "lat": 28.78069,
+      "lon": 77.49865,
+      "pop": 89482,
+      "tier": 3,
+      "releasedAt": "2026-12-01T21:46:25.166Z"
     },
     {
       "slug": "ankleshwar",
@@ -7769,6 +7889,16 @@
       "pop": 77139,
       "tier": 3,
       "releasedAt": "2026-10-11T10:13:23.279Z"
+    },
+    {
+      "slug": "shirpur",
+      "name": "Shirpur",
+      "state": "Maharashtra",
+      "lat": 21.34821,
+      "lon": 74.88035,
+      "pop": 76905,
+      "tier": 3,
+      "releasedAt": "2026-12-01T21:46:25.219Z"
     },
     {
       "slug": "kannauj",
