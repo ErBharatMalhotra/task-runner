@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T23:07:31.865Z",
-  "count": 918,
+  "generatedAt": "2026-12-03T02:52:41.072Z",
+  "count": 931,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -812,6 +812,11 @@
       "url": "https://bharatdn.com/city/bidar/",
       "population": 216020
     },
+    "bidar-india": {
+      "name": "Bidar",
+      "url": "https://bharatdn.com/city/bidar-india/",
+      "population": 172298
+    },
     "bidhannagar": {
       "name": "Bidhannagar",
       "url": "https://bharatdn.com/city/bidhannagar/",
@@ -942,6 +947,11 @@
       "url": "https://bharatdn.com/city/chandannagar/",
       "population": 180623
     },
+    "chandannagar-india": {
+      "name": "Chandannagar",
+      "url": "https://bharatdn.com/city/chandannagar-india/",
+      "population": 166867
+    },
     "chanderi": {
       "name": "Chanderi",
       "url": "https://bharatdn.com/city/chanderi/",
@@ -1036,6 +1046,11 @@
       "name": "Chilakalūrupet",
       "url": "https://bharatdn.com/city/chilakalurupet/",
       "population": 101398
+    },
+    "chirala-india": {
+      "name": "Chirala",
+      "url": "https://bharatdn.com/city/chirala-india/",
+      "population": 172826
     },
     "chirmiri": {
       "name": "Chirmiri",
@@ -1181,6 +1196,11 @@
       "name": "Delhi Cantonment",
       "url": "https://bharatdn.com/city/delhi-cantonment/",
       "population": 110351
+    },
+    "deo-town": {
+      "name": "Deo Town",
+      "url": "https://bharatdn.com/city/deo-town/",
+      "population": 173216
     },
     "deoband": {
       "name": "Deoband",
@@ -1372,6 +1392,11 @@
       "url": "https://bharatdn.com/city/faizabad/",
       "population": 153047
     },
+    "faizabad-india": {
+      "name": "Faizabad",
+      "url": "https://bharatdn.com/city/faizabad-india/",
+      "population": 165228
+    },
     "faridabad": {
       "name": "Faridabad",
       "url": "https://bharatdn.com/city/faridabad/",
@@ -1430,6 +1455,11 @@
     "gadag-betageri": {
       "name": "Gadag-Betageri",
       "url": "https://bharatdn.com/city/gadag-betageri/",
+      "population": 172813
+    },
+    "gadag-betageri-india": {
+      "name": "Gadag-Betageri",
+      "url": "https://bharatdn.com/city/gadag-betageri-india/",
       "population": 172813
     },
     "gajuwaka": {
@@ -1726,6 +1756,11 @@
       "name": "Hinganghāt",
       "url": "https://bharatdn.com/city/hinganghat/",
       "population": 101805
+    },
+    "hingoli": {
+      "name": "Hingoli",
+      "url": "https://bharatdn.com/city/hingoli/",
+      "population": 85103
     },
     "hisar": {
       "name": "Hisar",
@@ -2557,6 +2592,11 @@
       "url": "https://bharatdn.com/city/machilipatnam/",
       "population": 192827
     },
+    "machilipatnam-india": {
+      "name": "Machilipatnam",
+      "url": "https://bharatdn.com/city/machilipatnam-india/",
+      "population": 169892
+    },
     "madanapalle": {
       "name": "Madanapalle",
       "url": "https://bharatdn.com/city/madanapalle/",
@@ -2771,6 +2811,11 @@
       "name": "Medinīpur",
       "url": "https://bharatdn.com/city/medinipur/",
       "population": 153349
+    },
+    "medinipur-india": {
+      "name": "Medinipur",
+      "url": "https://bharatdn.com/city/medinipur-india/",
+      "population": 169264
     },
     "meerut": {
       "name": "Meerut",
@@ -4007,6 +4052,11 @@
       "url": "https://bharatdn.com/city/sitapur/",
       "population": 164435
     },
+    "sivaganga": {
+      "name": "Sivaganga",
+      "url": "https://bharatdn.com/city/sivaganga/",
+      "population": 42785
+    },
     "sivakasi": {
       "name": "Sivakasi",
       "url": "https://bharatdn.com/city/sivakasi/",
@@ -4307,6 +4357,11 @@
       "url": "https://bharatdn.com/city/tonk/",
       "population": 165294
     },
+    "tonk-india": {
+      "name": "Tonk",
+      "url": "https://bharatdn.com/city/tonk-india/",
+      "population": 165363
+    },
     "tumakuru": {
       "name": "Tumakuru",
       "url": "https://bharatdn.com/city/tumakuru/",
@@ -4351,6 +4406,11 @@
       "name": "Udupi",
       "url": "https://bharatdn.com/city/udupi/",
       "population": 165000
+    },
+    "udupi-india": {
+      "name": "Udupi",
+      "url": "https://bharatdn.com/city/udupi-india/",
+      "population": 165401
     },
     "ujjain": {
       "name": "Ujjain",
@@ -4561,6 +4621,11 @@
       "name": "Weir",
       "url": "https://bharatdn.com/city/weir/",
       "population": 19385
+    },
+    "yadgir": {
+      "name": "Yadgir",
+      "url": "https://bharatdn.com/city/yadgir/",
+      "population": 74294
     },
     "yamuna-nagar": {
       "name": "Yamuna Nagar",

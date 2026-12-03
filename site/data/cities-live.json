@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T23:07:31.470Z",
-  "count": 918,
-  "shown": 918,
+  "generatedAt": "2026-12-03T02:52:40.747Z",
+  "count": 931,
+  "shown": 931,
   "latest": {
-    "slug": "shirpur",
-    "name": "Shirpur",
-    "lat": 21.34821,
-    "lon": 74.88035,
-    "at": "2026-12-01T21:46:25.219Z"
+    "slug": "sivaganga",
+    "name": "Sivaganga",
+    "lat": 9.84701,
+    "lon": 78.48358,
+    "at": "2026-12-03T02:52:40.318Z"
   },
   "cities": [
     {
@@ -5061,6 +5061,26 @@
       "releasedAt": "2026-10-09T10:48:18.310Z"
     },
     {
+      "slug": "deo-town",
+      "name": "Deo Town",
+      "state": "India",
+      "lat": 24.656055555,
+      "lon": 84.435647222,
+      "pop": 173216,
+      "tier": 2,
+      "releasedAt": "2026-12-03T02:52:39.520Z"
+    },
+    {
+      "slug": "chirala-india",
+      "name": "Chirala",
+      "state": "Andhra Pradesh",
+      "lat": 15.82,
+      "lon": 80.35,
+      "pop": 172826,
+      "tier": 2,
+      "releasedAt": "2026-12-03T02:52:39.583Z"
+    },
+    {
       "slug": "gadag-betageri",
       "name": "Gadag-Betageri",
       "state": "Karnataka",
@@ -5071,6 +5091,16 @@
       "releasedAt": "2026-10-16T08:23:37.115Z"
     },
     {
+      "slug": "gadag-betageri-india",
+      "name": "Gadag-Betageri",
+      "state": "Karnataka",
+      "lat": 15.416666666,
+      "lon": 75.616666666,
+      "pop": 172813,
+      "tier": 2,
+      "releasedAt": "2026-12-03T02:52:39.645Z"
+    },
+    {
       "slug": "gadag",
       "name": "Gadag",
       "state": "Karnataka",
@@ -5079,6 +5109,16 @@
       "pop": 172612,
       "tier": 2,
       "releasedAt": "2026-10-22T08:49:08.040Z"
+    },
+    {
+      "slug": "bidar-india",
+      "name": "Bidar",
+      "state": "Karnataka",
+      "lat": 17.9,
+      "lon": 77.55,
+      "pop": 172298,
+      "tier": 2,
+      "releasedAt": "2026-12-03T02:52:39.710Z"
     },
     {
       "slug": "shimla",
@@ -5151,6 +5191,16 @@
       "releasedAt": "2026-10-25T08:37:40.694Z"
     },
     {
+      "slug": "machilipatnam-india",
+      "name": "Machilipatnam",
+      "state": "Andhra Pradesh",
+      "lat": 16.166666666,
+      "lon": 81.133333333,
+      "pop": 169892,
+      "tier": 2,
+      "releasedAt": "2026-12-03T02:52:39.774Z"
+    },
+    {
       "slug": "jaunpur",
       "name": "Jaunpur",
       "state": "Uttar Pradesh",
@@ -5159,6 +5209,16 @@
       "pop": 169572,
       "tier": 2,
       "releasedAt": "2026-10-26T09:14:28.494Z"
+    },
+    {
+      "slug": "medinipur-india",
+      "name": "Medinipur",
+      "state": "West Bengal",
+      "lat": 22.433333333,
+      "lon": 87.333333333,
+      "pop": 169264,
+      "tier": 2,
+      "releasedAt": "2026-12-03T02:52:39.836Z"
     },
     {
       "slug": "deoli",
@@ -5211,6 +5271,16 @@
       "releasedAt": "2026-10-05T10:44:21.373Z"
     },
     {
+      "slug": "chandannagar-india",
+      "name": "Chandannagar",
+      "state": "West Bengal",
+      "lat": 22.8670577,
+      "lon": 88.3674112,
+      "pop": 166867,
+      "tier": 2,
+      "releasedAt": "2026-12-03T02:52:39.899Z"
+    },
+    {
       "slug": "mohali",
       "name": "Mohali",
       "state": "Punjab",
@@ -5231,6 +5301,26 @@
       "releasedAt": "2026-10-26T09:14:29.196Z"
     },
     {
+      "slug": "udupi-india",
+      "name": "Udupi",
+      "state": "Karnataka",
+      "lat": 13.332222222,
+      "lon": 74.746111111,
+      "pop": 165401,
+      "tier": 2,
+      "releasedAt": "2026-12-03T02:52:39.964Z"
+    },
+    {
+      "slug": "tonk-india",
+      "name": "Tonk",
+      "state": "India",
+      "lat": 26.166666666,
+      "lon": 75.783333333,
+      "pop": 165363,
+      "tier": 2,
+      "releasedAt": "2026-12-03T02:52:40.027Z"
+    },
+    {
       "slug": "tonk",
       "name": "Tonk",
       "state": "Rajasthan",
@@ -5239,6 +5329,16 @@
       "pop": 165294,
       "tier": 2,
       "releasedAt": "2026-10-24T08:19:30.679Z"
+    },
+    {
+      "slug": "faizabad-india",
+      "name": "Faizabad",
+      "state": "India",
+      "lat": 26.783333333,
+      "lon": 82.133333333,
+      "pop": 165228,
+      "tier": 2,
+      "releasedAt": "2026-12-03T02:52:40.090Z"
     },
     {
       "slug": "udupi",
@@ -7721,6 +7821,16 @@
       "releasedAt": "2026-11-08T10:39:43.067Z"
     },
     {
+      "slug": "hingoli",
+      "name": "Hingoli",
+      "state": "Maharashtra",
+      "lat": 19.71464,
+      "lon": 77.14238,
+      "pop": 85103,
+      "tier": 3,
+      "releasedAt": "2026-12-03T02:52:40.253Z"
+    },
+    {
       "slug": "jeypore",
       "name": "Jeypore",
       "state": "Odisha",
@@ -8009,6 +8119,16 @@
       "pop": 74496,
       "tier": 3,
       "releasedAt": "2026-11-23T13:26:55.442Z"
+    },
+    {
+      "slug": "yadgir",
+      "name": "Yadgir",
+      "state": "Karnataka",
+      "lat": 16.77007,
+      "lon": 77.13755,
+      "pop": 74294,
+      "tier": 3,
+      "releasedAt": "2026-12-03T02:52:40.187Z"
     },
     {
       "slug": "ambajogai",
@@ -8639,6 +8759,16 @@
       "pop": 43000,
       "tier": 3,
       "releasedAt": "2026-10-19T09:11:36.552Z"
+    },
+    {
+      "slug": "sivaganga",
+      "name": "Sivaganga",
+      "state": "Tamil Nadu",
+      "lat": 9.84701,
+      "lon": 78.48358,
+      "pop": 42785,
+      "tier": 3,
+      "releasedAt": "2026-12-03T02:52:40.318Z"
     },
     {
       "slug": "nainital",
