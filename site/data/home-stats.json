@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T02:22:10.695Z",
-  "cityGuides": 931,
+  "generatedAt": "2026-12-04T04:40:35.714Z",
+  "cityGuides": 944,
   "stateHubs": 33,
   "hubs": [
     {
@@ -132,8 +132,12 @@
   ],
   "activity": [
     {
-      "at": "2026-12-04T02:22:10.662Z",
+      "at": "2026-12-04T04:40:35.672Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
+    },
+    {
+      "at": "2026-12-04T00:00:00.000Z",
+      "title": "13 city guides published — tindivanam, shrirampur, tanuku +10 more"
     },
     {
       "at": "2026-12-03T00:00:00.000Z",
@@ -150,24 +154,20 @@
     {
       "at": "2026-11-29T00:00:00.000Z",
       "title": "13 city guides published — konnagar, madhapar, sangamner +10 more"
-    },
-    {
-      "at": "2026-11-28T00:00:00.000Z",
-      "title": "13 city guides published — jaora, arsikere, taliparamba +10 more"
     }
   ],
   "digest": [
     {
       "tag": "Network",
       "tone": "red",
-      "title": "13 new city guides — Sivaganga, Hingoli, Yadgir +10 more",
-      "desc": "78 published in the last 7 days, each live-verified.",
-      "time": "yesterday"
+      "title": "13 new city guides — Tindivanam, Shrirampur, Tanuku +10 more",
+      "desc": "91 published in the last 7 days, each live-verified.",
+      "time": "today"
     },
     {
       "tag": "Coverage",
       "tone": "blue",
-      "title": "931 city guides · 33 state hubs live",
+      "title": "944 city guides · 33 state hubs live",
       "desc": "18 portals on one backbone — news, jobs, exam prep, tools and coaching.",
       "time": "daily"
     },

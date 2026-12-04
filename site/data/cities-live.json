@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-04T02:22:10.231Z",
-  "count": 931,
-  "shown": 931,
+  "generatedAt": "2026-12-04T04:40:35.085Z",
+  "count": 944,
+  "shown": 944,
   "latest": {
-    "slug": "sivaganga",
-    "name": "Sivaganga",
-    "lat": 9.84701,
-    "lon": 78.48358,
-    "at": "2026-12-03T02:52:40.318Z"
+    "slug": "tindivanam",
+    "name": "Tindivanam",
+    "lat": 12.234,
+    "lon": 79.65551,
+    "at": "2026-12-04T04:40:34.516Z"
   },
   "cities": [
     {
@@ -5361,6 +5361,16 @@
       "releasedAt": "2026-10-08T10:49:33.247Z"
     },
     {
+      "slug": "tenali",
+      "name": "Tenali",
+      "state": "India",
+      "lat": 16.243,
+      "lon": 80.64,
+      "pop": 164937,
+      "tier": 2,
+      "releasedAt": "2026-12-04T04:40:33.540Z"
+    },
+    {
       "slug": "sitapur",
       "name": "Sītāpur",
       "state": "Uttar Pradesh",
@@ -5369,6 +5379,26 @@
       "pop": 164435,
       "tier": 2,
       "releasedAt": "2026-11-06T11:17:37.097Z"
+    },
+    {
+      "slug": "kanchipuram-india",
+      "name": "Kanchipuram",
+      "state": "India",
+      "lat": 12.830833333,
+      "lon": 79.707777777,
+      "pop": 164384,
+      "tier": 2,
+      "releasedAt": "2026-12-04T04:40:33.619Z"
+    },
+    {
+      "slug": "proddatur-india",
+      "name": "Proddatur",
+      "state": "India",
+      "lat": 14.73,
+      "lon": 78.55,
+      "pop": 163970,
+      "tier": 2,
+      "releasedAt": "2026-12-04T04:40:33.695Z"
     },
     {
       "slug": "bhadravati",
@@ -5401,6 +5431,16 @@
       "releasedAt": "2026-10-26T09:14:28.647Z"
     },
     {
+      "slug": "moga-india",
+      "name": "Moga",
+      "state": "Punjab",
+      "lat": 30.816666666,
+      "lon": 75.17,
+      "pop": 163397,
+      "tier": 2,
+      "releasedAt": "2026-12-04T04:40:33.772Z"
+    },
+    {
       "slug": "raj-nandgaon",
       "name": "Rāj-Nāndgaon",
       "state": "Chhattisgarh",
@@ -5419,6 +5459,16 @@
       "pop": 162230,
       "tier": 2,
       "releasedAt": "2026-10-21T08:47:11.177Z"
+    },
+    {
+      "slug": "godhra-india",
+      "name": "Godhra",
+      "state": "Gujarat",
+      "lat": 22.777222222,
+      "lon": 73.620277777,
+      "pop": 161925,
+      "tier": 2,
+      "releasedAt": "2026-12-04T04:40:33.850Z"
     },
     {
       "slug": "unnao",
@@ -5461,6 +5511,16 @@
       "releasedAt": "2026-10-11T13:27:57.701Z"
     },
     {
+      "slug": "chittoor-india",
+      "name": "Chittoor",
+      "state": "India",
+      "lat": 13.2,
+      "lon": 79.116666666,
+      "pop": 160722,
+      "tier": 2,
+      "releasedAt": "2026-12-04T04:40:33.927Z"
+    },
+    {
       "slug": "jamuria",
       "name": "Jamuria",
       "state": "West Bengal",
@@ -5469,6 +5529,16 @@
       "pop": 160242,
       "tier": 2,
       "releasedAt": "2026-10-23T08:44:51.883Z"
+    },
+    {
+      "slug": "uttarpara-kotrung",
+      "name": "Uttarpara Kotrung",
+      "state": "West Bengal",
+      "lat": 22.67,
+      "lon": 88.35,
+      "pop": 159147,
+      "tier": 2,
+      "releasedAt": "2026-12-04T04:40:34.007Z"
     },
     {
       "slug": "jaigaon",
@@ -5501,6 +5571,16 @@
       "releasedAt": "2026-10-15T08:30:01.494Z"
     },
     {
+      "slug": "bharuch-india",
+      "name": "Bharuch",
+      "state": "Gujarat",
+      "lat": 21.7,
+      "lon": 72.966666666,
+      "pop": 158253,
+      "tier": 2,
+      "releasedAt": "2026-12-04T04:40:34.086Z"
+    },
+    {
       "slug": "puri",
       "name": "Puri",
       "state": "Odisha",
@@ -5519,6 +5599,26 @@
       "pop": 156540,
       "tier": 2,
       "releasedAt": "2026-10-15T08:30:01.705Z"
+    },
+    {
+      "slug": "saharsa-india",
+      "name": "Saharsa",
+      "state": "Bihar",
+      "lat": 25.88,
+      "lon": 86.6,
+      "pop": 156540,
+      "tier": 2,
+      "releasedAt": "2026-12-04T04:40:34.166Z"
+    },
+    {
+      "slug": "vidisha-india",
+      "name": "Vidisha",
+      "state": "Madhya Pradesh",
+      "lat": 23.5239,
+      "lon": 77.8061,
+      "pop": 155959,
+      "tier": 2,
+      "releasedAt": "2026-12-04T04:40:34.244Z"
     },
     {
       "slug": "vidisha",
@@ -7741,6 +7841,16 @@
       "releasedAt": "2026-11-17T12:15:10.727Z"
     },
     {
+      "slug": "shrirampur",
+      "name": "Shrirampur",
+      "state": "Maharashtra",
+      "lat": 19.62201,
+      "lon": 74.65699,
+      "pop": 89282,
+      "tier": 3,
+      "releasedAt": "2026-12-04T04:40:34.441Z"
+    },
+    {
       "slug": "mahoba",
       "name": "Mahoba",
       "state": "Uttar Pradesh",
@@ -7981,6 +8091,16 @@
       "releasedAt": "2026-11-10T11:30:01.984Z"
     },
     {
+      "slug": "tanuku",
+      "name": "Tanuku",
+      "state": "Andhra Pradesh",
+      "lat": 16.75438,
+      "lon": 81.68143,
+      "pop": 77962,
+      "tier": 3,
+      "releasedAt": "2026-12-04T04:40:34.362Z"
+    },
+    {
       "slug": "gurdaspur",
       "name": "Gurdaspur",
       "state": "Punjab",
@@ -8169,6 +8289,16 @@
       "pop": 73365,
       "tier": 3,
       "releasedAt": "2026-09-26T11:53:44.672Z"
+    },
+    {
+      "slug": "tindivanam",
+      "name": "Tindivanam",
+      "state": "Tamil Nadu",
+      "lat": 12.234,
+      "lon": 79.65551,
+      "pop": 72796,
+      "tier": 3,
+      "releasedAt": "2026-12-04T04:40:34.516Z"
     },
     {
       "slug": "taliparamba",

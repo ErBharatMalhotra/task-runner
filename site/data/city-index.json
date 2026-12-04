@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T02:22:10.542Z",
-  "count": 931,
+  "generatedAt": "2026-12-04T04:40:35.519Z",
+  "count": 944,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -682,6 +682,11 @@
       "url": "https://bharatdn.com/city/bharuch/",
       "population": 169007
     },
+    "bharuch-india": {
+      "name": "Bharuch",
+      "url": "https://bharatdn.com/city/bharuch-india/",
+      "population": 158253
+    },
     "bhatkal": {
       "name": "Bhatkal",
       "url": "https://bharatdn.com/city/bhatkal/",
@@ -1065,6 +1070,11 @@
     "chittoor": {
       "name": "Chittoor",
       "url": "https://bharatdn.com/city/chittoor/",
+      "population": 160722
+    },
+    "chittoor-india": {
+      "name": "Chittoor",
+      "url": "https://bharatdn.com/city/chittoor-india/",
       "population": 160722
     },
     "chittorgarh": {
@@ -1541,6 +1551,11 @@
       "name": "Godhra",
       "url": "https://bharatdn.com/city/godhra/",
       "population": 143644
+    },
+    "godhra-india": {
+      "name": "Godhra",
+      "url": "https://bharatdn.com/city/godhra-india/",
+      "population": 161925
     },
     "gonda-city": {
       "name": "Gondā City",
@@ -2176,6 +2191,11 @@
       "name": "Kanchipuram",
       "url": "https://bharatdn.com/city/kanchipuram/",
       "population": 221715
+    },
+    "kanchipuram-india": {
+      "name": "Kanchipuram",
+      "url": "https://bharatdn.com/city/kanchipuram-india/",
+      "population": 164384
     },
     "kanchrapara": {
       "name": "Kanchrapara",
@@ -2867,6 +2887,11 @@
       "url": "https://bharatdn.com/city/moga/",
       "population": 163397
     },
+    "moga-india": {
+      "name": "Moga",
+      "url": "https://bharatdn.com/city/moga-india/",
+      "population": 163397
+    },
     "mohali": {
       "name": "Mohali",
       "url": "https://bharatdn.com/city/mohali/",
@@ -3477,6 +3502,11 @@
       "url": "https://bharatdn.com/city/proddatur/",
       "population": 177797
     },
+    "proddatur-india": {
+      "name": "Proddatur",
+      "url": "https://bharatdn.com/city/proddatur-india/",
+      "population": 163970
+    },
     "puducherry": {
       "name": "Puducherry",
       "url": "https://bharatdn.com/city/puducherry/",
@@ -3797,6 +3827,11 @@
       "url": "https://bharatdn.com/city/saharsa/",
       "population": 156540
     },
+    "saharsa-india": {
+      "name": "Saharsa",
+      "url": "https://bharatdn.com/city/saharsa-india/",
+      "population": 156540
+    },
     "salem": {
       "name": "Salem",
       "url": "https://bharatdn.com/city/salem/",
@@ -3986,6 +4021,11 @@
       "name": "Shivpuri",
       "url": "https://bharatdn.com/city/shivpuri/",
       "population": 179977
+    },
+    "shrirampur": {
+      "name": "Shrirampur",
+      "url": "https://bharatdn.com/city/shrirampur/",
+      "population": 89282
     },
     "shyamnagar": {
       "name": "Shyamnagar",
@@ -4192,6 +4232,16 @@
       "url": "https://bharatdn.com/city/tambaram/",
       "population": 174787
     },
+    "tanuku": {
+      "name": "Tanuku",
+      "url": "https://bharatdn.com/city/tanuku/",
+      "population": 77962
+    },
+    "tenali": {
+      "name": "Tenali",
+      "url": "https://bharatdn.com/city/tenali/",
+      "population": 164937
+    },
     "tezpur": {
       "name": "Tezpur",
       "url": "https://bharatdn.com/city/tezpur/",
@@ -4276,6 +4326,11 @@
       "name": "Thrissur Municipal Corporation",
       "url": "https://bharatdn.com/city/thrissur-municipal-corporation/",
       "population": 317474
+    },
+    "tindivanam": {
+      "name": "Tindivanam",
+      "url": "https://bharatdn.com/city/tindivanam/",
+      "population": 72796
     },
     "tinsukia": {
       "name": "Tinsukia",
@@ -4452,6 +4507,11 @@
       "url": "https://bharatdn.com/city/uppal-kalan/",
       "population": 118259
     },
+    "uttarpara-kotrung": {
+      "name": "Uttarpara Kotrung",
+      "url": "https://bharatdn.com/city/uttarpara-kotrung/",
+      "population": 159147
+    },
     "uzhavarkarai": {
       "name": "Uzhavarkarai",
       "url": "https://bharatdn.com/city/uzhavarkarai/",
@@ -4551,6 +4611,11 @@
       "name": "Vidisha",
       "url": "https://bharatdn.com/city/vidisha/",
       "population": 155951
+    },
+    "vidisha-india": {
+      "name": "Vidisha",
+      "url": "https://bharatdn.com/city/vidisha-india/",
+      "population": 155959
     },
     "vijayapura": {
       "name": "Vijayapura",
