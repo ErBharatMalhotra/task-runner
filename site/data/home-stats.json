@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:52:54.337Z",
+  "generatedAt": "2026-12-04T16:50:56.933Z",
   "cityGuides": 944,
   "stateHubs": 33,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-04T07:52:54.295Z",
+      "at": "2026-12-04T16:50:56.906Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -161,8 +161,8 @@
       "tag": "Network",
       "tone": "red",
       "title": "13 new city guides — Tindivanam, Shrirampur, Tanuku +10 more",
-      "desc": "91 published in the last 7 days, each live-verified.",
-      "time": "today"
+      "desc": "78 published in the last 7 days, each live-verified.",
+      "time": "yesterday"
     },
     {
       "tag": "Coverage",
