@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T11:13:34.188Z",
-  "count": 957,
-  "shown": 957,
+  "generatedAt": "2026-12-05T12:24:36.054Z",
+  "count": 970,
+  "shown": 970,
   "latest": {
-    "slug": "bangaon-bihar",
-    "name": "Bangaon",
-    "lat": 25.86728,
-    "lon": 86.51152,
-    "at": "2026-12-05T11:13:33.846Z"
+    "slug": "pattukkottai",
+    "name": "Pattukkottai",
+    "lat": 10.42358,
+    "lon": 79.31949,
+    "at": "2026-12-05T12:24:35.465Z"
   },
   "cities": [
     {
@@ -5871,6 +5871,16 @@
       "releasedAt": "2026-11-07T10:32:33.209Z"
     },
     {
+      "slug": "santipur",
+      "name": "Santipur",
+      "state": "West Bengal",
+      "lat": 23.25,
+      "lon": 88.43,
+      "pop": 151777,
+      "tier": 2,
+      "releasedAt": "2026-12-05T12:24:34.463Z"
+    },
+    {
       "slug": "hindupur",
       "name": "Hindupur",
       "state": "Andhra Pradesh",
@@ -5879,6 +5889,36 @@
       "pop": 151677,
       "tier": 2,
       "releasedAt": "2026-10-11T13:50:45.487Z"
+    },
+    {
+      "slug": "hindupur-india",
+      "name": "Hindupur",
+      "state": "Andhra Pradesh",
+      "lat": 13.83,
+      "lon": 77.49,
+      "pop": 151677,
+      "tier": 2,
+      "releasedAt": "2026-12-05T12:24:34.541Z"
+    },
+    {
+      "slug": "beawar-india",
+      "name": "Beawar",
+      "state": "Rajasthan",
+      "lat": 26.101111111,
+      "lon": 74.320277777,
+      "pop": 151472,
+      "tier": 2,
+      "releasedAt": "2026-12-05T12:24:34.629Z"
+    },
+    {
+      "slug": "erode-india",
+      "name": "Erode",
+      "state": "Tamil Nadu",
+      "lat": 11.340833333,
+      "lon": 77.717222222,
+      "pop": 151184,
+      "tier": 2,
+      "releasedAt": "2026-12-05T12:24:34.708Z"
     },
     {
       "slug": "beawar",
@@ -5961,6 +6001,16 @@
       "releasedAt": "2026-10-31T09:52:17.871Z"
     },
     {
+      "slug": "nagda-india",
+      "name": "Nagda",
+      "state": "Madhya Pradesh",
+      "lat": 23.4561,
+      "lon": 75.4124,
+      "pop": 148000,
+      "tier": 2,
+      "releasedAt": "2026-12-05T12:24:34.787Z"
+    },
+    {
       "slug": "hajipur",
       "name": "Hājīpur",
       "state": "Bihar",
@@ -5981,6 +6031,26 @@
       "releasedAt": "2026-11-07T10:32:33.513Z"
     },
     {
+      "slug": "habra-india",
+      "name": "Habra",
+      "state": "India",
+      "lat": 22.83,
+      "lon": 88.63,
+      "pop": 147221,
+      "tier": 2,
+      "releasedAt": "2026-12-05T12:24:34.868Z"
+    },
+    {
+      "slug": "nagaon-india",
+      "name": "Nagaon",
+      "state": "India",
+      "lat": 26.349166666,
+      "lon": 92.686111111,
+      "pop": 147137,
+      "tier": 2,
+      "releasedAt": "2026-12-05T12:24:34.944Z"
+    },
+    {
       "slug": "bhimavaram",
       "name": "Bhimavaram",
       "state": "Andhra Pradesh",
@@ -5999,6 +6069,26 @@
       "pop": 146709,
       "tier": 2,
       "releasedAt": "2026-10-13T10:53:23.626Z"
+    },
+    {
+      "slug": "beed-india",
+      "name": "Beed",
+      "state": "India",
+      "lat": 18.9904059,
+      "lon": 75.7542291,
+      "pop": 146709,
+      "tier": 2,
+      "releasedAt": "2026-12-05T12:24:35.019Z"
+    },
+    {
+      "slug": "mohali-india",
+      "name": "Mohali",
+      "state": "Punjab",
+      "lat": 30.719444444,
+      "lon": 76.718055555,
+      "pop": 146213,
+      "tier": 2,
+      "releasedAt": "2026-12-05T12:24:35.099Z"
     },
     {
       "slug": "burari",
@@ -6029,6 +6119,16 @@
       "pop": 145853,
       "tier": 2,
       "releasedAt": "2026-10-10T10:03:10.460Z"
+    },
+    {
+      "slug": "etah-india",
+      "name": "Etah",
+      "state": "Uttar Pradesh",
+      "lat": 27.63,
+      "lon": 78.67,
+      "pop": 145601,
+      "tier": 2,
+      "releasedAt": "2026-12-05T12:24:35.180Z"
     },
     {
       "slug": "dibrugarh",
@@ -8011,6 +8111,16 @@
       "releasedAt": "2026-11-03T11:11:40.328Z"
     },
     {
+      "slug": "jharia",
+      "name": "Jharia",
+      "state": "Jharkhand",
+      "lat": 23.74079,
+      "lon": 86.41456,
+      "pop": 86938,
+      "tier": 3,
+      "releasedAt": "2026-12-05T12:24:35.384Z"
+    },
+    {
       "slug": "mayiladuthurai",
       "name": "Mayiladuthurai",
       "state": "Tamil Nadu",
@@ -8401,6 +8511,16 @@
       "releasedAt": "2026-09-26T11:53:44.672Z"
     },
     {
+      "slug": "pattukkottai",
+      "name": "Pattukkottai",
+      "state": "Tamil Nadu",
+      "lat": 10.42358,
+      "lon": 79.31949,
+      "pop": 73135,
+      "tier": 3,
+      "releasedAt": "2026-12-05T12:24:35.465Z"
+    },
+    {
       "slug": "tindivanam",
       "name": "Tindivanam",
       "state": "Tamil Nadu",
@@ -8749,6 +8869,16 @@
       "pop": 56980,
       "tier": 3,
       "releasedAt": "2026-10-24T08:19:32.368Z"
+    },
+    {
+      "slug": "mettur",
+      "name": "Mettur",
+      "state": "Tamil Nadu",
+      "lat": 11.78796,
+      "lon": 77.8008,
+      "pop": 56743,
+      "tier": 3,
+      "releasedAt": "2026-12-05T12:24:35.303Z"
     },
     {
       "slug": "tiruvallur",

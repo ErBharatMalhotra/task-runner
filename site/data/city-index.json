@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T11:13:34.468Z",
-  "count": 957,
+  "generatedAt": "2026-12-05T12:24:36.521Z",
+  "count": 970,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -597,9 +597,19 @@
       "url": "https://bharatdn.com/city/beawar/",
       "population": 151152
     },
+    "beawar-india": {
+      "name": "Beawar",
+      "url": "https://bharatdn.com/city/beawar-india/",
+      "population": 151472
+    },
     "beed": {
       "name": "Beed",
       "url": "https://bharatdn.com/city/beed/",
+      "population": 146709
+    },
+    "beed-india": {
+      "name": "Beed",
+      "url": "https://bharatdn.com/city/beed-india/",
       "population": 146709
     },
     "begusarai": {
@@ -1407,10 +1417,20 @@
       "url": "https://bharatdn.com/city/erode/",
       "population": 521891
     },
+    "erode-india": {
+      "name": "Erode",
+      "url": "https://bharatdn.com/city/erode-india/",
+      "population": 151184
+    },
     "etah": {
       "name": "Etah",
       "url": "https://bharatdn.com/city/etah/",
       "population": 100000
+    },
+    "etah-india": {
+      "name": "Etah",
+      "url": "https://bharatdn.com/city/etah-india/",
+      "population": 145601
     },
     "etawah": {
       "name": "Etāwah",
@@ -1697,6 +1717,11 @@
       "url": "https://bharatdn.com/city/habra/",
       "population": 139297
     },
+    "habra-india": {
+      "name": "Habra",
+      "url": "https://bharatdn.com/city/habra-india/",
+      "population": 147221
+    },
     "hajipur": {
       "name": "Hājīpur",
       "url": "https://bharatdn.com/city/hajipur/",
@@ -1795,6 +1820,11 @@
     "hindupur": {
       "name": "Hindupur",
       "url": "https://bharatdn.com/city/hindupur/",
+      "population": 151677
+    },
+    "hindupur-india": {
+      "name": "Hindupur",
+      "url": "https://bharatdn.com/city/hindupur-india/",
       "population": 151677
     },
     "hinganghat": {
@@ -2076,6 +2106,11 @@
       "name": "Jhansi",
       "url": "https://bharatdn.com/city/jhansi-india/",
       "population": 507000
+    },
+    "jharia": {
+      "name": "Jharia",
+      "url": "https://bharatdn.com/city/jharia/",
+      "population": 86938
     },
     "jharsuguda": {
       "name": "Jharsuguda",
@@ -2892,6 +2927,11 @@
       "url": "https://bharatdn.com/city/mehsana/",
       "population": 184991
     },
+    "mettur": {
+      "name": "Mettur",
+      "url": "https://bharatdn.com/city/mettur/",
+      "population": 56743
+    },
     "mhow": {
       "name": "Mhow",
       "url": "https://bharatdn.com/city/mhow/",
@@ -2936,6 +2976,11 @@
       "name": "Mohali",
       "url": "https://bharatdn.com/city/mohali/",
       "population": 166864
+    },
+    "mohali-india": {
+      "name": "Mohali",
+      "url": "https://bharatdn.com/city/mohali-india/",
+      "population": 146213
     },
     "moradabad": {
       "name": "Moradabad",
@@ -3077,6 +3122,11 @@
       "url": "https://bharatdn.com/city/nagaon/",
       "population": 121628
     },
+    "nagaon-india": {
+      "name": "Nagaon",
+      "url": "https://bharatdn.com/city/nagaon-india/",
+      "population": 147137
+    },
     "nagapattinam": {
       "name": "Nagapattinam",
       "url": "https://bharatdn.com/city/nagapattinam/",
@@ -3091,6 +3141,11 @@
       "name": "Nagda",
       "url": "https://bharatdn.com/city/nagda/",
       "population": 103501
+    },
+    "nagda-india": {
+      "name": "Nagda",
+      "url": "https://bharatdn.com/city/nagda-india/",
+      "population": 148000
     },
     "nagercoil": {
       "name": "Nagercoil",
@@ -3461,6 +3516,11 @@
       "name": "Patna",
       "url": "https://bharatdn.com/city/patna-india/",
       "population": 1684222
+    },
+    "pattukkottai": {
+      "name": "Pattukkottai",
+      "url": "https://bharatdn.com/city/pattukkottai/",
+      "population": 73135
     },
     "payyanur": {
       "name": "Payyanur",
@@ -3941,6 +4001,11 @@
       "name": "Sankarankovil",
       "url": "https://bharatdn.com/city/sankarankovil/",
       "population": 57277
+    },
+    "santipur": {
+      "name": "Santipur",
+      "url": "https://bharatdn.com/city/santipur/",
+      "population": 151777
     },
     "sasaram": {
       "name": "Sasarām",

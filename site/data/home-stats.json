@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T11:13:34.603Z",
-  "cityGuides": 957,
+  "generatedAt": "2026-12-05T12:24:36.726Z",
+  "cityGuides": 970,
   "stateHubs": 33,
   "hubs": [
     {
@@ -132,12 +132,12 @@
   ],
   "activity": [
     {
-      "at": "2026-12-05T11:13:34.573Z",
+      "at": "2026-12-05T12:24:36.685Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
       "at": "2026-12-05T00:00:00.000Z",
-      "title": "13 city guides published — bangaon bihar, pilkhuwa, gajraula +10 more"
+      "title": "26 city guides published — pattukkottai, jharia, mettur +23 more"
     },
     {
       "at": "2026-12-04T00:00:00.000Z",
@@ -160,14 +160,14 @@
     {
       "tag": "Network",
       "tone": "red",
-      "title": "13 new city guides — Bangaon Bihar, Pilkhuwa, Gajraula +10 more",
+      "title": "26 new city guides — Pattukkottai, Jharia, Mettur +23 more",
       "desc": "91 published in the last 7 days, each live-verified.",
       "time": "today"
     },
     {
       "tag": "Coverage",
       "tone": "blue",
-      "title": "957 city guides · 33 state hubs live",
+      "title": "970 city guides · 33 state hubs live",
       "desc": "18 portals on one backbone — news, jobs, exam prep, tools and coaching.",
       "time": "daily"
     },
