@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T09:35:10.048Z",
-  "count": 944,
+  "generatedAt": "2026-12-05T11:13:34.468Z",
+  "count": 957,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -432,6 +432,11 @@
       "url": "https://bharatdn.com/city/balurghat/",
       "population": 153279
     },
+    "balurghat-india": {
+      "name": "Balurghat",
+      "url": "https://bharatdn.com/city/balurghat-india/",
+      "population": 153279
+    },
     "banat": {
       "name": "Banat",
       "url": "https://bharatdn.com/city/banat/",
@@ -451,6 +456,11 @@
       "name": "Bangaon",
       "url": "https://bharatdn.com/city/bangaon/",
       "population": 111693
+    },
+    "bangaon-bihar": {
+      "name": "Bangaon",
+      "url": "https://bharatdn.com/city/bangaon-bihar/",
+      "population": 60000
     },
     "bankura": {
       "name": "Bānkura",
@@ -531,6 +541,11 @@
       "name": "Barnāla",
       "url": "https://bharatdn.com/city/barnala/",
       "population": 116449
+    },
+    "barrackpore": {
+      "name": "Barrackpore",
+      "url": "https://bharatdn.com/city/barrackpore/",
+      "population": 152783
     },
     "barshi": {
       "name": "Barshi",
@@ -1302,6 +1317,11 @@
       "url": "https://bharatdn.com/city/dibrugarh/",
       "population": 145488
     },
+    "dibrugarh-india": {
+      "name": "Dibrugarh",
+      "url": "https://bharatdn.com/city/dibrugarh-india/",
+      "population": 154019
+    },
     "dimapur": {
       "name": "Dimāpur",
       "url": "https://bharatdn.com/city/dimapur/",
@@ -1471,6 +1491,11 @@
       "name": "Gadag-Betageri",
       "url": "https://bharatdn.com/city/gadag-betageri-india/",
       "population": 172813
+    },
+    "gajraula": {
+      "name": "Gajraula",
+      "url": "https://bharatdn.com/city/gajraula/",
+      "population": 50380
     },
     "gajuwaka": {
       "name": "Gajuwaka",
@@ -1750,6 +1775,11 @@
     "hazaribagh": {
       "name": "Hazaribagh",
       "url": "https://bharatdn.com/city/hazaribagh/",
+      "population": 153595
+    },
+    "hazaribagh-india": {
+      "name": "Hazaribagh",
+      "url": "https://bharatdn.com/city/hazaribagh-india/",
       "population": 153595
     },
     "himatnagar": {
@@ -2086,6 +2116,11 @@
       "name": "Jorhat",
       "url": "https://bharatdn.com/city/jorhat/",
       "population": 126736
+    },
+    "jorhat-india": {
+      "name": "Jorhat",
+      "url": "https://bharatdn.com/city/jorhat-india/",
+      "population": 153249
     },
     "junagadh": {
       "name": "Jūnāgadh",
@@ -2511,6 +2546,11 @@
       "name": "Krishnanagar",
       "url": "https://bharatdn.com/city/krishnanagar/",
       "population": 145926
+    },
+    "krishnanagar-india": {
+      "name": "Krishnanagar",
+      "url": "https://bharatdn.com/city/krishnanagar-india/",
+      "population": 153062
     },
     "kukatpally": {
       "name": "Kukatpally",
@@ -3092,6 +3132,11 @@
       "url": "https://bharatdn.com/city/nalgonda/",
       "population": 154326
     },
+    "nalgonda-india": {
+      "name": "Nalgonda",
+      "url": "https://bharatdn.com/city/nalgonda-india/",
+      "population": 154326
+    },
     "namakkal": {
       "name": "Namakkal",
       "url": "https://bharatdn.com/city/namakkal/",
@@ -3392,6 +3437,11 @@
       "url": "https://bharatdn.com/city/pathankot/",
       "population": 174306
     },
+    "pathankot-india": {
+      "name": "Pathankot",
+      "url": "https://bharatdn.com/city/pathankot-india/",
+      "population": 155909
+    },
     "patiala": {
       "name": "Patiāla",
       "url": "https://bharatdn.com/city/patiala/",
@@ -3446,6 +3496,11 @@
       "name": "Pīlibhīt",
       "url": "https://bharatdn.com/city/pilibhit/",
       "population": 131008
+    },
+    "pilkhuwa": {
+      "name": "Pilkhuwa",
+      "url": "https://bharatdn.com/city/pilkhuwa/",
+      "population": 74212
     },
     "pimpri": {
       "name": "Pimpri",
@@ -3811,6 +3866,11 @@
       "name": "Rudrapur",
       "url": "https://bharatdn.com/city/rudrapur/",
       "population": 154554
+    },
+    "rudrapur-india": {
+      "name": "Rudrapur",
+      "url": "https://bharatdn.com/city/rudrapur-india/",
+      "population": 154485
     },
     "saharanpur": {
       "name": "Sahāranpur",
@@ -4606,6 +4666,11 @@
       "name": "Verāval",
       "url": "https://bharatdn.com/city/veraval/",
       "population": 171121
+    },
+    "veraval-india": {
+      "name": "Veraval",
+      "url": "https://bharatdn.com/city/veraval-india/",
+      "population": 153696
     },
     "vidisha": {
       "name": "Vidisha",

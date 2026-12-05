@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T09:35:09.618Z",
-  "count": 944,
-  "shown": 944,
+  "generatedAt": "2026-12-05T11:13:34.188Z",
+  "count": 957,
+  "shown": 957,
   "latest": {
-    "slug": "tindivanam",
-    "name": "Tindivanam",
-    "lat": 12.234,
-    "lon": 79.65551,
-    "at": "2026-12-04T04:40:34.516Z"
+    "slug": "bangaon-bihar",
+    "name": "Bangaon",
+    "lat": 25.86728,
+    "lon": 86.51152,
+    "at": "2026-12-05T11:13:33.846Z"
   },
   "cities": [
     {
@@ -5631,6 +5631,16 @@
       "releasedAt": "2026-10-11T13:27:57.932Z"
     },
     {
+      "slug": "pathankot-india",
+      "name": "Pathankot",
+      "state": "India",
+      "lat": 32.268888888,
+      "lon": 75.649722222,
+      "pop": 155909,
+      "tier": 2,
+      "releasedAt": "2026-12-05T11:13:33.152Z"
+    },
+    {
       "slug": "hanumangarh",
       "name": "Hanumāngarh",
       "state": "Rajasthan",
@@ -5691,6 +5701,16 @@
       "releasedAt": "2026-10-27T09:14:46.803Z"
     },
     {
+      "slug": "rudrapur-india",
+      "name": "Rudrapur",
+      "state": "Uttarakhand",
+      "lat": 28.970833333,
+      "lon": 79.397222222,
+      "pop": 154485,
+      "tier": 2,
+      "releasedAt": "2026-12-05T11:13:33.208Z"
+    },
+    {
       "slug": "nalgonda",
       "name": "Nalgonda",
       "state": "Telangana",
@@ -5701,6 +5721,36 @@
       "releasedAt": "2026-10-15T08:30:01.564Z"
     },
     {
+      "slug": "nalgonda-india",
+      "name": "Nalgonda",
+      "state": "India",
+      "lat": 17.05,
+      "lon": 79.27,
+      "pop": 154326,
+      "tier": 2,
+      "releasedAt": "2026-12-05T11:13:33.263Z"
+    },
+    {
+      "slug": "dibrugarh-india",
+      "name": "Dibrugarh",
+      "state": "India",
+      "lat": 27.483333333,
+      "lon": 94.9,
+      "pop": 154019,
+      "tier": 2,
+      "releasedAt": "2026-12-05T11:13:33.317Z"
+    },
+    {
+      "slug": "veraval-india",
+      "name": "Veraval",
+      "state": "Gujarat",
+      "lat": 20.9,
+      "lon": 70.37,
+      "pop": 153696,
+      "tier": 2,
+      "releasedAt": "2026-12-05T11:13:33.373Z"
+    },
+    {
       "slug": "hazaribagh",
       "name": "Hazaribagh",
       "state": "Jharkhand",
@@ -5709,6 +5759,16 @@
       "pop": 153595,
       "tier": 2,
       "releasedAt": "2026-10-11T13:50:45.604Z"
+    },
+    {
+      "slug": "hazaribagh-india",
+      "name": "Hazaribagh",
+      "state": "India",
+      "lat": 23.98,
+      "lon": 85.35,
+      "pop": 153595,
+      "tier": 2,
+      "releasedAt": "2026-12-05T11:13:33.429Z"
     },
     {
       "slug": "medinipur",
@@ -5731,6 +5791,36 @@
       "releasedAt": "2026-11-07T10:32:33.135Z"
     },
     {
+      "slug": "balurghat-india",
+      "name": "Balurghat",
+      "state": "West Bengal",
+      "lat": 25.216666666,
+      "lon": 88.766666666,
+      "pop": 153279,
+      "tier": 2,
+      "releasedAt": "2026-12-05T11:13:33.486Z"
+    },
+    {
+      "slug": "jorhat-india",
+      "name": "Jorhat",
+      "state": "Assam",
+      "lat": 26.75751,
+      "lon": 94.20306,
+      "pop": 153249,
+      "tier": 2,
+      "releasedAt": "2026-12-05T11:13:33.540Z"
+    },
+    {
+      "slug": "krishnanagar-india",
+      "name": "Krishnanagar",
+      "state": "West Bengal",
+      "lat": 23.4,
+      "lon": 88.5,
+      "pop": 153062,
+      "tier": 2,
+      "releasedAt": "2026-12-05T11:13:33.595Z"
+    },
+    {
       "slug": "faizabad",
       "name": "Faizabad",
       "state": "Uttar Pradesh",
@@ -5749,6 +5839,16 @@
       "pop": 152940,
       "tier": 2,
       "releasedAt": "2026-10-29T10:17:49.903Z"
+    },
+    {
+      "slug": "barrackpore",
+      "name": "Barrackpore",
+      "state": "West Bengal",
+      "lat": 22.7641623,
+      "lon": 88.3776088,
+      "pop": 152783,
+      "tier": 2,
+      "releasedAt": "2026-12-05T11:13:33.650Z"
     },
     {
       "slug": "porbandar",
@@ -8251,6 +8351,16 @@
       "releasedAt": "2026-12-03T02:52:40.187Z"
     },
     {
+      "slug": "pilkhuwa",
+      "name": "Pilkhuwa",
+      "state": "Uttar Pradesh",
+      "lat": 28.71271,
+      "lon": 77.656,
+      "pop": 74212,
+      "tier": 3,
+      "releasedAt": "2026-12-05T11:13:33.789Z"
+    },
+    {
       "slug": "ambajogai",
       "name": "Ambajogai",
       "state": "Maharashtra",
@@ -8561,6 +8671,16 @@
       "releasedAt": "2026-11-18T12:02:09.415Z"
     },
     {
+      "slug": "bangaon-bihar",
+      "name": "Bangaon",
+      "state": "Bihar",
+      "lat": 25.86728,
+      "lon": 86.51152,
+      "pop": 60000,
+      "tier": 3,
+      "releasedAt": "2026-12-05T11:13:33.846Z"
+    },
+    {
       "slug": "shegaon",
       "name": "Shegaon",
       "state": "Maharashtra",
@@ -8769,6 +8889,16 @@
       "pop": 50961,
       "tier": 3,
       "releasedAt": "2026-09-28T10:16:26.961Z"
+    },
+    {
+      "slug": "gajraula",
+      "name": "Gajraula",
+      "state": "Uttar Pradesh",
+      "lat": 28.8457,
+      "lon": 78.2396,
+      "pop": 50380,
+      "tier": 3,
+      "releasedAt": "2026-12-05T11:13:33.734Z"
     },
     {
       "slug": "phalodi",
