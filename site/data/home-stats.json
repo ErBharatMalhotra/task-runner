@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:08:55.919Z",
+  "generatedAt": "2026-12-06T03:33:18.784Z",
   "cityGuides": 970,
   "stateHubs": 33,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-05T23:08:55.877Z",
+      "at": "2026-12-06T03:33:18.742Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -162,7 +162,7 @@
       "tone": "red",
       "title": "26 new city guides — Pattukkottai, Jharia, Mettur +23 more",
       "desc": "91 published in the last 7 days, each live-verified.",
-      "time": "today"
+      "time": "yesterday"
     },
     {
       "tag": "Coverage",
