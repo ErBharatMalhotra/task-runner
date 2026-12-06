@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T09:40:16.620Z",
-  "count": 970,
-  "shown": 970,
+  "generatedAt": "2026-12-06T12:21:08.235Z",
+  "count": 983,
+  "shown": 983,
   "latest": {
-    "slug": "pattukkottai",
-    "name": "Pattukkottai",
-    "lat": 10.42358,
-    "lon": 79.31949,
-    "at": "2026-12-05T12:24:35.465Z"
+    "slug": "tirur",
+    "name": "Tirur",
+    "lat": 10.91368,
+    "lon": 75.92118,
+    "at": "2026-12-06T12:21:07.899Z"
   },
   "cities": [
     {
@@ -6161,6 +6161,16 @@
       "releasedAt": "2026-10-04T09:59:35.330Z"
     },
     {
+      "slug": "tiruvannamalai-india",
+      "name": "Tiruvannamalai",
+      "state": "India",
+      "lat": 12.25,
+      "lon": 79.08333333,
+      "pop": 145278,
+      "tier": 2,
+      "releasedAt": "2026-12-06T12:21:07.223Z"
+    },
+    {
       "slug": "kaithal",
       "name": "Kaithal",
       "state": "Haryana",
@@ -6191,6 +6201,26 @@
       "releasedAt": "2026-10-12T11:12:02.313Z"
     },
     {
+      "slug": "giridih-india",
+      "name": "Giridih",
+      "state": "Jharkhand",
+      "lat": 24.18138889,
+      "lon": 86.31083333,
+      "pop": 143529,
+      "tier": 2,
+      "releasedAt": "2026-12-06T12:21:07.278Z"
+    },
+    {
+      "slug": "shillong-india",
+      "name": "Shillong",
+      "state": "Meghalaya",
+      "lat": 25.574444444,
+      "lon": 91.878888888,
+      "pop": 143229,
+      "tier": 2,
+      "releasedAt": "2026-12-06T12:21:07.333Z"
+    },
+    {
       "slug": "rewari",
       "name": "Rewāri",
       "state": "Haryana",
@@ -6211,6 +6241,16 @@
       "releasedAt": "2026-10-25T08:37:40.565Z"
     },
     {
+      "slug": "bhimavaram-india",
+      "name": "Bhimavaram",
+      "state": "India",
+      "lat": 16.5424,
+      "lon": 81.522,
+      "pop": 142184,
+      "tier": 2,
+      "releasedAt": "2026-12-06T12:21:07.386Z"
+    },
+    {
       "slug": "chhatarpur",
       "name": "Chhatarpur",
       "state": "Madhya Pradesh",
@@ -6229,6 +6269,16 @@
       "pop": 141667,
       "tier": 2,
       "releasedAt": "2026-10-11T13:50:45.546Z"
+    },
+    {
+      "slug": "mandsaur-india",
+      "name": "Mandsaur",
+      "state": "India",
+      "lat": 24.03,
+      "lon": 75.08,
+      "pop": 141667,
+      "tier": 2,
+      "releasedAt": "2026-12-06T12:21:07.439Z"
     },
     {
       "slug": "chas",
@@ -6311,6 +6361,16 @@
       "releasedAt": "2026-10-31T09:52:17.998Z"
     },
     {
+      "slug": "kolar-india",
+      "name": "Kolar",
+      "state": "Karnataka",
+      "lat": 13.133333333,
+      "lon": 78.133333333,
+      "pop": 138462,
+      "tier": 2,
+      "releasedAt": "2026-12-06T12:21:07.495Z"
+    },
+    {
       "slug": "srikakulam",
       "name": "Srikakulam",
       "state": "Andhra Pradesh",
@@ -6319,6 +6379,26 @@
       "pop": 137944,
       "tier": 2,
       "releasedAt": "2026-10-13T10:53:23.105Z"
+    },
+    {
+      "slug": "srikakulam-india",
+      "name": "Srikakulam",
+      "state": "India",
+      "lat": 18.3,
+      "lon": 83.9,
+      "pop": 137944,
+      "tier": 2,
+      "releasedAt": "2026-12-06T12:21:07.549Z"
+    },
+    {
+      "slug": "bankura-india",
+      "name": "Bankura",
+      "state": "India",
+      "lat": 23.25,
+      "lon": 87.066666666,
+      "pop": 137386,
+      "tier": 2,
+      "releasedAt": "2026-12-06T12:21:07.603Z"
     },
     {
       "slug": "mandya",
@@ -6421,6 +6501,16 @@
       "releasedAt": "2026-11-08T10:39:42.879Z"
     },
     {
+      "slug": "hassan-india",
+      "name": "Hassan",
+      "state": "India",
+      "lat": 13.005,
+      "lon": 76.102777777,
+      "pop": 133436,
+      "tier": 2,
+      "releasedAt": "2026-12-06T12:21:07.656Z"
+    },
+    {
       "slug": "dhaulpur",
       "name": "Dhaulpur",
       "state": "Rajasthan",
@@ -6429,6 +6519,16 @@
       "pop": 133075,
       "tier": 2,
       "releasedAt": "2026-10-28T09:55:18.077Z"
+    },
+    {
+      "slug": "gondia-india",
+      "name": "Gondia",
+      "state": "Maharashtra",
+      "lat": 21.45,
+      "lon": 80.2,
+      "pop": 132821,
+      "tier": 2,
+      "releasedAt": "2026-12-06T12:21:07.709Z"
     },
     {
       "slug": "gondia",
@@ -8801,6 +8901,16 @@
       "releasedAt": "2026-12-05T11:13:33.846Z"
     },
     {
+      "slug": "kathua",
+      "name": "Kathua",
+      "state": "Jammu and Kashmir",
+      "lat": 32.36941,
+      "lon": 75.52539,
+      "pop": 59866,
+      "tier": 3,
+      "releasedAt": "2026-12-06T12:21:07.847Z"
+    },
+    {
       "slug": "shegaon",
       "name": "Shegaon",
       "state": "Maharashtra",
@@ -8891,6 +9001,16 @@
       "releasedAt": "2026-10-27T09:14:47.331Z"
     },
     {
+      "slug": "tirur",
+      "name": "Tirur",
+      "state": "Kerala",
+      "lat": 10.91368,
+      "lon": 75.92118,
+      "pop": 56058,
+      "tier": 3,
+      "releasedAt": "2026-12-06T12:21:07.899Z"
+    },
+    {
       "slug": "namakkal",
       "name": "Namakkal",
       "state": "Tamil Nadu",
@@ -8979,6 +9099,16 @@
       "pop": 53216,
       "tier": 3,
       "releasedAt": "2026-11-28T12:07:22.260Z"
+    },
+    {
+      "slug": "phaltan",
+      "name": "Phaltan",
+      "state": "Maharashtra",
+      "lat": 17.99113,
+      "lon": 74.43177,
+      "pop": 53202,
+      "tier": 3,
+      "releasedAt": "2026-12-06T12:21:07.794Z"
     },
     {
       "slug": "dandeli",

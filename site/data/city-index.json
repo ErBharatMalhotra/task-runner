@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T09:40:17.054Z",
-  "count": 970,
+  "generatedAt": "2026-12-06T12:21:08.508Z",
+  "count": 983,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -467,6 +467,11 @@
       "url": "https://bharatdn.com/city/bankura/",
       "population": 133966
     },
+    "bankura-india": {
+      "name": "Bankura",
+      "url": "https://bharatdn.com/city/bankura-india/",
+      "population": 137386
+    },
     "bansbaria": {
       "name": "Bānsbāria",
       "url": "https://bharatdn.com/city/bansbaria/",
@@ -766,6 +771,11 @@
       "name": "Bhimavaram",
       "url": "https://bharatdn.com/city/bhimavaram/",
       "population": 146961
+    },
+    "bhimavaram-india": {
+      "name": "Bhimavaram",
+      "url": "https://bharatdn.com/city/bhimavaram-india/",
+      "population": 142184
     },
     "bhind": {
       "name": "Bhind",
@@ -1582,6 +1592,11 @@
       "url": "https://bharatdn.com/city/giridih/",
       "population": 114533
     },
+    "giridih-india": {
+      "name": "Giridih",
+      "url": "https://bharatdn.com/city/giridih-india/",
+      "population": 143529
+    },
     "gobichettipalayam": {
       "name": "Gobichettipalayam",
       "url": "https://bharatdn.com/city/gobichettipalayam/",
@@ -1616,6 +1631,11 @@
       "name": "Gondiā",
       "url": "https://bharatdn.com/city/gondia/",
       "population": 132813
+    },
+    "gondia-india": {
+      "name": "Gondia",
+      "url": "https://bharatdn.com/city/gondia-india/",
+      "population": 132821
     },
     "gorakhpur": {
       "name": "Gorakhpur",
@@ -1786,6 +1806,11 @@
       "name": "Hassan",
       "url": "https://bharatdn.com/city/hassan/",
       "population": 155006
+    },
+    "hassan-india": {
+      "name": "Hassan",
+      "url": "https://bharatdn.com/city/hassan-india/",
+      "population": 133436
     },
     "hastsal": {
       "name": "Hastsal",
@@ -2367,6 +2392,11 @@
       "url": "https://bharatdn.com/city/kashipur/",
       "population": 103138
     },
+    "kathua": {
+      "name": "Kathua",
+      "url": "https://bharatdn.com/city/kathua/",
+      "population": 59866
+    },
     "katihar": {
       "name": "Katihar",
       "url": "https://bharatdn.com/city/katihar/",
@@ -2480,6 +2510,11 @@
     "kolar": {
       "name": "Kolār",
       "url": "https://bharatdn.com/city/kolar/",
+      "population": 138462
+    },
+    "kolar-india": {
+      "name": "Kolar",
+      "url": "https://bharatdn.com/city/kolar-india/",
       "population": 138462
     },
     "kolhapur": {
@@ -2845,6 +2880,11 @@
     "mandsaur": {
       "name": "Mandsaur",
       "url": "https://bharatdn.com/city/mandsaur/",
+      "population": 141667
+    },
+    "mandsaur-india": {
+      "name": "Mandsaur",
+      "url": "https://bharatdn.com/city/mandsaur-india/",
       "population": 141667
     },
     "mandya": {
@@ -3547,6 +3587,11 @@
       "url": "https://bharatdn.com/city/phalodi/",
       "population": 49914
     },
+    "phaltan": {
+      "name": "Phaltan",
+      "url": "https://bharatdn.com/city/phaltan/",
+      "population": 53202
+    },
     "phusro": {
       "name": "Phusro",
       "url": "https://bharatdn.com/city/phusro/",
@@ -4112,6 +4157,11 @@
       "url": "https://bharatdn.com/city/shillong/",
       "population": 354325
     },
+    "shillong-india": {
+      "name": "Shillong",
+      "url": "https://bharatdn.com/city/shillong-india/",
+      "population": 143229
+    },
     "shimla": {
       "name": "Shimla",
       "url": "https://bharatdn.com/city/shimla/",
@@ -4275,6 +4325,11 @@
     "srikakulam": {
       "name": "Srikakulam",
       "url": "https://bharatdn.com/city/srikakulam/",
+      "population": 137944
+    },
+    "srikakulam-india": {
+      "name": "Srikakulam",
+      "url": "https://bharatdn.com/city/srikakulam-india/",
       "population": 137944
     },
     "srikalahasti": {
@@ -4512,6 +4567,11 @@
       "url": "https://bharatdn.com/city/tirupur/",
       "population": 963173
     },
+    "tirur": {
+      "name": "Tirur",
+      "url": "https://bharatdn.com/city/tirur/",
+      "population": 56058
+    },
     "tiruvallur": {
       "name": "Tiruvallur",
       "url": "https://bharatdn.com/city/tiruvallur/",
@@ -4520,6 +4580,11 @@
     "tiruvannamalai": {
       "name": "Tiruvannamalai",
       "url": "https://bharatdn.com/city/tiruvannamalai/",
+      "population": 145278
+    },
+    "tiruvannamalai-india": {
+      "name": "Tiruvannamalai",
+      "url": "https://bharatdn.com/city/tiruvannamalai-india/",
       "population": 145278
     },
     "tiruvottiyur": {
