@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T10:18:10.300Z",
-  "count": 983,
+  "generatedAt": "2026-12-07T13:58:17.775Z",
+  "count": 996,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -242,6 +242,11 @@
       "url": "https://bharatdn.com/city/anand/",
       "population": 209410
     },
+    "anand-india": {
+      "name": "Anand",
+      "url": "https://bharatdn.com/city/anand-india/",
+      "population": 130462
+    },
     "anantapur": {
       "name": "Anantapur",
       "url": "https://bharatdn.com/city/anantapur/",
@@ -256,6 +261,11 @@
       "name": "Anantnag",
       "url": "https://bharatdn.com/city/anantnag/",
       "population": 150592
+    },
+    "anchuthengu": {
+      "name": "anchuthengu",
+      "url": "https://bharatdn.com/city/anchuthengu/",
+      "population": 130736
     },
     "anekal": {
       "name": "Anekal",
@@ -1272,6 +1282,11 @@
       "url": "https://bharatdn.com/city/deoria/",
       "population": 129570
     },
+    "deoria-uttar-pradesh": {
+      "name": "Deoria, Uttar Pradesh",
+      "url": "https://bharatdn.com/city/deoria-uttar-pradesh/",
+      "population": 129570
+    },
     "devanahalli": {
       "name": "Devanahalli",
       "url": "https://bharatdn.com/city/devanahalli/",
@@ -1587,6 +1602,11 @@
       "url": "https://bharatdn.com/city/ghazipur/",
       "population": 103095
     },
+    "gingee": {
+      "name": "Gingee",
+      "url": "https://bharatdn.com/city/gingee/",
+      "population": 27045
+    },
     "giridih": {
       "name": "Giridih",
       "url": "https://bharatdn.com/city/giridih/",
@@ -1680,6 +1700,11 @@
     "guntakal": {
       "name": "Guntakal",
       "url": "https://bharatdn.com/city/guntakal/",
+      "population": 126270
+    },
+    "guntakal-india": {
+      "name": "Guntakal",
+      "url": "https://bharatdn.com/city/guntakal-india/",
       "population": 126270
     },
     "guntur": {
@@ -1776,6 +1801,11 @@
       "name": "Hanumāngarh",
       "url": "https://bharatdn.com/city/hanumangarh/",
       "population": 155687
+    },
+    "hanumangarh-india": {
+      "name": "Hanumangarh",
+      "url": "https://bharatdn.com/city/hanumangarh-india/",
+      "population": 129654
     },
     "hapur": {
       "name": "Hāpur",
@@ -2296,6 +2326,11 @@
       "name": "Kanchrapara",
       "url": "https://bharatdn.com/city/kanchrapara/",
       "population": 136954
+    },
+    "kanchrapara-india": {
+      "name": "Kanchrapara",
+      "url": "https://bharatdn.com/city/kanchrapara-india/",
+      "population": 129576
     },
     "kanhangad": {
       "name": "Kanhangad",
@@ -2892,6 +2927,11 @@
       "url": "https://bharatdn.com/city/mandya/",
       "population": 137358
     },
+    "mandya-india": {
+      "name": "Mandya",
+      "url": "https://bharatdn.com/city/mandya-india/",
+      "population": 131211
+    },
     "mangalagiri": {
       "name": "Mangalagiri",
       "url": "https://bharatdn.com/city/mangalagiri/",
@@ -3001,6 +3041,11 @@
       "name": "Modīnagar",
       "url": "https://bharatdn.com/city/modinagar/",
       "population": 475843
+    },
+    "modinagar-india": {
+      "name": "Modinagar",
+      "url": "https://bharatdn.com/city/modinagar-india/",
+      "population": 130325
     },
     "moga": {
       "name": "Moga",
@@ -3382,6 +3427,11 @@
       "url": "https://bharatdn.com/city/noida-india/",
       "population": 637272
     },
+    "north-barrackpore": {
+      "name": "North Barrackpore",
+      "url": "https://bharatdn.com/city/north-barrackpore/",
+      "population": 132806
+    },
     "north-dum-dum": {
       "name": "North Dum Dum",
       "url": "https://bharatdn.com/city/north-dum-dum/",
@@ -3431,6 +3481,11 @@
       "name": "Palakkad",
       "url": "https://bharatdn.com/city/palakkad/",
       "population": 132728
+    },
+    "palakkad-india": {
+      "name": "Palakkad",
+      "url": "https://bharatdn.com/city/palakkad-india/",
+      "population": 130955
     },
     "palakollu": {
       "name": "Palakollu",
@@ -3717,6 +3772,11 @@
       "url": "https://bharatdn.com/city/puruliya/",
       "population": 122533
     },
+    "pusad": {
+      "name": "Pusad",
+      "url": "https://bharatdn.com/city/pusad/",
+      "population": 73046
+    },
     "pushkar": {
       "name": "Pushkar",
       "url": "https://bharatdn.com/city/pushkar/",
@@ -3996,6 +4056,11 @@
       "name": "Saharsa",
       "url": "https://bharatdn.com/city/saharsa-india/",
       "population": 156540
+    },
+    "sakleshpur": {
+      "name": "Sakleshpur",
+      "url": "https://bharatdn.com/city/sakleshpur/",
+      "population": 24931
     },
     "salem": {
       "name": "Salem",

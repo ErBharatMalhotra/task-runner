@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T10:18:10.060Z",
-  "count": 983,
-  "shown": 983,
+  "generatedAt": "2026-12-07T13:58:17.412Z",
+  "count": 996,
+  "shown": 996,
   "latest": {
-    "slug": "tirur",
-    "name": "Tirur",
-    "lat": 10.91368,
-    "lon": 75.92118,
-    "at": "2026-12-06T12:21:07.899Z"
+    "slug": "sakleshpur",
+    "name": "Sakleshpur",
+    "lat": 12.94119,
+    "lon": 75.78467,
+    "at": "2026-12-07T13:58:16.965Z"
   },
   "cities": [
     {
@@ -6541,6 +6541,16 @@
       "releasedAt": "2026-11-01T10:42:47.179Z"
     },
     {
+      "slug": "north-barrackpore",
+      "name": "North Barrackpore",
+      "state": "West Bengal",
+      "lat": 22.77687,
+      "lon": 88.34591,
+      "pop": 132806,
+      "tier": 2,
+      "releasedAt": "2026-12-07T13:58:16.143Z"
+    },
+    {
       "slug": "palakkad",
       "name": "Palakkad",
       "state": "Kerala",
@@ -6581,6 +6591,16 @@
       "releasedAt": "2026-10-18T08:13:10.501Z"
     },
     {
+      "slug": "mandya-india",
+      "name": "Mandya",
+      "state": "India",
+      "lat": 12.524166666,
+      "lon": 76.895833333,
+      "pop": 131211,
+      "tier": 2,
+      "releasedAt": "2026-12-07T13:58:16.209Z"
+    },
+    {
       "slug": "pilibhit",
       "name": "Pīlibhīt",
       "state": "Uttar Pradesh",
@@ -6589,6 +6609,36 @@
       "pop": 131008,
       "tier": 2,
       "releasedAt": "2026-11-08T10:39:42.934Z"
+    },
+    {
+      "slug": "palakkad-india",
+      "name": "Palakkad",
+      "state": "India",
+      "lat": 10.779166666,
+      "lon": 76.654722222,
+      "pop": 130955,
+      "tier": 2,
+      "releasedAt": "2026-12-07T13:58:16.275Z"
+    },
+    {
+      "slug": "anchuthengu",
+      "name": "anchuthengu",
+      "state": "India",
+      "lat": 10.6930835,
+      "lon": 76.718788,
+      "pop": 130736,
+      "tier": 2,
+      "releasedAt": "2026-12-07T13:58:16.340Z"
+    },
+    {
+      "slug": "anand-india",
+      "name": "Anand",
+      "state": "Gujarat",
+      "lat": 22.556,
+      "lon": 72.951,
+      "pop": 130462,
+      "tier": 2,
+      "releasedAt": "2026-12-07T13:58:16.405Z"
     },
     {
       "slug": "rajapalayam",
@@ -6611,6 +6661,36 @@
       "releasedAt": "2026-10-19T09:11:36.104Z"
     },
     {
+      "slug": "modinagar-india",
+      "name": "Modinagar",
+      "state": "Uttar Pradesh",
+      "lat": 28.911,
+      "lon": 77.6348,
+      "pop": 130325,
+      "tier": 2,
+      "releasedAt": "2026-12-07T13:58:16.470Z"
+    },
+    {
+      "slug": "hanumangarh-india",
+      "name": "Hanumangarh",
+      "state": "India",
+      "lat": 29.583333333,
+      "lon": 74.316666666,
+      "pop": 129654,
+      "tier": 2,
+      "releasedAt": "2026-12-07T13:58:16.534Z"
+    },
+    {
+      "slug": "kanchrapara-india",
+      "name": "Kanchrapara",
+      "state": "West Bengal",
+      "lat": 22.94563,
+      "lon": 88.43322,
+      "pop": 129576,
+      "tier": 2,
+      "releasedAt": "2026-12-07T13:58:16.601Z"
+    },
+    {
       "slug": "deoria",
       "name": "Deoria",
       "state": "Uttar Pradesh",
@@ -6619,6 +6699,16 @@
       "pop": 129570,
       "tier": 2,
       "releasedAt": "2026-10-28T09:55:17.971Z"
+    },
+    {
+      "slug": "deoria-uttar-pradesh",
+      "name": "Deoria, Uttar Pradesh",
+      "state": "India",
+      "lat": 26.501666666,
+      "lon": 83.779166666,
+      "pop": 129570,
+      "tier": 2,
+      "releasedAt": "2026-12-07T13:58:16.665Z"
     },
     {
       "slug": "nimach",
@@ -6719,6 +6809,16 @@
       "pop": 126270,
       "tier": 2,
       "releasedAt": "2026-10-16T08:23:37.274Z"
+    },
+    {
+      "slug": "guntakal-india",
+      "name": "Guntakal",
+      "state": "India",
+      "lat": 15.17,
+      "lon": 77.38,
+      "pop": 126270,
+      "tier": 2,
+      "releasedAt": "2026-12-07T13:58:16.731Z"
     },
     {
       "slug": "pithampur",
@@ -8621,6 +8721,16 @@
       "releasedAt": "2026-12-05T12:24:35.465Z"
     },
     {
+      "slug": "pusad",
+      "name": "Pusad",
+      "state": "Maharashtra",
+      "lat": 19.91274,
+      "lon": 77.57838,
+      "pop": 73046,
+      "tier": 3,
+      "releasedAt": "2026-12-07T13:58:16.897Z"
+    },
+    {
       "slug": "tindivanam",
       "name": "Tindivanam",
       "state": "Tamil Nadu",
@@ -9571,6 +9681,16 @@
       "releasedAt": "2026-10-19T09:11:36.660Z"
     },
     {
+      "slug": "gingee",
+      "name": "Gingee",
+      "state": "Tamil Nadu",
+      "lat": 12.25282,
+      "lon": 79.41727,
+      "pop": 27045,
+      "tier": 3,
+      "releasedAt": "2026-12-07T13:58:16.832Z"
+    },
+    {
       "slug": "khajuraho",
       "name": "Khajuraho",
       "state": "Madhya Pradesh",
@@ -9599,6 +9719,16 @@
       "pop": 24981,
       "tier": 3,
       "releasedAt": "2026-10-16T08:23:37.849Z"
+    },
+    {
+      "slug": "sakleshpur",
+      "name": "Sakleshpur",
+      "state": "Karnataka",
+      "lat": 12.94119,
+      "lon": 75.78467,
+      "pop": 24931,
+      "tier": 3,
+      "releasedAt": "2026-12-07T13:58:16.965Z"
     },
     {
       "slug": "maheshwar",

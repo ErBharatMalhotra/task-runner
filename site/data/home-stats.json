@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T10:18:10.436Z",
-  "cityGuides": 983,
+  "generatedAt": "2026-12-07T13:58:17.946Z",
+  "cityGuides": 996,
   "stateHubs": 33,
   "hubs": [
     {
@@ -132,8 +132,12 @@
   ],
   "activity": [
     {
-      "at": "2026-12-07T10:18:10.406Z",
+      "at": "2026-12-07T13:58:17.910Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
+    },
+    {
+      "at": "2026-12-07T00:00:00.000Z",
+      "title": "13 city guides published — sakleshpur, pusad, gingee +10 more"
     },
     {
       "at": "2026-12-06T00:00:00.000Z",
@@ -150,24 +154,20 @@
     {
       "at": "2026-12-03T00:00:00.000Z",
       "title": "13 city guides published — sivaganga, hingoli, yadgir +10 more"
-    },
-    {
-      "at": "2026-12-01T00:00:00.000Z",
-      "title": "13 city guides published — shirpur, muradnagar, roha +10 more"
     }
   ],
   "digest": [
     {
       "tag": "Network",
       "tone": "red",
-      "title": "13 new city guides — Tirur, Kathua, Phaltan +10 more",
-      "desc": "91 published in the last 7 days, each live-verified.",
-      "time": "yesterday"
+      "title": "13 new city guides — Sakleshpur, Pusad, Gingee +10 more",
+      "desc": "104 published in the last 7 days, each live-verified.",
+      "time": "today"
     },
     {
       "tag": "Coverage",
       "tone": "blue",
-      "title": "983 city guides · 33 state hubs live",
+      "title": "996 city guides · 33 state hubs live",
       "desc": "18 portals on one backbone — news, jobs, exam prep, tools and coaching.",
       "time": "daily"
     },
