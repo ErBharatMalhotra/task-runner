@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:41:27.830Z",
+  "generatedAt": "2026-12-08T05:00:26.055Z",
   "cityGuides": 996,
   "stateHubs": 33,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-07T21:41:27.787Z",
+      "at": "2026-12-08T05:00:26.021Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -162,7 +162,7 @@
       "tone": "red",
       "title": "13 new city guides — Sakleshpur, Pusad, Gingee +10 more",
       "desc": "91 published in the last 7 days, each live-verified.",
-      "time": "today"
+      "time": "yesterday"
     },
     {
       "tag": "Coverage",
