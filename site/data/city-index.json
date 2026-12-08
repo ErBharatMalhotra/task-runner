@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T12:10:16.826Z",
-  "count": 996,
+  "generatedAt": "2026-12-08T14:45:57.295Z",
+  "count": 1009,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -322,6 +322,11 @@
       "url": "https://bharatdn.com/city/asansol-india/",
       "population": 563917
     },
+    "ashokenagar-kalyangarh": {
+      "name": "Ashokenagar Kalyangarh",
+      "url": "https://bharatdn.com/city/ashokenagar-kalyangarh/",
+      "population": 121592
+    },
     "ashoknagar-kalyangarh": {
       "name": "Ashoknagar Kalyangarh",
       "url": "https://bharatdn.com/city/ashoknagar-kalyangarh/",
@@ -406,6 +411,11 @@
       "name": "Baidyabati",
       "url": "https://bharatdn.com/city/baidyabati/",
       "population": 115504
+    },
+    "baidyabati-india": {
+      "name": "Baidyabati",
+      "url": "https://bharatdn.com/city/baidyabati-india/",
+      "population": 121110
     },
     "balasore": {
       "name": "Balasore",
@@ -567,10 +577,20 @@
       "url": "https://bharatdn.com/city/barshi/",
       "population": 118722
     },
+    "baruipur": {
+      "name": "Baruipur",
+      "url": "https://bharatdn.com/city/baruipur/",
+      "population": 53128
+    },
     "basavakalyan": {
       "name": "Basavakalyan",
       "url": "https://bharatdn.com/city/basavakalyan/",
       "population": 69717
+    },
+    "basirhat": {
+      "name": "Basirhat",
+      "url": "https://bharatdn.com/city/basirhat/",
+      "population": 125254
     },
     "basirhat-city": {
       "name": "Basirhat City",
@@ -1327,6 +1347,11 @@
       "url": "https://bharatdn.com/city/dharmavaram/",
       "population": 121874
     },
+    "dharmavaram-india": {
+      "name": "Dharmavaram",
+      "url": "https://bharatdn.com/city/dharmavaram-india/",
+      "population": 121874
+    },
     "dhaulpur": {
       "name": "Dhaulpur",
       "url": "https://bharatdn.com/city/dhaulpur/",
@@ -1792,6 +1817,11 @@
       "url": "https://bharatdn.com/city/halisahar/",
       "population": 128172
     },
+    "halisahar-india": {
+      "name": "Halisahar",
+      "url": "https://bharatdn.com/city/halisahar-india/",
+      "population": 124939
+    },
     "handwara-india": {
       "name": "Handwara",
       "url": "https://bharatdn.com/city/handwara-india/",
@@ -2015,6 +2045,11 @@
     "jagdalpur": {
       "name": "Jagdalpur",
       "url": "https://bharatdn.com/city/jagdalpur/",
+      "population": 125463
+    },
+    "jagdalpur-india": {
+      "name": "Jagdalpur",
+      "url": "https://bharatdn.com/city/jagdalpur-india/",
       "population": 125463
     },
     "jagtial": {
@@ -3192,6 +3227,11 @@
       "url": "https://bharatdn.com/city/nabadwip/",
       "population": 111123
     },
+    "nabadwip-india": {
+      "name": "Nabadwip",
+      "url": "https://bharatdn.com/city/nabadwip-india/",
+      "population": 125543
+    },
     "nadiad": {
       "name": "Nadiād",
       "url": "https://bharatdn.com/city/nadiad/",
@@ -3407,6 +3447,11 @@
       "url": "https://bharatdn.com/city/nimach/",
       "population": 128561
     },
+    "nirmal": {
+      "name": "Nirmal",
+      "url": "https://bharatdn.com/city/nirmal/",
+      "population": 88433
+    },
     "nizamabad": {
       "name": "Nizāmābād",
       "url": "https://bharatdn.com/city/nizamabad/",
@@ -3562,6 +3607,11 @@
       "url": "https://bharatdn.com/city/panvel/",
       "population": 195373
     },
+    "paralakhemundi": {
+      "name": "Paralakhemundi",
+      "url": "https://bharatdn.com/city/paralakhemundi/",
+      "population": 87152
+    },
     "parbhani": {
       "name": "Parbhani",
       "url": "https://bharatdn.com/city/parbhani/",
@@ -3576,6 +3626,11 @@
       "name": "Pātan",
       "url": "https://bharatdn.com/city/patan/",
       "population": 133737
+    },
+    "patan-india": {
+      "name": "Patan",
+      "url": "https://bharatdn.com/city/patan-india/",
+      "population": 125497
     },
     "pataudi": {
       "name": "Pataudi",
@@ -3766,6 +3821,11 @@
       "name": "Purnia",
       "url": "https://bharatdn.com/city/purnia-india/",
       "population": 310817
+    },
+    "purulia": {
+      "name": "Purulia",
+      "url": "https://bharatdn.com/city/purulia/",
+      "population": 121067
     },
     "puruliya": {
       "name": "Puruliya",
@@ -3986,6 +4046,11 @@
       "name": "Rishra",
       "url": "https://bharatdn.com/city/rishra/",
       "population": 117014
+    },
+    "rishra-india": {
+      "name": "Rishra",
+      "url": "https://bharatdn.com/city/rishra-india/",
+      "population": 124577
     },
     "robertsganj": {
       "name": "Robertsganj",

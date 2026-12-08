@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T12:10:16.387Z",
-  "count": 996,
-  "shown": 996,
+  "generatedAt": "2026-12-08T14:45:56.998Z",
+  "count": 1009,
+  "shown": 1009,
   "latest": {
-    "slug": "sakleshpur",
-    "name": "Sakleshpur",
-    "lat": 12.94119,
-    "lon": 75.78467,
-    "at": "2026-12-07T13:58:16.965Z"
+    "slug": "baruipur",
+    "name": "Baruipur",
+    "lat": 22.36544,
+    "lon": 88.4325,
+    "at": "2026-12-08T14:45:56.631Z"
   },
   "cities": [
     {
@@ -6851,6 +6851,26 @@
       "releasedAt": "2026-10-17T07:57:48.222Z"
     },
     {
+      "slug": "nabadwip-india",
+      "name": "Nabadwip",
+      "state": "India",
+      "lat": 23.408822222,
+      "lon": 88.365736111,
+      "pop": 125543,
+      "tier": 2,
+      "releasedAt": "2026-12-08T14:45:55.894Z"
+    },
+    {
+      "slug": "patan-india",
+      "name": "Patan",
+      "state": "India",
+      "lat": 23.85,
+      "lon": 72.116666666,
+      "pop": 125497,
+      "tier": 2,
+      "releasedAt": "2026-12-08T14:45:55.952Z"
+    },
+    {
       "slug": "jagdalpur",
       "name": "Jagdalpur",
       "state": "Chhattisgarh",
@@ -6861,6 +6881,36 @@
       "releasedAt": "2026-10-15T08:30:01.636Z"
     },
     {
+      "slug": "jagdalpur-india",
+      "name": "Jagdalpur",
+      "state": "Chhattisgarh",
+      "lat": 19.07,
+      "lon": 82.03,
+      "pop": 125463,
+      "tier": 2,
+      "releasedAt": "2026-12-08T14:45:56.010Z"
+    },
+    {
+      "slug": "basirhat",
+      "name": "Basirhat",
+      "state": "India",
+      "lat": 22.6611962,
+      "lon": 88.8660215,
+      "pop": 125254,
+      "tier": 2,
+      "releasedAt": "2026-12-08T14:45:56.070Z"
+    },
+    {
+      "slug": "halisahar-india",
+      "name": "Halisahar",
+      "state": "India",
+      "lat": 22.95,
+      "lon": 88.42,
+      "pop": 124939,
+      "tier": 2,
+      "releasedAt": "2026-12-08T14:45:56.132Z"
+    },
+    {
       "slug": "jagadhri",
       "name": "Jagādhri",
       "state": "Haryana",
@@ -6869,6 +6919,16 @@
       "pop": 124894,
       "tier": 2,
       "releasedAt": "2026-11-01T10:42:47.341Z"
+    },
+    {
+      "slug": "rishra-india",
+      "name": "Rishra",
+      "state": "West Bengal",
+      "lat": 22.71,
+      "lon": 88.35,
+      "pop": 124577,
+      "tier": 2,
+      "releasedAt": "2026-12-08T14:45:56.190Z"
     },
     {
       "slug": "kurichchi",
@@ -6921,6 +6981,16 @@
       "releasedAt": "2026-10-27T09:14:46.986Z"
     },
     {
+      "slug": "dharmavaram-india",
+      "name": "Dharmavaram",
+      "state": "Andhra Pradesh",
+      "lat": 14.4142,
+      "lon": 77.715,
+      "pop": 121874,
+      "tier": 2,
+      "releasedAt": "2026-12-08T14:45:56.248Z"
+    },
+    {
       "slug": "bhadreswar",
       "name": "Bhadreswar",
       "state": "West Bengal",
@@ -6951,6 +7021,16 @@
       "releasedAt": "2026-10-23T08:44:52.548Z"
     },
     {
+      "slug": "ashokenagar-kalyangarh",
+      "name": "Ashokenagar Kalyangarh",
+      "state": "West Bengal",
+      "lat": 22.833,
+      "lon": 88.633,
+      "pop": 121592,
+      "tier": 2,
+      "releasedAt": "2026-12-08T14:45:56.305Z"
+    },
+    {
       "slug": "chikkamagaluru",
       "name": "Chikkamagaluru",
       "state": "Karnataka",
@@ -6971,6 +7051,16 @@
       "releasedAt": "2026-10-18T08:13:10.965Z"
     },
     {
+      "slug": "baidyabati-india",
+      "name": "Baidyabati",
+      "state": "India",
+      "lat": 22.79,
+      "lon": 88.32,
+      "pop": 121110,
+      "tier": 2,
+      "releasedAt": "2026-12-08T14:45:56.362Z"
+    },
+    {
       "slug": "sawai-madhopur",
       "name": "Sawai Madhopur",
       "state": "Rajasthan",
@@ -6989,6 +7079,16 @@
       "pop": 121071,
       "tier": 2,
       "releasedAt": "2026-11-09T11:56:23.827Z"
+    },
+    {
+      "slug": "purulia",
+      "name": "Purulia",
+      "state": "India",
+      "lat": 23.333333333,
+      "lon": 86.366666666,
+      "pop": 121067,
+      "tier": 2,
+      "releasedAt": "2026-12-08T14:45:56.419Z"
     },
     {
       "slug": "mandoli",
@@ -8281,6 +8381,16 @@
       "releasedAt": "2026-11-11T11:19:22.330Z"
     },
     {
+      "slug": "nirmal",
+      "name": "Nirmal",
+      "state": "Telangana",
+      "lat": 19.09685,
+      "lon": 78.34407,
+      "pop": 88433,
+      "tier": 3,
+      "releasedAt": "2026-12-08T14:45:56.570Z"
+    },
+    {
       "slug": "deoband",
       "name": "Deoband",
       "state": "Uttar Pradesh",
@@ -8309,6 +8419,16 @@
       "pop": 87722,
       "tier": 3,
       "releasedAt": "2026-11-03T11:11:40.328Z"
+    },
+    {
+      "slug": "paralakhemundi",
+      "name": "Paralakhemundi",
+      "state": "Odisha",
+      "lat": 18.77619,
+      "lon": 84.09504,
+      "pop": 87152,
+      "tier": 3,
+      "releasedAt": "2026-12-08T14:45:56.508Z"
     },
     {
       "slug": "jharia",
@@ -9219,6 +9339,16 @@
       "pop": 53202,
       "tier": 3,
       "releasedAt": "2026-12-06T12:21:07.794Z"
+    },
+    {
+      "slug": "baruipur",
+      "name": "Baruipur",
+      "state": "West Bengal",
+      "lat": 22.36544,
+      "lon": 88.4325,
+      "pop": 53128,
+      "tier": 3,
+      "releasedAt": "2026-12-08T14:45:56.631Z"
     },
     {
       "slug": "dandeli",
