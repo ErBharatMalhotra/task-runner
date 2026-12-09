@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:24:49.284Z",
+  "generatedAt": "2026-12-09T05:07:50.156Z",
   "cityGuides": 1009,
   "stateHubs": 33,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-08T20:24:49.241Z",
+      "at": "2026-12-09T05:07:50.125Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -161,8 +161,8 @@
       "tag": "Network",
       "tone": "red",
       "title": "13 new city guides — Baruipur, Nirmal, Paralakhemundi +10 more",
-      "desc": "104 published in the last 7 days, each live-verified.",
-      "time": "today"
+      "desc": "91 published in the last 7 days, each live-verified.",
+      "time": "yesterday"
     },
     {
       "tag": "Coverage",
