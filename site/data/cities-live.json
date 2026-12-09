@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-09T13:23:04.335Z",
-  "count": 1009,
-  "shown": 1009,
+  "generatedAt": "2026-12-09T17:09:30.949Z",
+  "count": 1022,
+  "shown": 1022,
   "latest": {
-    "slug": "baruipur",
-    "name": "Baruipur",
-    "lat": 22.36544,
-    "lon": 88.4325,
-    "at": "2026-12-08T14:45:56.631Z"
+    "slug": "kumta",
+    "name": "Kumta",
+    "lat": 14.42853,
+    "lon": 74.4189,
+    "at": "2026-12-09T17:09:30.490Z"
   },
   "cities": [
     {
@@ -7091,6 +7091,16 @@
       "releasedAt": "2026-12-08T14:45:56.419Z"
     },
     {
+      "slug": "ghazipur-india",
+      "name": "Ghazipur",
+      "state": "Uttar Pradesh",
+      "lat": 25.583333333,
+      "lon": 83.566666666,
+      "pop": 121020,
+      "tier": 2,
+      "releasedAt": "2026-12-09T17:09:28.747Z"
+    },
+    {
       "slug": "mandoli",
       "name": "Mandoli",
       "state": "Delhi",
@@ -7141,6 +7151,16 @@
       "releasedAt": "2026-11-01T10:42:47.600Z"
     },
     {
+      "slug": "satara-india",
+      "name": "Satara",
+      "state": "Maharashtra",
+      "lat": 17.683333333,
+      "lon": 73.983333333,
+      "pop": 120079,
+      "tier": 2,
+      "releasedAt": "2026-12-09T17:09:28.817Z"
+    },
+    {
       "slug": "madhavaram",
       "name": "Madhavaram",
       "state": "Tamil Nadu",
@@ -7149,6 +7169,16 @@
       "pop": 119105,
       "tier": 2,
       "releasedAt": "2026-10-27T09:14:47.168Z"
+    },
+    {
+      "slug": "dabgram",
+      "name": "Dabgram",
+      "state": "West Bengal",
+      "lat": 26.6961,
+      "lon": 88.4571,
+      "pop": 119040,
+      "tier": 2,
+      "releasedAt": "2026-12-09T17:09:28.882Z"
     },
     {
       "slug": "dohad",
@@ -7161,6 +7191,16 @@
       "releasedAt": "2026-10-30T10:19:49.771Z"
     },
     {
+      "slug": "darjeeling-india",
+      "name": "Darjeeling",
+      "state": "India",
+      "lat": 27.0375,
+      "lon": 88.263055555,
+      "pop": 118805,
+      "tier": 2,
+      "releasedAt": "2026-12-09T17:09:28.949Z"
+    },
+    {
       "slug": "barshi",
       "name": "Barshi",
       "state": "Maharashtra",
@@ -7169,6 +7209,16 @@
       "pop": 118722,
       "tier": 2,
       "releasedAt": "2026-10-18T08:13:10.660Z"
+    },
+    {
+      "slug": "sopore",
+      "name": "Sopore",
+      "state": "India",
+      "lat": 34.286388888,
+      "lon": 74.462777777,
+      "pop": 118608,
+      "tier": 2,
+      "releasedAt": "2026-12-09T17:09:29.015Z"
     },
     {
       "slug": "adilabad",
@@ -7221,6 +7271,26 @@
       "releasedAt": "2026-11-01T10:42:47.680Z"
     },
     {
+      "slug": "gudivada-india",
+      "name": "Gudivada",
+      "state": "India",
+      "lat": 16.43,
+      "lon": 80.99,
+      "pop": 118167,
+      "tier": 2,
+      "releasedAt": "2026-12-09T17:09:29.080Z"
+    },
+    {
+      "slug": "balasore-india",
+      "name": "Balasore",
+      "state": "Odisha",
+      "lat": 21.492777777,
+      "lon": 86.933611111,
+      "pop": 118162,
+      "tier": 2,
+      "releasedAt": "2026-12-09T17:09:29.233Z"
+    },
+    {
       "slug": "baran",
       "name": "Bārān",
       "state": "Rajasthan",
@@ -7239,6 +7309,16 @@
       "pop": 117988,
       "tier": 2,
       "releasedAt": "2026-10-23T08:44:52.635Z"
+    },
+    {
+      "slug": "narmadapuram-india",
+      "name": "Narmadapuram",
+      "state": "Madhya Pradesh",
+      "lat": 22.75,
+      "lon": 77.72,
+      "pop": 117988,
+      "tier": 2,
+      "releasedAt": "2026-12-09T17:09:29.520Z"
     },
     {
       "slug": "amreli",
@@ -7269,6 +7349,16 @@
       "pop": 117489,
       "tier": 2,
       "releasedAt": "2026-10-15T08:30:01.850Z"
+    },
+    {
+      "slug": "adilabad-india",
+      "name": "Adilabad",
+      "state": "Telangana",
+      "lat": 19.669,
+      "lon": 78.53548,
+      "pop": 117167,
+      "tier": 2,
+      "releasedAt": "2026-12-09T17:09:29.588Z"
     },
     {
       "slug": "rishra",
@@ -7309,6 +7399,16 @@
       "pop": 116644,
       "tier": 2,
       "releasedAt": "2026-10-09T10:48:18.549Z"
+    },
+    {
+      "slug": "yavatmal-india",
+      "name": "Yavatmal",
+      "state": "India",
+      "lat": 20.4,
+      "lon": 78.133333333,
+      "pop": 116551,
+      "tier": 2,
+      "releasedAt": "2026-12-09T17:09:29.665Z"
     },
     {
       "slug": "barnala",
@@ -9411,6 +9511,16 @@
       "releasedAt": "2026-11-26T12:58:49.665Z"
     },
     {
+      "slug": "sardhana",
+      "name": "Sardhana",
+      "state": "Uttar Pradesh",
+      "lat": 29.14551,
+      "lon": 77.61433,
+      "pop": 49857,
+      "tier": 3,
+      "releasedAt": "2026-12-09T17:09:29.834Z"
+    },
+    {
       "slug": "koraput",
       "name": "Koraput",
       "state": "Odisha",
@@ -9619,6 +9729,16 @@
       "pop": 37475,
       "tier": 3,
       "releasedAt": "2026-10-06T10:37:29.708Z"
+    },
+    {
+      "slug": "kumta",
+      "name": "Kumta",
+      "state": "Karnataka",
+      "lat": 14.42853,
+      "lon": 74.4189,
+      "pop": 36719,
+      "tier": 3,
+      "releasedAt": "2026-12-09T17:09:30.490Z"
     },
     {
       "slug": "boisar",
@@ -9929,6 +10049,16 @@
       "pop": 21580,
       "tier": 3,
       "releasedAt": "2026-10-15T08:30:02.261Z"
+    },
+    {
+      "slug": "chotila",
+      "name": "Chotila",
+      "state": "Gujarat",
+      "lat": 22.42347,
+      "lon": 71.19641,
+      "pop": 21364,
+      "tier": 3,
+      "releasedAt": "2026-12-09T17:09:29.770Z"
     },
     {
       "slug": "alibag",

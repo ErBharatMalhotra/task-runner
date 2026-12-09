@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T13:23:04.734Z",
-  "count": 1009,
+  "generatedAt": "2026-12-09T17:09:31.310Z",
+  "count": 1022,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -16,6 +16,11 @@
       "name": "Adilabad",
       "url": "https://bharatdn.com/city/adilabad/",
       "population": 118526
+    },
+    "adilabad-india": {
+      "name": "Adilabad",
+      "url": "https://bharatdn.com/city/adilabad-india/",
+      "population": 117167
     },
     "adityapur": {
       "name": "Adityapur",
@@ -421,6 +426,11 @@
       "name": "Balasore",
       "url": "https://bharatdn.com/city/balasore/",
       "population": 144373
+    },
+    "balasore-india": {
+      "name": "Balasore",
+      "url": "https://bharatdn.com/city/balasore-india/",
+      "population": 118162
     },
     "bali": {
       "name": "Bāli",
@@ -1147,6 +1157,11 @@
       "url": "https://bharatdn.com/city/chittorgarh/",
       "population": 116406
     },
+    "chotila": {
+      "name": "Chotila",
+      "url": "https://bharatdn.com/city/chotila/",
+      "population": 21364
+    },
     "churu": {
       "name": "Chūru",
       "url": "https://bharatdn.com/city/churu/",
@@ -1197,6 +1212,11 @@
       "url": "https://bharatdn.com/city/cuttack-india/",
       "population": 606007
     },
+    "dabgram": {
+      "name": "Dabgram",
+      "url": "https://bharatdn.com/city/dabgram/",
+      "population": 119040
+    },
     "dadri": {
       "name": "Dadri",
       "url": "https://bharatdn.com/city/dadri/",
@@ -1231,6 +1251,11 @@
       "name": "Darjeeling",
       "url": "https://bharatdn.com/city/darjeeling/",
       "population": 120414
+    },
+    "darjeeling-india": {
+      "name": "Darjeeling",
+      "url": "https://bharatdn.com/city/darjeeling-india/",
+      "population": 118805
     },
     "datia": {
       "name": "Datia",
@@ -1627,6 +1652,11 @@
       "url": "https://bharatdn.com/city/ghazipur/",
       "population": 103095
     },
+    "ghazipur-india": {
+      "name": "Ghazipur",
+      "url": "https://bharatdn.com/city/ghazipur-india/",
+      "population": 121020
+    },
     "gingee": {
       "name": "Gingee",
       "url": "https://bharatdn.com/city/gingee/",
@@ -1705,6 +1735,11 @@
     "gudivada": {
       "name": "Gudivāda",
       "url": "https://bharatdn.com/city/gudivada/",
+      "population": 118167
+    },
+    "gudivada-india": {
+      "name": "Gudivada",
+      "url": "https://bharatdn.com/city/gudivada-india/",
       "population": 118167
     },
     "gudiyatham": {
@@ -2707,6 +2742,11 @@
       "url": "https://bharatdn.com/city/kumbakonam/",
       "population": 167155
     },
+    "kumta": {
+      "name": "Kumta",
+      "url": "https://bharatdn.com/city/kumta/",
+      "population": 36719
+    },
     "kuppam": {
       "name": "Kuppam",
       "url": "https://bharatdn.com/city/kuppam/",
@@ -3370,6 +3410,11 @@
     "narmadapuram": {
       "name": "Narmadapuram",
       "url": "https://bharatdn.com/city/narmadapuram/",
+      "population": 117988
+    },
+    "narmadapuram-india": {
+      "name": "Narmadapuram",
+      "url": "https://bharatdn.com/city/narmadapuram-india/",
       "population": 117988
     },
     "narnaul": {
@@ -4182,6 +4227,11 @@
       "url": "https://bharatdn.com/city/santipur/",
       "population": 151777
     },
+    "sardhana": {
+      "name": "Sardhana",
+      "url": "https://bharatdn.com/city/sardhana/",
+      "population": 49857
+    },
     "sasaram": {
       "name": "Sasarām",
       "url": "https://bharatdn.com/city/sasaram/",
@@ -4191,6 +4241,11 @@
       "name": "Satara",
       "url": "https://bharatdn.com/city/satara/",
       "population": 120195
+    },
+    "satara-india": {
+      "name": "Satara",
+      "url": "https://bharatdn.com/city/satara-india/",
+      "population": 120079
     },
     "sathyamangalam": {
       "name": "Sathyamangalam",
@@ -4431,6 +4486,11 @@
       "name": "Sonīpat",
       "url": "https://bharatdn.com/city/sonipat/",
       "population": 289333
+    },
+    "sopore": {
+      "name": "Sopore",
+      "url": "https://bharatdn.com/city/sopore/",
+      "population": 118608
     },
     "south-dum-dum": {
       "name": "South Dum Dum",
@@ -5036,6 +5096,11 @@
       "name": "Yavatmal",
       "url": "https://bharatdn.com/city/yavatmal/",
       "population": 128175
+    },
+    "yavatmal-india": {
+      "name": "Yavatmal",
+      "url": "https://bharatdn.com/city/yavatmal-india/",
+      "population": 116551
     },
     "yelahanka": {
       "name": "Yelahanka",
