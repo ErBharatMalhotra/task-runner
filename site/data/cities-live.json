@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T15:49:49.493Z",
-  "count": 1022,
-  "shown": 1022,
+  "generatedAt": "2026-12-10T18:42:49.420Z",
+  "count": 1035,
+  "shown": 1035,
   "latest": {
-    "slug": "kumta",
-    "name": "Kumta",
-    "lat": 14.42853,
-    "lon": 74.4189,
-    "at": "2026-12-09T17:09:30.490Z"
+    "slug": "koyilandy",
+    "name": "Koyilandy",
+    "lat": 11.4381,
+    "lon": 75.69306,
+    "at": "2026-12-10T18:42:48.779Z"
   },
   "cities": [
     {
@@ -7411,6 +7411,16 @@
       "releasedAt": "2026-12-09T17:09:29.665Z"
     },
     {
+      "slug": "titagarh-india",
+      "name": "Titagarh",
+      "state": "India",
+      "lat": 22.74,
+      "lon": 88.37,
+      "pop": 116541,
+      "tier": 2,
+      "releasedAt": "2026-12-10T18:42:47.755Z"
+    },
+    {
       "slug": "barnala",
       "name": "Barnāla",
       "state": "Punjab",
@@ -7441,6 +7451,16 @@
       "releasedAt": "2026-10-06T10:37:29.076Z"
     },
     {
+      "slug": "chittorgarh-india",
+      "name": "Chittorgarh",
+      "state": "Rajasthan",
+      "lat": 24.889444444,
+      "lon": 74.623888888,
+      "pop": 116406,
+      "tier": 2,
+      "releasedAt": "2026-12-10T18:42:47.832Z"
+    },
+    {
       "slug": "tinsukia",
       "name": "Tinsukia",
       "state": "Assam",
@@ -7449,6 +7469,16 @@
       "pop": 116322,
       "tier": 2,
       "releasedAt": "2026-10-15T08:30:02.146Z"
+    },
+    {
+      "slug": "narasaraopet-india",
+      "name": "Narasaraopet",
+      "state": "Andhra Pradesh",
+      "lat": 16.236,
+      "lon": 80.054,
+      "pop": 116250,
+      "tier": 2,
+      "releasedAt": "2026-12-10T18:42:47.919Z"
     },
     {
       "slug": "khargone",
@@ -7481,6 +7511,16 @@
       "releasedAt": "2026-10-26T09:14:28.801Z"
     },
     {
+      "slug": "dum-dum-india",
+      "name": "Dum Dum",
+      "state": "West Bengal",
+      "lat": 22.633333333,
+      "lon": 88.422777777,
+      "pop": 114786,
+      "tier": 2,
+      "releasedAt": "2026-12-10T18:42:48.000Z"
+    },
+    {
       "slug": "gangavati",
       "name": "Gangavati",
       "state": "Karnataka",
@@ -7499,6 +7539,16 @@
       "pop": 114608,
       "tier": 2,
       "releasedAt": "2026-10-17T07:57:47.963Z"
+    },
+    {
+      "slug": "ambikapur-india",
+      "name": "Ambikapur",
+      "state": "Chhattisgarh",
+      "lat": 23.12,
+      "lon": 83.2,
+      "pop": 114575,
+      "tier": 2,
+      "releasedAt": "2026-12-10T18:42:48.084Z"
     },
     {
       "slug": "giridih",
@@ -7591,6 +7641,16 @@
       "releasedAt": "2026-10-25T08:37:40.440Z"
     },
     {
+      "slug": "dharashiv-india",
+      "name": "Dharashiv",
+      "state": "India",
+      "lat": 18.166666666,
+      "lon": 76.05,
+      "pop": 112085,
+      "tier": 2,
+      "releasedAt": "2026-12-10T18:42:48.167Z"
+    },
+    {
       "slug": "port-blair",
       "name": "Port Blair",
       "state": "Andaman and Nicobar",
@@ -7639,6 +7699,16 @@
       "pop": 111475,
       "tier": 2,
       "releasedAt": "2026-10-19T09:11:35.726Z"
+    },
+    {
+      "slug": "champdani",
+      "name": "Champdani",
+      "state": "West Bengal",
+      "lat": 22.8,
+      "lon": 88.37,
+      "pop": 111251,
+      "tier": 2,
+      "releasedAt": "2026-12-10T18:42:48.248Z"
     },
     {
       "slug": "deesa",
@@ -7701,6 +7771,16 @@
       "releasedAt": "2026-10-11T13:50:45.431Z"
     },
     {
+      "slug": "mancherial-india",
+      "name": "Mancherial",
+      "state": "India",
+      "lat": 18.872080555,
+      "lon": 79.447211111,
+      "pop": 110000,
+      "tier": 2,
+      "releasedAt": "2026-12-10T18:42:48.330Z"
+    },
+    {
       "slug": "sehore",
       "name": "Sehore",
       "state": "Madhya Pradesh",
@@ -7711,6 +7791,16 @@
       "releasedAt": "2026-10-14T08:56:10.234Z"
     },
     {
+      "slug": "bangaon-india",
+      "name": "Bangaon",
+      "state": "West Bengal",
+      "lat": 23.0434655,
+      "lon": 88.8317765,
+      "pop": 108864,
+      "tier": 2,
+      "releasedAt": "2026-12-10T18:42:48.411Z"
+    },
+    {
       "slug": "kanpur-cantonment",
       "name": "Kanpur Cantonment",
       "state": "Uttar Pradesh",
@@ -7719,6 +7809,16 @@
       "pop": 108534,
       "tier": 2,
       "releasedAt": "2026-11-11T11:19:21.823Z"
+    },
+    {
+      "slug": "anantnag-india",
+      "name": "Anantnag",
+      "state": "Jammu and Kashmir",
+      "lat": 33.73,
+      "lon": 75.15,
+      "pop": 108505,
+      "tier": 2,
+      "releasedAt": "2026-12-10T18:42:48.490Z"
     },
     {
       "slug": "bansbaria",
@@ -9001,6 +9101,16 @@
       "releasedAt": "2026-10-23T08:44:52.866Z"
     },
     {
+      "slug": "koyilandy",
+      "name": "Koyilandy",
+      "state": "Kerala",
+      "lat": 11.4381,
+      "lon": 75.69306,
+      "pop": 71873,
+      "tier": 3,
+      "releasedAt": "2026-12-10T18:42:48.779Z"
+    },
+    {
       "slug": "krishnagiri",
       "name": "Krishnagiri",
       "state": "Tamil Nadu",
@@ -9179,6 +9289,16 @@
       "pop": 65314,
       "tier": 3,
       "releasedAt": "2026-10-17T07:57:48.866Z"
+    },
+    {
+      "slug": "baheri",
+      "name": "Baheri",
+      "state": "Uttar Pradesh",
+      "lat": 28.77416,
+      "lon": 79.4974,
+      "pop": 63953,
+      "tier": 3,
+      "releasedAt": "2026-12-10T18:42:48.691Z"
     },
     {
       "slug": "dhubri",
@@ -9539,6 +9659,16 @@
       "pop": 47329,
       "tier": 3,
       "releasedAt": "2026-10-06T10:37:29.796Z"
+    },
+    {
+      "slug": "patancheru",
+      "name": "Patancheru",
+      "state": "Telangana",
+      "lat": 17.53334,
+      "lon": 78.2645,
+      "pop": 46821,
+      "tier": 3,
+      "releasedAt": "2026-12-10T18:42:48.613Z"
     },
     {
       "slug": "chhatarpur-delhi",

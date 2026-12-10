@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T15:49:49.946Z",
-  "count": 1022,
+  "generatedAt": "2026-12-10T18:42:49.893Z",
+  "count": 1035,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -207,6 +207,11 @@
       "url": "https://bharatdn.com/city/ambikapur/",
       "population": 121071
     },
+    "ambikapur-india": {
+      "name": "Ambikapur",
+      "url": "https://bharatdn.com/city/ambikapur-india/",
+      "population": 114575
+    },
     "ambur": {
       "name": "Ambur",
       "url": "https://bharatdn.com/city/ambur/",
@@ -266,6 +271,11 @@
       "name": "Anantnag",
       "url": "https://bharatdn.com/city/anantnag/",
       "population": 150592
+    },
+    "anantnag-india": {
+      "name": "Anantnag",
+      "url": "https://bharatdn.com/city/anantnag-india/",
+      "population": 108505
     },
     "anchuthengu": {
       "name": "anchuthengu",
@@ -402,6 +412,11 @@
       "url": "https://bharatdn.com/city/baharampur/",
       "population": 180547
     },
+    "baheri": {
+      "name": "Baheri",
+      "url": "https://bharatdn.com/city/baheri/",
+      "population": 63953
+    },
     "bahraich": {
       "name": "Bahraich",
       "url": "https://bharatdn.com/city/bahraich/",
@@ -491,6 +506,11 @@
       "name": "Bangaon",
       "url": "https://bharatdn.com/city/bangaon-bihar/",
       "population": 60000
+    },
+    "bangaon-india": {
+      "name": "Bangaon",
+      "url": "https://bharatdn.com/city/bangaon-india/",
+      "population": 108864
     },
     "bankura": {
       "name": "Bānkura",
@@ -1022,6 +1042,11 @@
       "url": "https://bharatdn.com/city/chalisgaon/",
       "population": 97551
     },
+    "champdani": {
+      "name": "Champdani",
+      "url": "https://bharatdn.com/city/champdani/",
+      "population": 111251
+    },
     "chandannagar": {
       "name": "Chandannagar",
       "url": "https://bharatdn.com/city/chandannagar/",
@@ -1155,6 +1180,11 @@
     "chittorgarh": {
       "name": "Chittorgarh",
       "url": "https://bharatdn.com/city/chittorgarh/",
+      "population": 116406
+    },
+    "chittorgarh-india": {
+      "name": "Chittorgarh",
+      "url": "https://bharatdn.com/city/chittorgarh-india/",
       "population": 116406
     },
     "chotila": {
@@ -1362,6 +1392,11 @@
       "url": "https://bharatdn.com/city/dharashiv/",
       "population": 112085
     },
+    "dharashiv-india": {
+      "name": "Dharashiv",
+      "url": "https://bharatdn.com/city/dharashiv-india/",
+      "population": 112085
+    },
     "dharmapuri": {
       "name": "Dharmapuri",
       "url": "https://bharatdn.com/city/dharmapuri/",
@@ -1451,6 +1486,11 @@
       "name": "Dum Dum",
       "url": "https://bharatdn.com/city/dum-dum/",
       "population": 122719
+    },
+    "dum-dum-india": {
+      "name": "Dum Dum",
+      "url": "https://bharatdn.com/city/dum-dum-india/",
+      "population": 114786
     },
     "durg": {
       "name": "Durg",
@@ -2697,6 +2737,11 @@
       "url": "https://bharatdn.com/city/kovilpatti/",
       "population": 95057
     },
+    "koyilandy": {
+      "name": "Koyilandy",
+      "url": "https://bharatdn.com/city/koyilandy/",
+      "population": 71873
+    },
     "kozhikode": {
       "name": "Kozhikode",
       "url": "https://bharatdn.com/city/kozhikode/",
@@ -2981,6 +3026,11 @@
       "name": "Mancherial",
       "url": "https://bharatdn.com/city/mancherial/",
       "population": 89935
+    },
+    "mancherial-india": {
+      "name": "Mancherial",
+      "url": "https://bharatdn.com/city/mancherial-india/",
+      "population": 110000
     },
     "mandoli": {
       "name": "Mandoli",
@@ -3402,6 +3452,11 @@
       "url": "https://bharatdn.com/city/narasaraopet/",
       "population": 117489
     },
+    "narasaraopet-india": {
+      "name": "Narasaraopet",
+      "url": "https://bharatdn.com/city/narasaraopet-india/",
+      "population": 116250
+    },
     "narela": {
       "name": "Narela",
       "url": "https://bharatdn.com/city/narela/",
@@ -3676,6 +3731,11 @@
       "name": "Patan",
       "url": "https://bharatdn.com/city/patan-india/",
       "population": 125497
+    },
+    "patancheru": {
+      "name": "Patancheru",
+      "url": "https://bharatdn.com/city/patancheru/",
+      "population": 46821
     },
     "pataudi": {
       "name": "Pataudi",
@@ -4786,6 +4846,11 @@
       "name": "Titagarh",
       "url": "https://bharatdn.com/city/titagarh/",
       "population": 127751
+    },
+    "titagarh-india": {
+      "name": "Titagarh",
+      "url": "https://bharatdn.com/city/titagarh-india/",
+      "population": 116541
     },
     "tonk": {
       "name": "Tonk",
