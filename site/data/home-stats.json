@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:13:52.111Z",
+  "generatedAt": "2026-12-11T10:11:33.330Z",
   "cityGuides": 1035,
   "stateHubs": 33,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-11T06:13:52.076Z",
+      "at": "2026-12-11T10:11:33.302Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -162,7 +162,7 @@
       "tone": "red",
       "title": "13 new city guides — Koyilandy, Baheri, Patancheru +10 more",
       "desc": "91 published in the last 7 days, each live-verified.",
-      "time": "today"
+      "time": "yesterday"
     },
     {
       "tag": "Coverage",
