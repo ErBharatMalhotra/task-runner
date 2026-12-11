@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T17:00:24.998Z",
-  "count": 1035,
+  "generatedAt": "2026-12-11T19:57:01.721Z",
+  "count": 1048,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -732,6 +732,11 @@
       "url": "https://bharatdn.com/city/bhadrak/",
       "population": 121338
     },
+    "bhadrak-india": {
+      "name": "Bhadrak",
+      "url": "https://bharatdn.com/city/bhadrak-india/",
+      "population": 107463
+    },
     "bhadravati": {
       "name": "Bhadravati",
       "url": "https://bharatdn.com/city/bhadravati/",
@@ -901,6 +906,11 @@
       "name": "Bhuj",
       "url": "https://bharatdn.com/city/bhuj-india/",
       "population": 188236
+    },
+    "bhuragaon": {
+      "name": "Bhuragaon",
+      "url": "https://bharatdn.com/city/bhuragaon/",
+      "population": 106140
     },
     "bhusawal": {
       "name": "Bhusawal",
@@ -1111,6 +1121,11 @@
       "name": "Chennai",
       "url": "https://bharatdn.com/city/chennai/",
       "population": 4646732
+    },
+    "cherthala": {
+      "name": "Cherthala",
+      "url": "https://bharatdn.com/city/cherthala/",
+      "population": 45827
     },
     "cheyyur": {
       "name": "Cheyyur",
@@ -1772,6 +1787,11 @@
       "url": "https://bharatdn.com/city/greater-noida/",
       "population": 293908
     },
+    "greater-noida-india": {
+      "name": "Greater Noida",
+      "url": "https://bharatdn.com/city/greater-noida-india/",
+      "population": 107676
+    },
     "gudivada": {
       "name": "Gudivāda",
       "url": "https://bharatdn.com/city/gudivada/",
@@ -2192,6 +2212,11 @@
       "url": "https://bharatdn.com/city/jalpaiguri/",
       "population": 107832
     },
+    "jalpaiguri-india": {
+      "name": "Jalpaiguri",
+      "url": "https://bharatdn.com/city/jalpaiguri-india/",
+      "population": 107341
+    },
     "jamalpur": {
       "name": "Jamālpur",
       "url": "https://bharatdn.com/city/jamalpur/",
@@ -2487,6 +2512,11 @@
       "url": "https://bharatdn.com/city/karaikudi/",
       "population": 181851
     },
+    "karaikudi-india": {
+      "name": "Karaikudi",
+      "url": "https://bharatdn.com/city/karaikudi-india/",
+      "population": 106714
+    },
     "karauli": {
       "name": "Karauli",
       "url": "https://bharatdn.com/city/karauli/",
@@ -2596,6 +2626,11 @@
       "name": "Kharagpur",
       "url": "https://bharatdn.com/city/kharagpur-india/",
       "population": 207604
+    },
+    "khardah": {
+      "name": "Khardah",
+      "url": "https://bharatdn.com/city/khardah/",
+      "population": 108496
     },
     "khardaha": {
       "name": "Khardaha",
@@ -3152,6 +3187,11 @@
       "url": "https://bharatdn.com/city/miryalaguda/",
       "population": 104918
     },
+    "miryalaguda-india": {
+      "name": "Miryalaguda",
+      "url": "https://bharatdn.com/city/miryalaguda-india/",
+      "population": 104918
+    },
     "mirzapur": {
       "name": "Mirzāpur",
       "url": "https://bharatdn.com/city/mirzapur/",
@@ -3517,6 +3557,11 @@
       "url": "https://bharatdn.com/city/nazareth/",
       "population": 16584
     },
+    "nelamangala": {
+      "name": "Nelamangala",
+      "url": "https://bharatdn.com/city/nelamangala/",
+      "population": 37232
+    },
     "nellore": {
       "name": "Nellore",
       "url": "https://bharatdn.com/city/nellore/",
@@ -3541,6 +3586,11 @@
       "name": "Neyveli",
       "url": "https://bharatdn.com/city/neyveli/",
       "population": 179150
+    },
+    "neyveli-india": {
+      "name": "Neyveli",
+      "url": "https://bharatdn.com/city/neyveli-india/",
+      "population": 105687
     },
     "nimach": {
       "name": "Nimach",
@@ -4327,6 +4377,11 @@
       "url": "https://bharatdn.com/city/saugor/",
       "population": 274556
     },
+    "saundatti": {
+      "name": "Saundatti",
+      "url": "https://bharatdn.com/city/saundatti/",
+      "population": 41215
+    },
     "sawai-madhopur": {
       "name": "Sawai Madhopur",
       "url": "https://bharatdn.com/city/sawai-madhopur/",
@@ -4642,10 +4697,20 @@
       "url": "https://bharatdn.com/city/suriapet/",
       "population": 111729
     },
+    "suryapet": {
+      "name": "Suryapet",
+      "url": "https://bharatdn.com/city/suryapet/",
+      "population": 106805
+    },
     "tadepalligudem": {
       "name": "Tadepalligudem",
       "url": "https://bharatdn.com/city/tadepalligudem/",
       "population": 112655
+    },
+    "tadipatri": {
+      "name": "Tadipatri",
+      "url": "https://bharatdn.com/city/tadipatri/",
+      "population": 108171
     },
     "tadpatri": {
       "name": "Tadpatri",

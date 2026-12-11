@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T17:00:24.633Z",
-  "count": 1035,
-  "shown": 1035,
+  "generatedAt": "2026-12-11T19:57:01.257Z",
+  "count": 1048,
+  "shown": 1048,
   "latest": {
-    "slug": "koyilandy",
-    "name": "Koyilandy",
-    "lat": 11.4381,
-    "lon": 75.69306,
-    "at": "2026-12-10T18:42:48.779Z"
+    "slug": "nelamangala",
+    "name": "Nelamangala",
+    "lat": 13.09978,
+    "lon": 77.39364,
+    "at": "2026-12-11T19:57:00.648Z"
   },
   "cities": [
     {
@@ -7821,6 +7821,16 @@
       "releasedAt": "2026-12-10T18:42:48.490Z"
     },
     {
+      "slug": "khardah",
+      "name": "Khardah",
+      "state": "India",
+      "lat": 22.72,
+      "lon": 88.38,
+      "pop": 108496,
+      "tier": 2,
+      "releasedAt": "2026-12-11T19:56:59.680Z"
+    },
+    {
       "slug": "bansbaria",
       "name": "Bānsbāria",
       "state": "West Bengal",
@@ -7841,6 +7851,16 @@
       "releasedAt": "2026-10-28T09:55:17.811Z"
     },
     {
+      "slug": "tadipatri",
+      "name": "Tadipatri",
+      "state": "India",
+      "lat": 14.909722222,
+      "lon": 78.008333333,
+      "pop": 108171,
+      "tier": 2,
+      "releasedAt": "2026-12-11T19:56:59.755Z"
+    },
+    {
       "slug": "jalpaiguri",
       "name": "Jalpāiguri",
       "state": "West Bengal",
@@ -7849,6 +7869,36 @@
       "pop": 107832,
       "tier": 2,
       "releasedAt": "2026-11-02T11:31:56.256Z"
+    },
+    {
+      "slug": "greater-noida-india",
+      "name": "Greater Noida",
+      "state": "India",
+      "lat": 28.496152777,
+      "lon": 77.536011111,
+      "pop": 107676,
+      "tier": 2,
+      "releasedAt": "2026-12-11T19:56:59.831Z"
+    },
+    {
+      "slug": "bhadrak-india",
+      "name": "Bhadrak",
+      "state": "Odisha",
+      "lat": 21.052777777,
+      "lon": 86.52,
+      "pop": 107463,
+      "tier": 2,
+      "releasedAt": "2026-12-11T19:56:59.906Z"
+    },
+    {
+      "slug": "jalpaiguri-india",
+      "name": "Jalpaiguri",
+      "state": "India",
+      "lat": 26.516666666,
+      "lon": 88.733333333,
+      "pop": 107341,
+      "tier": 2,
+      "releasedAt": "2026-12-11T19:56:59.983Z"
     },
     {
       "slug": "mangalagiri",
@@ -7861,6 +7911,26 @@
       "releasedAt": "2026-10-22T08:49:08.196Z"
     },
     {
+      "slug": "suryapet",
+      "name": "Suryapet",
+      "state": "India",
+      "lat": 17.15,
+      "lon": 79.6167,
+      "pop": 106805,
+      "tier": 2,
+      "releasedAt": "2026-12-11T19:57:00.059Z"
+    },
+    {
+      "slug": "karaikudi-india",
+      "name": "Karaikudi",
+      "state": "India",
+      "lat": 10.06666667,
+      "lon": 78.78333333,
+      "pop": 106714,
+      "tier": 2,
+      "releasedAt": "2026-12-11T19:57:00.148Z"
+    },
+    {
       "slug": "ranebennur",
       "name": "Ranebennur",
       "state": "Karnataka",
@@ -7869,6 +7939,16 @@
       "pop": 106406,
       "tier": 2,
       "releasedAt": "2026-10-25T08:37:40.758Z"
+    },
+    {
+      "slug": "bhuragaon",
+      "name": "Bhuragaon",
+      "state": "Assam",
+      "lat": 26.404306,
+      "lon": 92.233782,
+      "pop": 106140,
+      "tier": 2,
+      "releasedAt": "2026-12-11T19:57:00.228Z"
     },
     {
       "slug": "khurja",
@@ -7889,6 +7969,16 @@
       "pop": 105782,
       "tier": 2,
       "releasedAt": "2026-10-16T08:23:37.349Z"
+    },
+    {
+      "slug": "neyveli-india",
+      "name": "Neyveli",
+      "state": "Tamil Nadu",
+      "lat": 11.6,
+      "lon": 79.48,
+      "pop": 105687,
+      "tier": 2,
+      "releasedAt": "2026-12-11T19:57:00.304Z"
     },
     {
       "slug": "ponnani",
@@ -7969,6 +8059,16 @@
       "pop": 104918,
       "tier": 2,
       "releasedAt": "2026-10-18T08:13:10.426Z"
+    },
+    {
+      "slug": "miryalaguda-india",
+      "name": "Miryalaguda",
+      "state": "India",
+      "lat": 16.525,
+      "lon": 79.354,
+      "pop": 104918,
+      "tier": 2,
+      "releasedAt": "2026-12-11T19:57:00.381Z"
     },
     {
       "slug": "soyibug",
@@ -9701,6 +9801,16 @@
       "releasedAt": "2026-11-09T11:56:24.341Z"
     },
     {
+      "slug": "cherthala",
+      "name": "Cherthala",
+      "state": "Kerala",
+      "lat": 9.68444,
+      "lon": 76.33558,
+      "pop": 45827,
+      "tier": 3,
+      "releasedAt": "2026-12-11T19:57:00.573Z"
+    },
+    {
       "slug": "coonoor",
       "name": "Coonoor",
       "state": "Tamil Nadu",
@@ -9791,6 +9901,16 @@
       "releasedAt": "2026-11-14T10:45:34.545Z"
     },
     {
+      "slug": "saundatti",
+      "name": "Saundatti",
+      "state": "Karnataka",
+      "lat": 15.76615,
+      "lon": 75.11778,
+      "pop": 41215,
+      "tier": 3,
+      "releasedAt": "2026-12-11T19:57:00.496Z"
+    },
+    {
       "slug": "solan",
       "name": "Solan",
       "state": "Himachal Pradesh",
@@ -9859,6 +9979,16 @@
       "pop": 37475,
       "tier": 3,
       "releasedAt": "2026-10-06T10:37:29.708Z"
+    },
+    {
+      "slug": "nelamangala",
+      "name": "Nelamangala",
+      "state": "Karnataka",
+      "lat": 13.09978,
+      "lon": 77.39364,
+      "pop": 37232,
+      "tier": 3,
+      "releasedAt": "2026-12-11T19:57:00.648Z"
     },
     {
       "slug": "kumta",
