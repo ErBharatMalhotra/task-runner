@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:49:08.937Z",
+  "generatedAt": "2026-12-12T10:58:58.548Z",
   "cityGuides": 1048,
   "stateHubs": 33,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-12T05:49:08.908Z",
+      "at": "2026-12-12T10:58:58.516Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -162,7 +162,7 @@
       "tone": "red",
       "title": "13 new city guides — Nelamangala, Cherthala, Saundatti +10 more",
       "desc": "104 published in the last 7 days, each live-verified.",
-      "time": "today"
+      "time": "yesterday"
     },
     {
       "tag": "Coverage",
