@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-12T15:58:34.125Z",
-  "count": 1048,
-  "shown": 1048,
+  "generatedAt": "2026-12-12T18:43:58.964Z",
+  "count": 1061,
+  "shown": 1061,
   "latest": {
-    "slug": "nelamangala",
-    "name": "Nelamangala",
-    "lat": 13.09978,
-    "lon": 77.39364,
-    "at": "2026-12-11T19:57:00.648Z"
+    "slug": "supaul",
+    "name": "Supaul",
+    "lat": 26.11527,
+    "lon": 86.59509,
+    "at": "2026-12-12T18:43:58.480Z"
   },
   "cities": [
     {
@@ -8071,6 +8071,16 @@
       "releasedAt": "2026-12-11T19:57:00.381Z"
     },
     {
+      "slug": "tadepalligudem-india",
+      "name": "Tadepalligudem",
+      "state": "Andhra Pradesh",
+      "lat": 16.81,
+      "lon": 81.527,
+      "pop": 104032,
+      "tier": 2,
+      "releasedAt": "2026-12-12T18:43:57.662Z"
+    },
+    {
       "slug": "soyibug",
       "name": "Soyībug",
       "state": "Jammu and Kashmir",
@@ -8089,6 +8099,16 @@
       "pop": 103930,
       "tier": 2,
       "releasedAt": "2026-11-02T11:31:56.516Z"
+    },
+    {
+      "slug": "bansberia",
+      "name": "Bansberia",
+      "state": "West Bengal",
+      "lat": 22.97,
+      "lon": 88.4,
+      "pop": 103920,
+      "tier": 2,
+      "releasedAt": "2026-12-12T18:43:57.726Z"
     },
     {
       "slug": "roorkee",
@@ -8131,6 +8151,16 @@
       "releasedAt": "2026-11-02T11:31:56.595Z"
     },
     {
+      "slug": "bundi-india",
+      "name": "Bundi",
+      "state": "India",
+      "lat": 25.438333333,
+      "lon": 75.637222222,
+      "pop": 103286,
+      "tier": 2,
+      "releasedAt": "2026-12-12T18:43:57.791Z"
+    },
+    {
       "slug": "jahanabad-bihar",
       "name": "Jahānābād",
       "state": "Bihar",
@@ -8139,6 +8169,16 @@
       "pop": 103202,
       "tier": 2,
       "releasedAt": "2026-11-10T11:30:01.554Z"
+    },
+    {
+      "slug": "jehanabad",
+      "name": "Jehanabad",
+      "state": "India",
+      "lat": 25.213611111,
+      "lon": 84.987222222,
+      "pop": 103202,
+      "tier": 2,
+      "releasedAt": "2026-12-12T18:43:57.857Z"
     },
     {
       "slug": "kashipur",
@@ -8179,6 +8219,16 @@
       "pop": 102905,
       "tier": 2,
       "releasedAt": "2026-10-11T10:13:23.121Z"
+    },
+    {
+      "slug": "nagapattinam-india",
+      "name": "Nagapattinam",
+      "state": "Tamil Nadu",
+      "lat": 10.766666666,
+      "lon": 79.833333333,
+      "pop": 102905,
+      "tier": 2,
+      "releasedAt": "2026-12-12T18:43:57.922Z"
     },
     {
       "slug": "buxar",
@@ -8231,6 +8281,26 @@
       "releasedAt": "2026-11-10T11:30:01.709Z"
     },
     {
+      "slug": "aurangabad-590550",
+      "name": "Aurangabad",
+      "state": "India",
+      "lat": 24.75,
+      "lon": 84.37,
+      "pop": 102244,
+      "tier": 2,
+      "releasedAt": "2026-12-12T18:43:57.986Z"
+    },
+    {
+      "slug": "kapurthala",
+      "name": "Kapurthala",
+      "state": "India",
+      "lat": 31.38,
+      "lon": 75.381111111,
+      "pop": 101854,
+      "tier": 2,
+      "releasedAt": "2026-12-12T18:43:58.050Z"
+    },
+    {
       "slug": "hinganghat",
       "name": "Hinganghāt",
       "state": "Maharashtra",
@@ -8251,6 +8321,16 @@
       "releasedAt": "2026-10-21T08:47:11.102Z"
     },
     {
+      "slug": "bhadreswar-india",
+      "name": "Bhadreswar",
+      "state": "West Bengal",
+      "lat": 22.82,
+      "lon": 88.35,
+      "pop": 101477,
+      "tier": 2,
+      "releasedAt": "2026-12-12T18:43:58.113Z"
+    },
+    {
       "slug": "chilakalurupet",
       "name": "Chilakalūrupet",
       "state": "Andhra Pradesh",
@@ -8259,6 +8339,16 @@
       "pop": 101398,
       "tier": 2,
       "releasedAt": "2026-11-10T11:30:01.786Z"
+    },
+    {
+      "slug": "chilakaluripet",
+      "name": "Chilakaluripet",
+      "state": "Andhra Pradesh",
+      "lat": 16.089169444,
+      "lon": 80.167219444,
+      "pop": 101398,
+      "tier": 2,
+      "releasedAt": "2026-12-12T18:43:58.180Z"
     },
     {
       "slug": "malappuram",
@@ -8289,6 +8379,16 @@
       "pop": 100800,
       "tier": 2,
       "releasedAt": "2026-10-21T08:47:11.250Z"
+    },
+    {
+      "slug": "srivijayapuram",
+      "name": "Srivijayapuram",
+      "state": "Andaman and Nicobar Islands",
+      "lat": 11.666666666,
+      "lon": 92.75,
+      "pop": 100608,
+      "tier": 2,
+      "releasedAt": "2026-12-12T18:43:58.246Z"
     },
     {
       "slug": "itarsi",
@@ -9211,6 +9311,16 @@
       "releasedAt": "2026-12-10T18:42:48.779Z"
     },
     {
+      "slug": "barauni",
+      "name": "Barauni",
+      "state": "Bihar",
+      "lat": 25.4709,
+      "lon": 85.976,
+      "pop": 71660,
+      "tier": 3,
+      "releasedAt": "2026-12-12T18:43:58.412Z"
+    },
+    {
       "slug": "krishnagiri",
       "name": "Krishnagiri",
       "state": "Tamil Nadu",
@@ -9379,6 +9489,16 @@
       "pop": 65689,
       "tier": 3,
       "releasedAt": "2026-10-22T08:49:08.591Z"
+    },
+    {
+      "slug": "supaul",
+      "name": "Supaul",
+      "state": "Bihar",
+      "lat": 26.11527,
+      "lon": 86.59509,
+      "pop": 65437,
+      "tier": 3,
+      "releasedAt": "2026-12-12T18:43:58.480Z"
     },
     {
       "slug": "ramanathapuram",
@@ -10469,6 +10589,16 @@
       "pop": 11060,
       "tier": 3,
       "releasedAt": "2026-10-23T08:44:52.783Z"
+    },
+    {
+      "slug": "puttaparthi",
+      "name": "Puttaparthi",
+      "state": "Andhra Pradesh",
+      "lat": 14.1652,
+      "lon": 77.8117,
+      "pop": 9000,
+      "tier": 3,
+      "releasedAt": "2026-12-12T18:43:58.344Z"
     },
     {
       "slug": "manali",

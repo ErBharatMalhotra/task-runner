@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T15:58:34.618Z",
-  "count": 1048,
+  "generatedAt": "2026-12-12T18:43:59.330Z",
+  "count": 1061,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -352,6 +352,11 @@
       "url": "https://bharatdn.com/city/aurangabad/",
       "population": 1263808
     },
+    "aurangabad-590550": {
+      "name": "Aurangabad",
+      "url": "https://bharatdn.com/city/aurangabad-590550/",
+      "population": 102244
+    },
     "aurangabad-bihar": {
       "name": "Aurangābād",
       "url": "https://bharatdn.com/city/aurangabad-bihar/",
@@ -527,6 +532,11 @@
       "url": "https://bharatdn.com/city/bansbaria/",
       "population": 108474
     },
+    "bansberia": {
+      "name": "Bansberia",
+      "url": "https://bharatdn.com/city/bansberia/",
+      "population": 103920
+    },
     "banswara": {
       "name": "Bānswāra",
       "url": "https://bharatdn.com/city/banswara/",
@@ -556,6 +566,11 @@
       "name": "Barasat",
       "url": "https://bharatdn.com/city/barasat-india/",
       "population": 278435
+    },
+    "barauni": {
+      "name": "Barauni",
+      "url": "https://bharatdn.com/city/barauni/",
+      "population": 71660
     },
     "baraut": {
       "name": "Baraut",
@@ -746,6 +761,11 @@
       "name": "Bhadreswar",
       "url": "https://bharatdn.com/city/bhadreswar/",
       "population": 121662
+    },
+    "bhadreswar-india": {
+      "name": "Bhadreswar",
+      "url": "https://bharatdn.com/city/bhadreswar-india/",
+      "population": 101477
     },
     "bhagalpur": {
       "name": "Bhagalpur",
@@ -1027,6 +1047,11 @@
       "url": "https://bharatdn.com/city/bundi/",
       "population": 104919
     },
+    "bundi-india": {
+      "name": "Bundi",
+      "url": "https://bharatdn.com/city/bundi-india/",
+      "population": 103286
+    },
     "burari": {
       "name": "Burāri",
       "url": "https://bharatdn.com/city/burari/",
@@ -1161,6 +1186,11 @@
       "name": "Chikkamagaluru",
       "url": "https://bharatdn.com/city/chikkamagaluru/",
       "population": 121484
+    },
+    "chilakaluripet": {
+      "name": "Chilakaluripet",
+      "url": "https://bharatdn.com/city/chilakaluripet/",
+      "population": 101398
     },
     "chilakalurupet": {
       "name": "Chilakalūrupet",
@@ -2277,6 +2307,11 @@
       "url": "https://bharatdn.com/city/jaura-madhya-pradesh/",
       "population": 398111
     },
+    "jehanabad": {
+      "name": "Jehanabad",
+      "url": "https://bharatdn.com/city/jehanabad/",
+      "population": 103202
+    },
     "jetpur": {
       "name": "Jetpur",
       "url": "https://bharatdn.com/city/jetpur/",
@@ -2501,6 +2536,11 @@
       "name": "Kanpur",
       "url": "https://bharatdn.com/city/kanpur-india/",
       "population": 4581268
+    },
+    "kapurthala": {
+      "name": "Kapurthala",
+      "url": "https://bharatdn.com/city/kapurthala/",
+      "population": 101854
     },
     "karad": {
       "name": "Karad",
@@ -3387,6 +3427,11 @@
       "url": "https://bharatdn.com/city/nagapattinam/",
       "population": 102905
     },
+    "nagapattinam-india": {
+      "name": "Nagapattinam",
+      "url": "https://bharatdn.com/city/nagapattinam-india/",
+      "population": 102905
+    },
     "nagaur": {
       "name": "Nāgaur",
       "url": "https://bharatdn.com/city/nagaur/",
@@ -3996,6 +4041,11 @@
       "name": "Pushkar",
       "url": "https://bharatdn.com/city/pushkar/",
       "population": 21626
+    },
+    "puttaparthi": {
+      "name": "Puttaparthi",
+      "url": "https://bharatdn.com/city/puttaparthi/",
+      "population": 9000
     },
     "qadian": {
       "name": "Qadian",
@@ -4652,6 +4702,11 @@
       "url": "https://bharatdn.com/city/srinagar-india/",
       "population": 1180570
     },
+    "srivijayapuram": {
+      "name": "Srivijayapuram",
+      "url": "https://bharatdn.com/city/srivijayapuram/",
+      "population": 100608
+    },
     "srivilliputhur": {
       "name": "Srivilliputhur",
       "url": "https://bharatdn.com/city/srivilliputhur/",
@@ -4671,6 +4726,11 @@
       "name": "Sultānpur",
       "url": "https://bharatdn.com/city/sultanpur/",
       "population": 110368
+    },
+    "supaul": {
+      "name": "Supaul",
+      "url": "https://bharatdn.com/city/supaul/",
+      "population": 65437
     },
     "surat": {
       "name": "Surat",
@@ -4706,6 +4766,11 @@
       "name": "Tadepalligudem",
       "url": "https://bharatdn.com/city/tadepalligudem/",
       "population": 112655
+    },
+    "tadepalligudem-india": {
+      "name": "Tadepalligudem",
+      "url": "https://bharatdn.com/city/tadepalligudem-india/",
+      "population": 104032
     },
     "tadipatri": {
       "name": "Tadipatri",
