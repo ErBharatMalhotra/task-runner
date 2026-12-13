@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T17:23:07.907Z",
-  "count": 1061,
+  "generatedAt": "2026-12-13T18:11:14.454Z",
+  "count": 1074,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -346,6 +346,11 @@
       "name": "Ashoknagar Kalyangarh",
       "url": "https://bharatdn.com/city/ashoknagar-kalyangarh/",
       "population": 111475
+    },
+    "auraiya": {
+      "name": "Auraiya",
+      "url": "https://bharatdn.com/city/auraiya/",
+      "population": 70508
     },
     "aurangabad": {
       "name": "Aurangabad",
@@ -1462,6 +1467,11 @@
       "url": "https://bharatdn.com/city/dhaulpur/",
       "population": 133075
     },
+    "dholka": {
+      "name": "Dholka",
+      "url": "https://bharatdn.com/city/dholka/",
+      "population": 80945
+    },
     "dhubri": {
       "name": "Dhubri",
       "url": "https://bharatdn.com/city/dhubri/",
@@ -1710,6 +1720,11 @@
     "gangtok": {
       "name": "Gangtok",
       "url": "https://bharatdn.com/city/gangtok/",
+      "population": 100286
+    },
+    "gangtok-india": {
+      "name": "Gangtok",
+      "url": "https://bharatdn.com/city/gangtok-india/",
       "population": 100286
     },
     "gaya": {
@@ -2057,6 +2072,11 @@
       "url": "https://bharatdn.com/city/hisar-india/",
       "population": 307024
     },
+    "honnavar": {
+      "name": "Honnavar",
+      "url": "https://bharatdn.com/city/honnavar/",
+      "population": 19109
+    },
     "hosapete": {
       "name": "Hosapete",
       "url": "https://bharatdn.com/city/hosapete/",
@@ -2116,6 +2136,11 @@
       "name": "Ichalkaranji",
       "url": "https://bharatdn.com/city/ichalkaranji-india/",
       "population": 287570
+    },
+    "ilkal": {
+      "name": "Ilkal",
+      "url": "https://bharatdn.com/city/ilkal/",
+      "population": 60242
     },
     "imphal": {
       "name": "Imphal",
@@ -2462,6 +2487,11 @@
       "url": "https://bharatdn.com/city/kalyan-dombivli/",
       "population": 1246381
     },
+    "kalyani-india": {
+      "name": "Kalyani",
+      "url": "https://bharatdn.com/city/kalyani-india/",
+      "population": 100575
+    },
     "kamarhati": {
       "name": "Kāmārhāti",
       "url": "https://bharatdn.com/city/kamarhati/",
@@ -2802,6 +2832,11 @@
       "url": "https://bharatdn.com/city/kotagiri/",
       "population": 28848
     },
+    "kotkapura": {
+      "name": "Kotkapura",
+      "url": "https://bharatdn.com/city/kotkapura/",
+      "population": 80741
+    },
     "kottayam": {
       "name": "Kottayam",
       "url": "https://bharatdn.com/city/kottayam/",
@@ -3092,6 +3127,11 @@
       "url": "https://bharatdn.com/city/malkajgiri/",
       "population": 150000
     },
+    "malout": {
+      "name": "Malout",
+      "url": "https://bharatdn.com/city/malout/",
+      "population": 81406
+    },
     "manali": {
       "name": "Manali",
       "url": "https://bharatdn.com/city/manali/",
@@ -3176,6 +3216,11 @@
       "name": "Mayiladuthurai",
       "url": "https://bharatdn.com/city/mayiladuthurai/",
       "population": 86660
+    },
+    "medchal": {
+      "name": "Medchal",
+      "url": "https://bharatdn.com/city/medchal/",
+      "population": 35611
     },
     "medininagar": {
       "name": "Medininagar",
@@ -3711,6 +3756,11 @@
       "name": "Ottapalam",
       "url": "https://bharatdn.com/city/ottapalam/",
       "population": 53792
+    },
+    "pachmarhi": {
+      "name": "Pachmarhi",
+      "url": "https://bharatdn.com/city/pachmarhi/",
+      "population": 12062
     },
     "paithan": {
       "name": "Paithan",
@@ -4602,6 +4652,11 @@
       "url": "https://bharatdn.com/city/singrauli/",
       "population": 220257
     },
+    "sinnar": {
+      "name": "Sinnar",
+      "url": "https://bharatdn.com/city/sinnar/",
+      "population": 65299
+    },
     "sirhind": {
       "name": "Sirhind",
       "url": "https://bharatdn.com/city/sirhind/",
@@ -4807,6 +4862,11 @@
       "url": "https://bharatdn.com/city/tezpur/",
       "population": 75540
     },
+    "tezpur-india": {
+      "name": "Tezpur",
+      "url": "https://bharatdn.com/city/tezpur-india/",
+      "population": 100437
+    },
     "thalassery": {
       "name": "Thalassery",
       "url": "https://bharatdn.com/city/thalassery/",
@@ -4996,6 +5056,11 @@
       "name": "Tumakuru",
       "url": "https://bharatdn.com/city/tumakuru/",
       "population": 307359
+    },
+    "tuni": {
+      "name": "Tuni",
+      "url": "https://bharatdn.com/city/tuni/",
+      "population": 53425
     },
     "tuni-india": {
       "name": "Tuni",

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-13T17:23:07.530Z",
-  "count": 1061,
-  "shown": 1061,
+  "generatedAt": "2026-12-13T18:11:14.056Z",
+  "count": 1074,
+  "shown": 1074,
   "latest": {
-    "slug": "supaul",
-    "name": "Supaul",
-    "lat": 26.11527,
-    "lon": 86.59509,
-    "at": "2026-12-12T18:43:58.480Z"
+    "slug": "sinnar",
+    "name": "Sinnar",
+    "lat": 19.84505,
+    "lon": 73.99866,
+    "at": "2026-12-13T18:11:13.560Z"
   },
   "cities": [
     {
@@ -8391,6 +8391,16 @@
       "releasedAt": "2026-12-12T18:43:58.246Z"
     },
     {
+      "slug": "kalyani-india",
+      "name": "Kalyani",
+      "state": "India",
+      "lat": 22.975,
+      "lon": 88.434444444,
+      "pop": 100575,
+      "tier": 2,
+      "releasedAt": "2026-12-13T18:11:12.597Z"
+    },
+    {
       "slug": "itarsi",
       "name": "Itārsi",
       "state": "Madhya Pradesh",
@@ -8411,6 +8421,16 @@
       "releasedAt": "2026-10-24T08:19:30.798Z"
     },
     {
+      "slug": "tezpur-india",
+      "name": "Tezpur",
+      "state": "Assam",
+      "lat": 26.62,
+      "lon": 92.79,
+      "pop": 100437,
+      "tier": 2,
+      "releasedAt": "2026-12-13T18:11:12.662Z"
+    },
+    {
       "slug": "gangtok",
       "name": "Gangtok",
       "state": "Sikkim",
@@ -8419,6 +8439,16 @@
       "pop": 100286,
       "tier": 2,
       "releasedAt": "2026-10-07T10:28:43.836Z"
+    },
+    {
+      "slug": "gangtok-india",
+      "name": "Gangtok",
+      "state": "India",
+      "lat": 27.33,
+      "lon": 88.62,
+      "pop": 100286,
+      "tier": 2,
+      "releasedAt": "2026-12-13T18:11:12.726Z"
     },
     {
       "slug": "datia",
@@ -8931,6 +8961,16 @@
       "releasedAt": "2026-10-11T10:13:23.335Z"
     },
     {
+      "slug": "malout",
+      "name": "Malout",
+      "state": "Punjab",
+      "lat": 30.21121,
+      "lon": 74.4818,
+      "pop": 81406,
+      "tier": 3,
+      "releasedAt": "2026-12-13T18:11:12.897Z"
+    },
+    {
       "slug": "palakollu",
       "name": "Palakollu",
       "state": "Andhra Pradesh",
@@ -8949,6 +8989,26 @@
       "pop": 81137,
       "tier": 3,
       "releasedAt": "2026-11-13T11:22:12.695Z"
+    },
+    {
+      "slug": "dholka",
+      "name": "Dholka",
+      "state": "Gujarat",
+      "lat": 22.72732,
+      "lon": 72.44128,
+      "pop": 80945,
+      "tier": 3,
+      "releasedAt": "2026-12-13T18:11:13.322Z"
+    },
+    {
+      "slug": "kotkapura",
+      "name": "Kotkapura",
+      "state": "Punjab",
+      "lat": 30.5819,
+      "lon": 74.83298,
+      "pop": 80741,
+      "tier": 3,
+      "releasedAt": "2026-12-13T18:11:13.151Z"
     },
     {
       "slug": "bargarh",
@@ -9381,6 +9441,16 @@
       "releasedAt": "2026-11-27T12:55:12.658Z"
     },
     {
+      "slug": "auraiya",
+      "name": "Auraiya",
+      "state": "Uttar Pradesh",
+      "lat": 26.46517,
+      "lon": 79.50918,
+      "pop": 70508,
+      "tier": 3,
+      "releasedAt": "2026-12-13T18:11:12.813Z"
+    },
+    {
       "slug": "palani",
       "name": "Palani",
       "state": "Tamil Nadu",
@@ -9511,6 +9581,16 @@
       "releasedAt": "2026-10-17T07:57:48.866Z"
     },
     {
+      "slug": "sinnar",
+      "name": "Sinnar",
+      "state": "Maharashtra",
+      "lat": 19.84505,
+      "lon": 73.99866,
+      "pop": 65299,
+      "tier": 3,
+      "releasedAt": "2026-12-13T18:11:13.560Z"
+    },
+    {
       "slug": "baheri",
       "name": "Baheri",
       "state": "Uttar Pradesh",
@@ -9559,6 +9639,16 @@
       "pop": 60847,
       "tier": 3,
       "releasedAt": "2026-11-18T12:02:09.415Z"
+    },
+    {
+      "slug": "ilkal",
+      "name": "Ilkal",
+      "state": "Karnataka",
+      "lat": 15.95923,
+      "lon": 76.11351,
+      "pop": 60242,
+      "tier": 3,
+      "releasedAt": "2026-12-13T18:11:13.235Z"
     },
     {
       "slug": "bangaon-bihar",
@@ -9759,6 +9849,16 @@
       "pop": 53792,
       "tier": 3,
       "releasedAt": "2026-11-19T11:58:22.928Z"
+    },
+    {
+      "slug": "tuni",
+      "name": "Tuni",
+      "state": "Andhra Pradesh",
+      "lat": 17.35905,
+      "lon": 82.54607,
+      "pop": 53425,
+      "tier": 3,
+      "releasedAt": "2026-12-13T18:11:12.983Z"
     },
     {
       "slug": "arsikere",
@@ -10141,6 +10241,16 @@
       "releasedAt": "2026-10-28T09:55:18.489Z"
     },
     {
+      "slug": "medchal",
+      "name": "Medchal",
+      "state": "Telangana",
+      "lat": 17.62972,
+      "lon": 78.48139,
+      "pop": 35611,
+      "tier": 3,
+      "releasedAt": "2026-12-13T18:11:13.065Z"
+    },
+    {
       "slug": "karjat",
       "name": "Karjat",
       "state": "Maharashtra",
@@ -10481,6 +10591,16 @@
       "releasedAt": "2026-10-12T11:12:02.608Z"
     },
     {
+      "slug": "honnavar",
+      "name": "Honnavar",
+      "state": "Karnataka",
+      "lat": 14.28088,
+      "lon": 74.44497,
+      "pop": 19109,
+      "tier": 3,
+      "releasedAt": "2026-12-13T18:11:13.428Z"
+    },
+    {
       "slug": "tirumala",
       "name": "Tirumala",
       "state": "Andhra Pradesh",
@@ -10559,6 +10679,16 @@
       "pop": 13893,
       "tier": 3,
       "releasedAt": "2026-11-24T14:05:35.799Z"
+    },
+    {
+      "slug": "pachmarhi",
+      "name": "Pachmarhi",
+      "state": "Madhya Pradesh",
+      "lat": 22.46791,
+      "lon": 78.43312,
+      "pop": 12062,
+      "tier": 3,
+      "releasedAt": "2026-12-13T18:11:13.494Z"
     },
     {
       "slug": "orchha",
