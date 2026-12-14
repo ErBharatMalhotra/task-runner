@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T16:06:57.699Z",
-  "count": 1074,
-  "shown": 1074,
+  "generatedAt": "2026-12-14T19:51:28.295Z",
+  "count": 1087,
+  "shown": 1087,
   "latest": {
-    "slug": "sinnar",
-    "name": "Sinnar",
-    "lat": 19.84505,
-    "lon": 73.99866,
-    "at": "2026-12-13T18:11:13.560Z"
+    "slug": "sattenapalle",
+    "name": "Sattenapalle",
+    "lat": 16.39381,
+    "lon": 80.15221,
+    "at": "2026-12-14T19:51:27.906Z"
   },
   "cities": [
     {
@@ -9591,6 +9591,16 @@
       "releasedAt": "2026-12-13T18:11:13.560Z"
     },
     {
+      "slug": "tandur",
+      "name": "Tandur",
+      "state": "Telangana",
+      "lat": 17.24849,
+      "lon": 77.57698,
+      "pop": 65115,
+      "tier": 3,
+      "releasedAt": "2026-12-14T19:51:27.287Z"
+    },
+    {
       "slug": "baheri",
       "name": "Baheri",
       "state": "Uttar Pradesh",
@@ -9619,6 +9629,26 @@
       "pop": 62836,
       "tier": 3,
       "releasedAt": "2026-10-11T13:50:45.886Z"
+    },
+    {
+      "slug": "vinukonda",
+      "name": "Vinukonda",
+      "state": "Andhra Pradesh",
+      "lat": 16.0531,
+      "lon": 79.73964,
+      "pop": 62550,
+      "tier": 3,
+      "releasedAt": "2026-12-14T19:51:27.081Z"
+    },
+    {
+      "slug": "renukoot",
+      "name": "Renukoot",
+      "state": "Uttar Pradesh",
+      "lat": 24.21641,
+      "lon": 83.0358,
+      "pop": 62413,
+      "tier": 3,
+      "releasedAt": "2026-12-14T19:51:27.797Z"
     },
     {
       "slug": "chidambaram",
@@ -9711,6 +9741,16 @@
       "releasedAt": "2026-11-20T11:59:22.318Z"
     },
     {
+      "slug": "ullal",
+      "name": "Ullal",
+      "state": "Karnataka",
+      "lat": 12.80569,
+      "lon": 74.86058,
+      "pop": 59116,
+      "tier": 3,
+      "releasedAt": "2026-12-14T19:51:27.357Z"
+    },
+    {
       "slug": "thiruvarur",
       "name": "Thiruvarur",
       "state": "Tamil Nadu",
@@ -9731,6 +9771,16 @@
       "releasedAt": "2026-11-22T11:47:42.768Z"
     },
     {
+      "slug": "unjha",
+      "name": "Unjha",
+      "state": "Gujarat",
+      "lat": 23.80366,
+      "lon": 72.39101,
+      "pop": 57108,
+      "tier": 3,
+      "releasedAt": "2026-12-14T19:51:27.428Z"
+    },
+    {
       "slug": "hoskote",
       "name": "Hoskote",
       "state": "Karnataka",
@@ -9749,6 +9799,16 @@
       "pop": 56743,
       "tier": 3,
       "releasedAt": "2026-12-05T12:24:35.303Z"
+    },
+    {
+      "slug": "sattenapalle",
+      "name": "Sattenapalle",
+      "state": "Andhra Pradesh",
+      "lat": 16.39381,
+      "lon": 80.15221,
+      "pop": 56721,
+      "tier": 3,
+      "releasedAt": "2026-12-14T19:51:27.906Z"
     },
     {
       "slug": "tiruvallur",
@@ -10051,6 +10111,16 @@
       "releasedAt": "2026-10-09T10:48:18.905Z"
     },
     {
+      "slug": "bangarapet",
+      "name": "Bangarapet",
+      "state": "Karnataka",
+      "lat": 12.99116,
+      "lon": 78.17804,
+      "pop": 44849,
+      "tier": 3,
+      "releasedAt": "2026-12-14T19:51:27.571Z"
+    },
+    {
       "slug": "angul",
       "name": "Angul",
       "state": "Odisha",
@@ -10211,6 +10281,16 @@
       "releasedAt": "2026-12-11T19:57:00.648Z"
     },
     {
+      "slug": "nakodar",
+      "name": "Nakodar",
+      "state": "Punjab",
+      "lat": 31.12586,
+      "lon": 75.47508,
+      "pop": 36973,
+      "tier": 3,
+      "releasedAt": "2026-12-14T19:51:27.709Z"
+    },
+    {
       "slug": "kumta",
       "name": "Kumta",
       "state": "Karnataka",
@@ -10249,6 +10329,16 @@
       "pop": 35611,
       "tier": 3,
       "releasedAt": "2026-12-13T18:11:13.065Z"
+    },
+    {
+      "slug": "igatpuri",
+      "name": "Igatpuri",
+      "state": "Maharashtra",
+      "lat": 19.69522,
+      "lon": 73.5626,
+      "pop": 35461,
+      "tier": 3,
+      "releasedAt": "2026-12-14T19:51:27.852Z"
     },
     {
       "slug": "karjat",
@@ -10391,6 +10481,16 @@
       "releasedAt": "2026-11-16T11:53:07.409Z"
     },
     {
+      "slug": "alandi",
+      "name": "Alandi",
+      "state": "Maharashtra",
+      "lat": 18.67756,
+      "lon": 73.89868,
+      "pop": 28645,
+      "tier": 3,
+      "releasedAt": "2026-12-14T19:51:27.150Z"
+    },
+    {
       "slug": "perumbavoor",
       "name": "Perumbavoor",
       "state": "Kerala",
@@ -10429,6 +10529,16 @@
       "pop": 27045,
       "tier": 3,
       "releasedAt": "2026-12-07T13:58:16.832Z"
+    },
+    {
+      "slug": "junnar",
+      "name": "Junnar",
+      "state": "Maharashtra",
+      "lat": 19.20815,
+      "lon": 73.8752,
+      "pop": 25997,
+      "tier": 3,
+      "releasedAt": "2026-12-14T19:51:27.218Z"
     },
     {
       "slug": "khajuraho",
@@ -10581,6 +10691,16 @@
       "releasedAt": "2026-11-21T11:33:26.016Z"
     },
     {
+      "slug": "mundra",
+      "name": "Mundra",
+      "state": "Gujarat",
+      "lat": 22.83918,
+      "lon": 69.7219,
+      "pop": 20338,
+      "tier": 3,
+      "releasedAt": "2026-12-14T19:51:27.640Z"
+    },
+    {
       "slug": "weir",
       "name": "Weir",
       "state": "Rajasthan",
@@ -10689,6 +10809,16 @@
       "pop": 12062,
       "tier": 3,
       "releasedAt": "2026-12-13T18:11:13.494Z"
+    },
+    {
+      "slug": "yercaud",
+      "name": "Yercaud",
+      "state": "Tamil Nadu",
+      "lat": 11.77599,
+      "lon": 78.20927,
+      "pop": 11582,
+      "tier": 3,
+      "releasedAt": "2026-12-14T19:51:27.501Z"
     },
     {
       "slug": "orchha",

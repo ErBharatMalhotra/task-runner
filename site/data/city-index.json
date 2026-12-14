@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T16:06:58.100Z",
-  "count": 1074,
+  "generatedAt": "2026-12-14T19:51:28.606Z",
+  "count": 1087,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -116,6 +116,11 @@
       "name": "Akola",
       "url": "https://bharatdn.com/city/akola-india/",
       "population": 425817
+    },
+    "alandi": {
+      "name": "Alandi",
+      "url": "https://bharatdn.com/city/alandi/",
+      "population": 28645
     },
     "alappuzha": {
       "name": "Alappuzha",
@@ -521,6 +526,11 @@
       "name": "Bangaon",
       "url": "https://bharatdn.com/city/bangaon-india/",
       "population": 108864
+    },
+    "bangarapet": {
+      "name": "Bangarapet",
+      "url": "https://bharatdn.com/city/bangarapet/",
+      "population": 44849
     },
     "bankura": {
       "name": "Bānkura",
@@ -2137,6 +2147,11 @@
       "url": "https://bharatdn.com/city/ichalkaranji-india/",
       "population": 287570
     },
+    "igatpuri": {
+      "name": "Igatpuri",
+      "url": "https://bharatdn.com/city/igatpuri/",
+      "population": 35461
+    },
     "ilkal": {
       "name": "Ilkal",
       "url": "https://bharatdn.com/city/ilkal/",
@@ -2416,6 +2431,11 @@
       "name": "Junagadh",
       "url": "https://bharatdn.com/city/junagadh-india/",
       "population": 320250
+    },
+    "junnar": {
+      "name": "Junnar",
+      "url": "https://bharatdn.com/city/junnar/",
+      "population": 25997
     },
     "kadapa": {
       "name": "Kadapa",
@@ -3377,6 +3397,11 @@
       "url": "https://bharatdn.com/city/mumbai-india/",
       "population": 15414288
     },
+    "mundra": {
+      "name": "Mundra",
+      "url": "https://bharatdn.com/city/mundra/",
+      "population": 20338
+    },
     "munger": {
       "name": "Munger",
       "url": "https://bharatdn.com/city/munger/",
@@ -3526,6 +3551,11 @@
       "name": "Najafgarh",
       "url": "https://bharatdn.com/city/najafgarh/",
       "population": 1365000
+    },
+    "nakodar": {
+      "name": "Nakodar",
+      "url": "https://bharatdn.com/city/nakodar/",
+      "population": 36973
     },
     "nalgonda": {
       "name": "Nalgonda",
@@ -4282,6 +4312,11 @@
       "url": "https://bharatdn.com/city/raxaul/",
       "population": 55536
     },
+    "renukoot": {
+      "name": "Renukoot",
+      "url": "https://bharatdn.com/city/renukoot/",
+      "population": 62413
+    },
     "rewa": {
       "name": "Rewa",
       "url": "https://bharatdn.com/city/rewa/",
@@ -4471,6 +4506,11 @@
       "name": "Satna",
       "url": "https://bharatdn.com/city/satna-india/",
       "population": 280222
+    },
+    "sattenapalle": {
+      "name": "Sattenapalle",
+      "url": "https://bharatdn.com/city/sattenapalle/",
+      "population": 56721
     },
     "saugor": {
       "name": "Saugor",
@@ -4847,6 +4887,11 @@
       "url": "https://bharatdn.com/city/tambaram/",
       "population": 174787
     },
+    "tandur": {
+      "name": "Tandur",
+      "url": "https://bharatdn.com/city/tandur/",
+      "population": 65115
+    },
     "tanuku": {
       "name": "Tanuku",
       "url": "https://bharatdn.com/city/tanuku/",
@@ -5127,6 +5172,11 @@
       "url": "https://bharatdn.com/city/ulhasnagar-india/",
       "population": 506098
     },
+    "ullal": {
+      "name": "Ullal",
+      "url": "https://bharatdn.com/city/ullal/",
+      "population": 59116
+    },
     "uluberia": {
       "name": "Uluberia",
       "url": "https://bharatdn.com/city/uluberia/",
@@ -5136,6 +5186,11 @@
       "name": "Uluberiya",
       "url": "https://bharatdn.com/city/uluberiya/",
       "population": 235345
+    },
+    "unjha": {
+      "name": "Unjha",
+      "url": "https://bharatdn.com/city/unjha/",
+      "population": 57108
     },
     "unnao": {
       "name": "Unnāo",
@@ -5282,6 +5337,11 @@
       "url": "https://bharatdn.com/city/vijayawada-india/",
       "population": 1048240
     },
+    "vinukonda": {
+      "name": "Vinukonda",
+      "url": "https://bharatdn.com/city/vinukonda/",
+      "population": 62550
+    },
     "virajpet": {
       "name": "Virajpet",
       "url": "https://bharatdn.com/city/virajpet/",
@@ -5366,6 +5426,11 @@
       "name": "Yelahanka",
       "url": "https://bharatdn.com/city/yelahanka/",
       "population": 116447
+    },
+    "yercaud": {
+      "name": "Yercaud",
+      "url": "https://bharatdn.com/city/yercaud/",
+      "population": 11582
     },
     "ziro": {
       "name": "Ziro",

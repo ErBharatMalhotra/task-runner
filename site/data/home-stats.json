@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T16:06:58.276Z",
-  "cityGuides": 1074,
+  "generatedAt": "2026-12-14T19:51:28.753Z",
+  "cityGuides": 1087,
   "stateHubs": 34,
   "hubs": [
     {
@@ -132,8 +132,12 @@
   ],
   "activity": [
     {
-      "at": "2026-12-14T16:06:58.238Z",
+      "at": "2026-12-14T19:51:28.720Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
+    },
+    {
+      "at": "2026-12-14T00:00:00.000Z",
+      "title": "13 city guides published — sattenapalle, igatpuri, renukoot +10 more"
     },
     {
       "at": "2026-12-13T00:00:00.000Z",
@@ -150,24 +154,20 @@
     {
       "at": "2026-12-10T00:00:00.000Z",
       "title": "13 city guides published — koyilandy, baheri, patancheru +10 more"
-    },
-    {
-      "at": "2026-12-09T00:00:00.000Z",
-      "title": "13 city guides published — kumta, sardhana, chotila +10 more"
     }
   ],
   "digest": [
     {
       "tag": "Network",
       "tone": "red",
-      "title": "13 new city guides — Sinnar, Pachmarhi, Honnavar +10 more",
-      "desc": "78 published in the last 7 days, each live-verified.",
-      "time": "yesterday"
+      "title": "13 new city guides — Sattenapalle, Igatpuri, Renukoot +10 more",
+      "desc": "91 published in the last 7 days, each live-verified.",
+      "time": "today"
     },
     {
       "tag": "Coverage",
       "tone": "blue",
-      "title": "1074 city guides · 34 state hubs live",
+      "title": "1087 city guides · 34 state hubs live",
       "desc": "18 portals on one backbone — news, jobs, exam prep, tools and coaching.",
       "time": "daily"
     },
