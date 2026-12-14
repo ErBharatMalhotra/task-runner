@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:59:44.677Z",
+  "generatedAt": "2026-12-14T16:06:58.276Z",
   "cityGuides": 1074,
   "stateHubs": 34,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-14T08:59:44.647Z",
+      "at": "2026-12-14T16:06:58.238Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -161,7 +161,7 @@
       "tag": "Network",
       "tone": "red",
       "title": "13 new city guides — Sinnar, Pachmarhi, Honnavar +10 more",
-      "desc": "91 published in the last 7 days, each live-verified.",
+      "desc": "78 published in the last 7 days, each live-verified.",
       "time": "yesterday"
     },
     {
