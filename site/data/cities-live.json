@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T20:48:34.372Z",
-  "count": 1087,
-  "shown": 1087,
+  "generatedAt": "2026-12-15T23:36:56.360Z",
+  "count": 1100,
+  "shown": 1100,
   "latest": {
-    "slug": "sattenapalle",
-    "name": "Sattenapalle",
-    "lat": 16.39381,
-    "lon": 80.15221,
-    "at": "2026-12-14T19:51:27.906Z"
+    "slug": "cheyyar",
+    "name": "Cheyyar",
+    "lat": 12.66052,
+    "lon": 79.54308,
+    "at": "2026-12-15T23:36:55.918Z"
   },
   "cities": [
     {
@@ -9121,6 +9121,16 @@
       "releasedAt": "2026-12-01T21:46:25.219Z"
     },
     {
+      "slug": "budge-budge",
+      "name": "Budge Budge",
+      "state": "West Bengal",
+      "lat": 22.48275,
+      "lon": 88.18176,
+      "pop": 76837,
+      "tier": 3,
+      "releasedAt": "2026-12-15T23:36:55.358Z"
+    },
+    {
       "slug": "kannauj",
       "name": "Kannauj",
       "state": "Uttar Pradesh",
@@ -9581,6 +9591,16 @@
       "releasedAt": "2026-10-17T07:57:48.866Z"
     },
     {
+      "slug": "jagraon",
+      "name": "Jagraon",
+      "state": "Punjab",
+      "lat": 30.78783,
+      "lon": 75.47391,
+      "pop": 65305,
+      "tier": 3,
+      "releasedAt": "2026-12-15T23:36:55.524Z"
+    },
+    {
       "slug": "sinnar",
       "name": "Sinnar",
       "state": "Maharashtra",
@@ -9589,6 +9609,16 @@
       "pop": 65299,
       "tier": 3,
       "releasedAt": "2026-12-13T18:11:13.560Z"
+    },
+    {
+      "slug": "kopargaon",
+      "name": "Kopargaon",
+      "state": "Maharashtra",
+      "lat": 19.88239,
+      "lon": 74.47605,
+      "pop": 65273,
+      "tier": 3,
+      "releasedAt": "2026-12-15T23:36:54.974Z"
     },
     {
       "slug": "tandur",
@@ -9609,6 +9639,16 @@
       "pop": 63953,
       "tier": 3,
       "releasedAt": "2026-12-10T18:42:48.691Z"
+    },
+    {
+      "slug": "kunnamkulam",
+      "name": "Kunnamkulam",
+      "state": "Kerala",
+      "lat": 10.64667,
+      "lon": 76.06695,
+      "pop": 63903,
+      "tier": 3,
+      "releasedAt": "2026-12-15T23:36:55.688Z"
     },
     {
       "slug": "dhubri",
@@ -9811,6 +9851,16 @@
       "releasedAt": "2026-12-14T19:51:27.906Z"
     },
     {
+      "slug": "chakradharpur",
+      "name": "Chakradharpur",
+      "state": "Jharkhand",
+      "lat": 22.67611,
+      "lon": 85.62892,
+      "pop": 56531,
+      "tier": 3,
+      "releasedAt": "2026-12-15T23:36:55.607Z"
+    },
+    {
       "slug": "tiruvallur",
       "name": "Tiruvallur",
       "state": "Tamil Nadu",
@@ -9889,6 +9939,16 @@
       "pop": 55374,
       "tier": 3,
       "releasedAt": "2026-10-11T13:27:58.153Z"
+    },
+    {
+      "slug": "madhepura",
+      "name": "Madhepura",
+      "state": "Bihar",
+      "lat": 25.92127,
+      "lon": 86.79271,
+      "pop": 54472,
+      "tier": 3,
+      "releasedAt": "2026-12-15T23:36:54.889Z"
     },
     {
       "slug": "kanakapura",
@@ -10101,6 +10161,16 @@
       "releasedAt": "2026-10-31T09:52:18.160Z"
     },
     {
+      "slug": "sundergarh",
+      "name": "Sundergarh",
+      "state": "Odisha",
+      "lat": 22.11667,
+      "lon": 84.03333,
+      "pop": 45036,
+      "tier": 3,
+      "releasedAt": "2026-12-15T23:36:55.853Z"
+    },
+    {
       "slug": "rameswaram",
       "name": "Rameswaram",
       "state": "Tamil Nadu",
@@ -10261,6 +10331,16 @@
       "releasedAt": "2026-11-20T11:59:22.395Z"
     },
     {
+      "slug": "cheyyar",
+      "name": "Cheyyar",
+      "state": "Tamil Nadu",
+      "lat": 12.66052,
+      "lon": 79.54308,
+      "pop": 37802,
+      "tier": 3,
+      "releasedAt": "2026-12-15T23:36:55.918Z"
+    },
+    {
       "slug": "leh",
       "name": "Leh",
       "state": "Ladakh",
@@ -10361,6 +10441,16 @@
       "releasedAt": "2026-11-26T12:58:49.727Z"
     },
     {
+      "slug": "kokrajhar",
+      "name": "Kokrajhar",
+      "state": "Assam",
+      "lat": 26.40107,
+      "lon": 90.27286,
+      "pop": 34136,
+      "tier": 3,
+      "releasedAt": "2026-12-15T23:36:55.440Z"
+    },
+    {
       "slug": "madikeri",
       "name": "Madikeri",
       "state": "Karnataka",
@@ -10431,6 +10521,16 @@
       "releasedAt": "2026-10-21T08:47:11.663Z"
     },
     {
+      "slug": "sholinghur",
+      "name": "Sholinghur",
+      "state": "Tamil Nadu",
+      "lat": 13.1181,
+      "lon": 79.42025,
+      "pop": 30856,
+      "tier": 3,
+      "releasedAt": "2026-12-15T23:36:55.789Z"
+    },
+    {
       "slug": "muvattupuzha",
       "name": "Muvattupuzha",
       "state": "Kerala",
@@ -10469,6 +10569,16 @@
       "pop": 29911,
       "tier": 3,
       "releasedAt": "2026-11-21T11:33:25.960Z"
+    },
+    {
+      "slug": "madhugiri",
+      "name": "Madhugiri",
+      "state": "Karnataka",
+      "lat": 13.66035,
+      "lon": 77.21239,
+      "pop": 29159,
+      "tier": 3,
+      "releasedAt": "2026-12-15T23:36:55.156Z"
     },
     {
       "slug": "kotagiri",
@@ -10751,6 +10861,16 @@
       "releasedAt": "2026-11-05T11:20:08.247Z"
     },
     {
+      "slug": "bagdogra",
+      "name": "Bagdogra",
+      "state": "West Bengal",
+      "lat": 26.69929,
+      "lon": 88.31177,
+      "pop": 17372,
+      "tier": 3,
+      "releasedAt": "2026-12-15T23:36:55.273Z"
+    },
+    {
       "slug": "virajpet",
       "name": "Virajpet",
       "state": "Karnataka",
@@ -10849,6 +10969,16 @@
       "pop": 11060,
       "tier": 3,
       "releasedAt": "2026-10-23T08:44:52.783Z"
+    },
+    {
+      "slug": "sitapur-chhattisgarh",
+      "name": "Sitapur",
+      "state": "Chhattisgarh",
+      "lat": 22.78072,
+      "lon": 83.49545,
+      "pop": 9361,
+      "tier": 3,
+      "releasedAt": "2026-12-15T23:36:55.064Z"
     },
     {
       "slug": "puttaparthi",

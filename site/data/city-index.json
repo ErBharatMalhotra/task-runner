@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T20:48:34.842Z",
-  "count": 1087,
+  "generatedAt": "2026-12-15T23:36:56.702Z",
+  "count": 1100,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -416,6 +416,11 @@
       "name": "Bagalkot",
       "url": "https://bharatdn.com/city/bagalkot/",
       "population": 111933
+    },
+    "bagdogra": {
+      "name": "Bagdogra",
+      "url": "https://bharatdn.com/city/bagdogra/",
+      "population": 17372
     },
     "bahadurgarh": {
       "name": "Bahadurgarh",
@@ -1052,6 +1057,11 @@
       "url": "https://bharatdn.com/city/budaun/",
       "population": 161555
     },
+    "budge-budge": {
+      "name": "Budge Budge",
+      "url": "https://bharatdn.com/city/budge-budge/",
+      "population": 76837
+    },
     "bulandshahr": {
       "name": "Bulandshahr",
       "url": "https://bharatdn.com/city/bulandshahr/",
@@ -1081,6 +1091,11 @@
       "name": "Buxar",
       "url": "https://bharatdn.com/city/buxar/",
       "population": 102861
+    },
+    "chakradharpur": {
+      "name": "Chakradharpur",
+      "url": "https://bharatdn.com/city/chakradharpur/",
+      "population": 56531
     },
     "chakradharpur-india": {
       "name": "Chakradharpur",
@@ -1166,6 +1181,11 @@
       "name": "Cherthala",
       "url": "https://bharatdn.com/city/cherthala/",
       "population": 45827
+    },
+    "cheyyar": {
+      "name": "Cheyyar",
+      "url": "https://bharatdn.com/city/cheyyar/",
+      "population": 37802
     },
     "cheyyur": {
       "name": "Cheyyur",
@@ -2217,6 +2237,11 @@
       "url": "https://bharatdn.com/city/jagdalpur-india/",
       "population": 125463
     },
+    "jagraon": {
+      "name": "Jagraon",
+      "url": "https://bharatdn.com/city/jagraon/",
+      "population": 65305
+    },
     "jagtial": {
       "name": "Jagtiāl",
       "url": "https://bharatdn.com/city/jagtial/",
@@ -2777,6 +2802,11 @@
       "url": "https://bharatdn.com/city/kohima/",
       "population": 99039
     },
+    "kokrajhar": {
+      "name": "Kokrajhar",
+      "url": "https://bharatdn.com/city/kokrajhar/",
+      "population": 34136
+    },
     "kolar": {
       "name": "Kolār",
       "url": "https://bharatdn.com/city/kolar/",
@@ -2821,6 +2851,11 @@
       "name": "Konnagar",
       "url": "https://bharatdn.com/city/konnagar/",
       "population": 76082
+    },
+    "kopargaon": {
+      "name": "Kopargaon",
+      "url": "https://bharatdn.com/city/kopargaon/",
+      "population": 65273
     },
     "koppal": {
       "name": "Koppal",
@@ -2921,6 +2956,11 @@
       "name": "Kumta",
       "url": "https://bharatdn.com/city/kumta/",
       "population": 36719
+    },
+    "kunnamkulam": {
+      "name": "Kunnamkulam",
+      "url": "https://bharatdn.com/city/kunnamkulam/",
+      "population": 63903
     },
     "kuppam": {
       "name": "Kuppam",
@@ -3031,6 +3071,16 @@
       "name": "Madhavaram",
       "url": "https://bharatdn.com/city/madhavaram/",
       "population": 119105
+    },
+    "madhepura": {
+      "name": "Madhepura",
+      "url": "https://bharatdn.com/city/madhepura/",
+      "population": 54472
+    },
+    "madhugiri": {
+      "name": "Madhugiri",
+      "url": "https://bharatdn.com/city/madhugiri/",
+      "population": 29159
     },
     "madhurampur-dehri": {
       "name": "Madhurampur Dehri",
@@ -4637,6 +4687,11 @@
       "url": "https://bharatdn.com/city/shivpuri/",
       "population": 179977
     },
+    "sholinghur": {
+      "name": "Sholinghur",
+      "url": "https://bharatdn.com/city/sholinghur/",
+      "population": 30856
+    },
     "shrirampur": {
       "name": "Shrirampur",
       "url": "https://bharatdn.com/city/shrirampur/",
@@ -4711,6 +4766,11 @@
       "name": "Sītāpur",
       "url": "https://bharatdn.com/city/sitapur/",
       "population": 164435
+    },
+    "sitapur-chhattisgarh": {
+      "name": "Sitapur",
+      "url": "https://bharatdn.com/city/sitapur-chhattisgarh/",
+      "population": 9361
     },
     "sivaganga": {
       "name": "Sivaganga",
@@ -4821,6 +4881,11 @@
       "name": "Sultānpur",
       "url": "https://bharatdn.com/city/sultanpur/",
       "population": 110368
+    },
+    "sundergarh": {
+      "name": "Sundergarh",
+      "url": "https://bharatdn.com/city/sundergarh/",
+      "population": 45036
     },
     "supaul": {
       "name": "Supaul",

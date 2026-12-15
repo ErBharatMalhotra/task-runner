@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T20:48:35.041Z",
-  "cityGuides": 1087,
+  "generatedAt": "2026-12-15T23:36:56.854Z",
+  "cityGuides": 1100,
   "stateHubs": 34,
   "hubs": [
     {
@@ -132,8 +132,12 @@
   ],
   "activity": [
     {
-      "at": "2026-12-15T20:48:34.999Z",
+      "at": "2026-12-15T23:36:56.822Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
+    },
+    {
+      "at": "2026-12-15T00:00:00.000Z",
+      "title": "13 city guides published — cheyyar, sundergarh, sholinghur +10 more"
     },
     {
       "at": "2026-12-14T00:00:00.000Z",
@@ -150,24 +154,20 @@
     {
       "at": "2026-12-11T00:00:00.000Z",
       "title": "13 city guides published — nelamangala, cherthala, saundatti +10 more"
-    },
-    {
-      "at": "2026-12-10T00:00:00.000Z",
-      "title": "13 city guides published — koyilandy, baheri, patancheru +10 more"
     }
   ],
   "digest": [
     {
       "tag": "Network",
       "tone": "red",
-      "title": "13 new city guides — Sattenapalle, Igatpuri, Renukoot +10 more",
-      "desc": "78 published in the last 7 days, each live-verified.",
-      "time": "yesterday"
+      "title": "13 new city guides — Cheyyar, Sundergarh, Sholinghur +10 more",
+      "desc": "91 published in the last 7 days, each live-verified.",
+      "time": "today"
     },
     {
       "tag": "Coverage",
       "tone": "blue",
-      "title": "1087 city guides · 34 state hubs live",
+      "title": "1100 city guides · 34 state hubs live",
       "desc": "18 portals on one backbone — news, jobs, exam prep, tools and coaching.",
       "time": "daily"
     },
