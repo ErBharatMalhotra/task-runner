@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T12:46:51.214Z",
-  "count": 1100,
-  "shown": 1100,
+  "generatedAt": "2026-12-16T14:43:14.461Z",
+  "count": 1113,
+  "shown": 1113,
   "latest": {
-    "slug": "cheyyar",
-    "name": "Cheyyar",
-    "lat": 12.66052,
-    "lon": 79.54308,
-    "at": "2026-12-15T23:36:55.918Z"
+    "slug": "beypore",
+    "name": "Beypore",
+    "lat": 11.17151,
+    "lon": 75.80611,
+    "at": "2026-12-16T14:43:13.837Z"
   },
   "cities": [
     {
@@ -9191,6 +9191,16 @@
       "releasedAt": "2026-11-24T14:05:35.747Z"
     },
     {
+      "slug": "khadki",
+      "name": "Khadki",
+      "state": "Maharashtra",
+      "lat": 18.5635,
+      "lon": 73.85205,
+      "pop": 75654,
+      "tier": 3,
+      "releasedAt": "2026-12-16T14:43:13.705Z"
+    },
+    {
       "slug": "tezpur",
       "name": "Tezpur",
       "state": "Assam",
@@ -9419,6 +9429,16 @@
       "pop": 70998,
       "tier": 3,
       "releasedAt": "2026-11-26T12:58:49.599Z"
+    },
+    {
+      "slug": "beypore",
+      "name": "Beypore",
+      "state": "Kerala",
+      "lat": 11.17151,
+      "lon": 75.80611,
+      "pop": 70751,
+      "tier": 3,
+      "releasedAt": "2026-12-16T14:43:13.837Z"
     },
     {
       "slug": "koppal",
@@ -9801,6 +9821,16 @@
       "releasedAt": "2026-10-29T10:17:50.506Z"
     },
     {
+      "slug": "hasanpur",
+      "name": "Hasanpur",
+      "state": "Uttar Pradesh",
+      "lat": 28.72249,
+      "lon": 78.28436,
+      "pop": 57481,
+      "tier": 3,
+      "releasedAt": "2026-12-16T14:43:12.917Z"
+    },
+    {
       "slug": "sankarankovil",
       "name": "Sankarankovil",
       "state": "Tamil Nadu",
@@ -9829,6 +9859,16 @@
       "pop": 56980,
       "tier": 3,
       "releasedAt": "2026-10-24T08:19:32.368Z"
+    },
+    {
+      "slug": "bobbili",
+      "name": "Bobbili",
+      "state": "Andhra Pradesh",
+      "lat": 18.57366,
+      "lon": 83.35925,
+      "pop": 56819,
+      "tier": 3,
+      "releasedAt": "2026-12-16T14:43:13.090Z"
     },
     {
       "slug": "mettur",
@@ -10011,6 +10051,16 @@
       "releasedAt": "2026-12-08T14:45:56.631Z"
     },
     {
+      "slug": "jangaon",
+      "name": "Jangaon",
+      "state": "Telangana",
+      "lat": 17.72602,
+      "lon": 79.15236,
+      "pop": 52394,
+      "tier": 3,
+      "releasedAt": "2026-12-16T14:43:13.342Z"
+    },
+    {
       "slug": "dandeli",
       "name": "Dandeli",
       "state": "Karnataka",
@@ -10029,6 +10079,16 @@
       "pop": 52045,
       "tier": 3,
       "releasedAt": "2026-11-04T11:22:03.298Z"
+    },
+    {
+      "slug": "devakottai",
+      "name": "Devakottai",
+      "state": "Tamil Nadu",
+      "lat": 9.94704,
+      "lon": 78.8233,
+      "pop": 51865,
+      "tier": 3,
+      "releasedAt": "2026-12-16T14:43:12.834Z"
     },
     {
       "slug": "changanassery",
@@ -10059,6 +10119,16 @@
       "pop": 50380,
       "tier": 3,
       "releasedAt": "2026-12-05T11:13:33.734Z"
+    },
+    {
+      "slug": "khagaria",
+      "name": "Khagaria",
+      "state": "Bihar",
+      "lat": 25.5022,
+      "lon": 86.46708,
+      "pop": 49982,
+      "tier": 3,
+      "releasedAt": "2026-12-16T14:43:13.517Z"
     },
     {
       "slug": "phalodi",
@@ -10129,6 +10199,16 @@
       "pop": 46427,
       "tier": 3,
       "releasedAt": "2026-10-31T09:52:18.223Z"
+    },
+    {
+      "slug": "khordha",
+      "name": "Khordha",
+      "state": "Odisha",
+      "lat": 20.18268,
+      "lon": 85.61629,
+      "pop": 46205,
+      "tier": 3,
+      "releasedAt": "2026-12-16T14:43:13.428Z"
     },
     {
       "slug": "nawanshahr",
@@ -10291,6 +10371,16 @@
       "releasedAt": "2026-11-05T11:20:08.401Z"
     },
     {
+      "slug": "mapusa",
+      "name": "Mapusa",
+      "state": "Goa",
+      "lat": 15.59154,
+      "lon": 73.80898,
+      "pop": 40122,
+      "tier": 3,
+      "releasedAt": "2026-12-16T14:43:13.006Z"
+    },
+    {
       "slug": "agar",
       "name": "Agar",
       "state": "Madhya Pradesh",
@@ -10381,6 +10471,16 @@
       "releasedAt": "2026-12-09T17:09:30.490Z"
     },
     {
+      "slug": "naharlagun",
+      "name": "Naharlagun",
+      "state": "Arunachal Pradesh",
+      "lat": 27.10467,
+      "lon": 93.69518,
+      "pop": 36158,
+      "tier": 3,
+      "releasedAt": "2026-12-16T14:43:13.603Z"
+    },
+    {
       "slug": "boisar",
       "name": "Boisar",
       "state": "Maharashtra",
@@ -10399,6 +10499,16 @@
       "pop": 36004,
       "tier": 3,
       "releasedAt": "2026-10-28T09:55:18.489Z"
+    },
+    {
+      "slug": "ambasamudram",
+      "name": "Ambasamudram",
+      "state": "Tamil Nadu",
+      "lat": 8.71068,
+      "lon": 77.4519,
+      "pop": 35645,
+      "tier": 3,
+      "releasedAt": "2026-12-16T14:43:13.259Z"
     },
     {
       "slug": "medchal",
@@ -10529,6 +10639,16 @@
       "pop": 30856,
       "tier": 3,
       "releasedAt": "2026-12-15T23:36:55.789Z"
+    },
+    {
+      "slug": "tarakeswar",
+      "name": "Tarakeswar",
+      "state": "West Bengal",
+      "lat": 22.88605,
+      "lon": 88.01363,
+      "pop": 30475,
+      "tier": 3,
+      "releasedAt": "2026-12-16T14:43:13.770Z"
     },
     {
       "slug": "muvattupuzha",
@@ -10669,6 +10789,16 @@
       "pop": 25581,
       "tier": 3,
       "releasedAt": "2026-11-30T14:10:29.992Z"
+    },
+    {
+      "slug": "parangipettai",
+      "name": "Parangipettai",
+      "state": "Tamil Nadu",
+      "lat": 11.49117,
+      "lon": 79.76053,
+      "pop": 25541,
+      "tier": 3,
+      "releasedAt": "2026-12-16T14:43:13.174Z"
     },
     {
       "slug": "mount-abu",

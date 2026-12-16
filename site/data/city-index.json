@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T12:46:51.571Z",
-  "count": 1100,
+  "generatedAt": "2026-12-16T14:43:14.952Z",
+  "count": 1113,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -201,6 +201,11 @@
       "name": "Ambarnath",
       "url": "https://bharatdn.com/city/ambarnath/",
       "population": 253475
+    },
+    "ambasamudram": {
+      "name": "Ambasamudram",
+      "url": "https://bharatdn.com/city/ambasamudram/",
+      "population": 35645
     },
     "ambattur": {
       "name": "Ambattur",
@@ -757,6 +762,11 @@
       "url": "https://bharatdn.com/city/betul/",
       "population": 103330
     },
+    "beypore": {
+      "name": "Beypore",
+      "url": "https://bharatdn.com/city/beypore/",
+      "population": 70751
+    },
     "bhadohi": {
       "name": "Bhadohi",
       "url": "https://bharatdn.com/city/bhadohi/",
@@ -1006,6 +1016,11 @@
       "name": "Bilimora",
       "url": "https://bharatdn.com/city/bilimora/",
       "population": 510879
+    },
+    "bobbili": {
+      "name": "Bobbili",
+      "url": "https://bharatdn.com/city/bobbili/",
+      "population": 56819
     },
     "bodinayakkanur": {
       "name": "Bodinayakkanur",
@@ -1441,6 +1456,11 @@
       "name": "Deoria, Uttar Pradesh",
       "url": "https://bharatdn.com/city/deoria-uttar-pradesh/",
       "population": 129570
+    },
+    "devakottai": {
+      "name": "Devakottai",
+      "url": "https://bharatdn.com/city/devakottai/",
+      "population": 51865
     },
     "devanahalli": {
       "name": "Devanahalli",
@@ -2027,6 +2047,11 @@
       "url": "https://bharatdn.com/city/harihar/",
       "population": 83219
     },
+    "hasanpur": {
+      "name": "Hasanpur",
+      "url": "https://bharatdn.com/city/hasanpur/",
+      "population": 57481
+    },
     "hashtsal": {
       "name": "Hashtsāl",
       "url": "https://bharatdn.com/city/hashtsal/",
@@ -2351,6 +2376,11 @@
       "name": "Jamuria",
       "url": "https://bharatdn.com/city/jamuria/",
       "population": 160242
+    },
+    "jangaon": {
+      "name": "Jangaon",
+      "url": "https://bharatdn.com/city/jangaon/",
+      "population": 52394
     },
     "jaora": {
       "name": "Jaora",
@@ -2702,6 +2732,16 @@
       "url": "https://bharatdn.com/city/kayamkulam/",
       "population": 68634
     },
+    "khadki": {
+      "name": "Khadki",
+      "url": "https://bharatdn.com/city/khadki/",
+      "population": 75654
+    },
+    "khagaria": {
+      "name": "Khagaria",
+      "url": "https://bharatdn.com/city/khagaria/",
+      "population": 49982
+    },
     "khajuraho": {
       "name": "Khajuraho",
       "url": "https://bharatdn.com/city/khajuraho/",
@@ -2766,6 +2806,11 @@
       "name": "Khopoli",
       "url": "https://bharatdn.com/city/khopoli/",
       "population": 71141
+    },
+    "khordha": {
+      "name": "Khordha",
+      "url": "https://bharatdn.com/city/khordha/",
+      "population": 46205
     },
     "khurja": {
       "name": "Khurja",
@@ -3272,6 +3317,11 @@
       "url": "https://bharatdn.com/city/mannargudi/",
       "population": 66999
     },
+    "mapusa": {
+      "name": "Mapusa",
+      "url": "https://bharatdn.com/city/mapusa/",
+      "population": 40122
+    },
     "mathura": {
       "name": "Mathura",
       "url": "https://bharatdn.com/city/mathura/",
@@ -3581,6 +3631,11 @@
       "name": "Nagpur",
       "url": "https://bharatdn.com/city/nagpur-india/",
       "population": 2405665
+    },
+    "naharlagun": {
+      "name": "Naharlagun",
+      "url": "https://bharatdn.com/city/naharlagun/",
+      "population": 36158
     },
     "naihati": {
       "name": "Naihāti",
@@ -3936,6 +3991,11 @@
       "name": "Paralakhemundi",
       "url": "https://bharatdn.com/city/paralakhemundi/",
       "population": 87152
+    },
+    "parangipettai": {
+      "name": "Parangipettai",
+      "url": "https://bharatdn.com/city/parangipettai/",
+      "population": 25541
     },
     "parbhani": {
       "name": "Parbhani",
@@ -4961,6 +5021,11 @@
       "name": "Tanuku",
       "url": "https://bharatdn.com/city/tanuku/",
       "population": 77962
+    },
+    "tarakeswar": {
+      "name": "Tarakeswar",
+      "url": "https://bharatdn.com/city/tarakeswar/",
+      "population": 30475
     },
     "tenali": {
       "name": "Tenali",
