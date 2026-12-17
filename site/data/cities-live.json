@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T09:36:01.216Z",
-  "count": 1113,
-  "shown": 1113,
+  "generatedAt": "2026-12-17T10:16:42.061Z",
+  "count": 1126,
+  "shown": 1126,
   "latest": {
-    "slug": "beypore",
-    "name": "Beypore",
-    "lat": 11.17151,
-    "lon": 75.80611,
-    "at": "2026-12-16T14:43:13.837Z"
+    "slug": "bodhan",
+    "name": "Bodhan",
+    "lat": 18.66208,
+    "lon": 77.88581,
+    "at": "2026-12-17T10:16:41.547Z"
   },
   "cities": [
     {
@@ -9051,6 +9051,16 @@
       "releasedAt": "2026-10-10T10:03:10.845Z"
     },
     {
+      "slug": "gokak",
+      "name": "Gokak",
+      "state": "Karnataka",
+      "lat": 16.16901,
+      "lon": 74.82393,
+      "pop": 79121,
+      "tier": 3,
+      "releasedAt": "2026-12-17T10:16:41.158Z"
+    },
+    {
       "slug": "arakkonam",
       "name": "Arakkonam",
       "state": "Tamil Nadu",
@@ -9099,6 +9109,16 @@
       "pop": 77928,
       "tier": 3,
       "releasedAt": "2026-10-21T08:47:11.822Z"
+    },
+    {
+      "slug": "bodhan",
+      "name": "Bodhan",
+      "state": "Telangana",
+      "lat": 18.66208,
+      "lon": 77.88581,
+      "pop": 77573,
+      "tier": 3,
+      "releasedAt": "2026-12-17T10:16:41.547Z"
     },
     {
       "slug": "karwar",
@@ -9369,6 +9389,16 @@
       "pop": 72111,
       "tier": 3,
       "releasedAt": "2026-11-01T10:42:48.046Z"
+    },
+    {
+      "slug": "sheopur",
+      "name": "Sheopur",
+      "state": "Madhya Pradesh",
+      "lat": 25.66472,
+      "lon": 76.69616,
+      "pop": 71951,
+      "tier": 3,
+      "releasedAt": "2026-12-17T10:16:41.076Z"
     },
     {
       "slug": "channapatna",
@@ -10071,6 +10101,16 @@
       "releasedAt": "2026-11-24T14:05:35.690Z"
     },
     {
+      "slug": "mudhol",
+      "name": "Mudhol",
+      "state": "Karnataka",
+      "lat": 16.33354,
+      "lon": 75.28305,
+      "pop": 52199,
+      "tier": 3,
+      "releasedAt": "2026-12-17T10:16:40.831Z"
+    },
+    {
       "slug": "thodupuzha",
       "name": "Thodupuzha",
       "state": "Kerala",
@@ -10169,6 +10209,26 @@
       "pop": 47329,
       "tier": 3,
       "releasedAt": "2026-10-06T10:37:29.796Z"
+    },
+    {
+      "slug": "padrauna",
+      "name": "Padrauna",
+      "state": "Uttar Pradesh",
+      "lat": 26.90403,
+      "lon": 83.98087,
+      "pop": 47181,
+      "tier": 3,
+      "releasedAt": "2026-12-17T10:16:41.481Z"
+    },
+    {
+      "slug": "medak",
+      "name": "Medak",
+      "state": "Telangana",
+      "lat": 18.04531,
+      "lon": 78.26078,
+      "pop": 46880,
+      "tier": 3,
+      "releasedAt": "2026-12-17T10:16:40.996Z"
     },
     {
       "slug": "patancheru",
@@ -10471,6 +10531,16 @@
       "releasedAt": "2026-12-09T17:09:30.490Z"
     },
     {
+      "slug": "sohna",
+      "name": "Sohna",
+      "state": "Haryana",
+      "lat": 28.24737,
+      "lon": 77.06544,
+      "pop": 36552,
+      "tier": 3,
+      "releasedAt": "2026-12-17T10:16:40.582Z"
+    },
+    {
       "slug": "naharlagun",
       "name": "Naharlagun",
       "state": "Arunachal Pradesh",
@@ -10529,6 +10599,16 @@
       "pop": 35461,
       "tier": 3,
       "releasedAt": "2026-12-14T19:51:27.852Z"
+    },
+    {
+      "slug": "usilampatti",
+      "name": "Usilampatti",
+      "state": "Tamil Nadu",
+      "lat": 9.96936,
+      "lon": 77.78621,
+      "pop": 35219,
+      "tier": 3,
+      "releasedAt": "2026-12-17T10:16:41.240Z"
     },
     {
       "slug": "karjat",
@@ -10691,6 +10771,26 @@
       "releasedAt": "2026-11-21T11:33:25.960Z"
     },
     {
+      "slug": "behror",
+      "name": "Behror",
+      "state": "Rajasthan",
+      "lat": 27.88832,
+      "lon": 76.28108,
+      "pop": 29531,
+      "tier": 3,
+      "releasedAt": "2026-12-17T10:16:40.913Z"
+    },
+    {
+      "slug": "jewar",
+      "name": "Jewar",
+      "state": "Uttar Pradesh",
+      "lat": 28.122,
+      "lon": 77.55734,
+      "pop": 29316,
+      "tier": 3,
+      "releasedAt": "2026-12-17T10:16:40.747Z"
+    },
+    {
       "slug": "madhugiri",
       "name": "Madhugiri",
       "state": "Karnataka",
@@ -10699,6 +10799,16 @@
       "pop": 29159,
       "tier": 3,
       "releasedAt": "2026-12-15T23:36:55.156Z"
+    },
+    {
+      "slug": "mahendragarh",
+      "name": "Mahendragarh",
+      "state": "Haryana",
+      "lat": 28.26935,
+      "lon": 76.15253,
+      "pop": 29128,
+      "tier": 3,
+      "releasedAt": "2026-12-17T10:16:41.320Z"
     },
     {
       "slug": "kotagiri",
@@ -10799,6 +10909,16 @@
       "pop": 25541,
       "tier": 3,
       "releasedAt": "2026-12-16T14:43:13.174Z"
+    },
+    {
+      "slug": "kanigiri",
+      "name": "Kanigiri",
+      "state": "Andhra Pradesh",
+      "lat": 15.40555,
+      "lon": 79.50694,
+      "pop": 25045,
+      "tier": 3,
+      "releasedAt": "2026-12-17T10:16:40.663Z"
     },
     {
       "slug": "mount-abu",
@@ -11139,6 +11259,16 @@
       "pop": 6405,
       "tier": 3,
       "releasedAt": "2026-10-14T08:56:11.033Z"
+    },
+    {
+      "slug": "kasauli",
+      "name": "Kasauli",
+      "state": "Himachal Pradesh",
+      "lat": 30.89856,
+      "lon": 76.96587,
+      "pop": 5215,
+      "tier": 3,
+      "releasedAt": "2026-12-17T10:16:41.418Z"
     }
   ]
 }

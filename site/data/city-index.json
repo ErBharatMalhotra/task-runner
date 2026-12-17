@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T09:36:01.476Z",
-  "count": 1113,
+  "generatedAt": "2026-12-17T10:16:42.624Z",
+  "count": 1126,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -727,6 +727,11 @@
       "url": "https://bharatdn.com/city/begusarai-india/",
       "population": 252008
     },
+    "behror": {
+      "name": "Behror",
+      "url": "https://bharatdn.com/city/behror/",
+      "population": 29531
+    },
     "belagavi": {
       "name": "Belagavi",
       "url": "https://bharatdn.com/city/belagavi/",
@@ -1021,6 +1026,11 @@
       "name": "Bobbili",
       "url": "https://bharatdn.com/city/bobbili/",
       "population": 56819
+    },
+    "bodhan": {
+      "name": "Bodhan",
+      "url": "https://bharatdn.com/city/bodhan/",
+      "population": 77573
     },
     "bodinayakkanur": {
       "name": "Bodinayakkanur",
@@ -1842,6 +1852,11 @@
       "url": "https://bharatdn.com/city/godhra-india/",
       "population": 161925
     },
+    "gokak": {
+      "name": "Gokak",
+      "url": "https://bharatdn.com/city/gokak/",
+      "population": 79121
+    },
     "gonda-city": {
       "name": "Gondā City",
       "url": "https://bharatdn.com/city/gonda-city/",
@@ -2412,6 +2427,11 @@
       "url": "https://bharatdn.com/city/jetpur/",
       "population": 118302
     },
+    "jewar": {
+      "name": "Jewar",
+      "url": "https://bharatdn.com/city/jewar/",
+      "population": 29316
+    },
     "jeypore": {
       "name": "Jeypore",
       "url": "https://bharatdn.com/city/jeypore/",
@@ -2612,6 +2632,11 @@
       "url": "https://bharatdn.com/city/kanhangad/",
       "population": 125564
     },
+    "kanigiri": {
+      "name": "Kanigiri",
+      "url": "https://bharatdn.com/city/kanigiri/",
+      "population": 25045
+    },
     "kannauj": {
       "name": "Kannauj",
       "url": "https://bharatdn.com/city/kannauj/",
@@ -2701,6 +2726,11 @@
       "name": "Karwar",
       "url": "https://bharatdn.com/city/karwar/",
       "population": 77139
+    },
+    "kasauli": {
+      "name": "Kasauli",
+      "url": "https://bharatdn.com/city/kasauli/",
+      "population": 5215
     },
     "kasganj": {
       "name": "Kasganj",
@@ -3172,6 +3202,11 @@
       "url": "https://bharatdn.com/city/mahbubnagar/",
       "population": 190400
     },
+    "mahendragarh": {
+      "name": "Mahendragarh",
+      "url": "https://bharatdn.com/city/mahendragarh/",
+      "population": 29128
+    },
     "mahesana": {
       "name": "Mahesāna",
       "url": "https://bharatdn.com/city/mahesana/",
@@ -3337,6 +3372,11 @@
       "url": "https://bharatdn.com/city/mayiladuthurai/",
       "population": 86660
     },
+    "medak": {
+      "name": "Medak",
+      "url": "https://bharatdn.com/city/medak/",
+      "population": 46880
+    },
     "medchal": {
       "name": "Medchal",
       "url": "https://bharatdn.com/city/medchal/",
@@ -3476,6 +3516,11 @@
       "name": "Mount Abu",
       "url": "https://bharatdn.com/city/mount-abu/",
       "population": 24981
+    },
+    "mudhol": {
+      "name": "Mudhol",
+      "url": "https://bharatdn.com/city/mudhol/",
+      "population": 52199
     },
     "muktsar": {
       "name": "Muktsar",
@@ -3896,6 +3941,11 @@
       "name": "Pachmarhi",
       "url": "https://bharatdn.com/city/pachmarhi/",
       "population": 12062
+    },
+    "padrauna": {
+      "name": "Padrauna",
+      "url": "https://bharatdn.com/city/padrauna/",
+      "population": 47181
     },
     "paithan": {
       "name": "Paithan",
@@ -4697,6 +4747,11 @@
       "url": "https://bharatdn.com/city/shegaon/",
       "population": 59672
     },
+    "sheopur": {
+      "name": "Sheopur",
+      "url": "https://bharatdn.com/city/sheopur/",
+      "population": 71951
+    },
     "shikohabad": {
       "name": "Shikohabad",
       "url": "https://bharatdn.com/city/shikohabad/",
@@ -4846,6 +4901,11 @@
       "name": "Siwān",
       "url": "https://bharatdn.com/city/siwan/",
       "population": 135066
+    },
+    "sohna": {
+      "name": "Sohna",
+      "url": "https://bharatdn.com/city/sohna/",
+      "population": 36552
     },
     "solan": {
       "name": "Solan",
@@ -5331,6 +5391,11 @@
       "name": "Uppal Kalan",
       "url": "https://bharatdn.com/city/uppal-kalan/",
       "population": 118259
+    },
+    "usilampatti": {
+      "name": "Usilampatti",
+      "url": "https://bharatdn.com/city/usilampatti/",
+      "population": 35219
     },
     "uttarpara-kotrung": {
       "name": "Uttarpara Kotrung",
