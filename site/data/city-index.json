@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T08:00:53.163Z",
-  "count": 1126,
+  "generatedAt": "2026-12-18T09:56:12.410Z",
+  "count": 1139,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -357,6 +357,11 @@
       "url": "https://bharatdn.com/city/ashoknagar-kalyangarh/",
       "population": 111475
     },
+    "attingal": {
+      "name": "Attingal",
+      "url": "https://bharatdn.com/city/attingal/",
+      "population": 37346
+    },
     "auraiya": {
       "name": "Auraiya",
       "url": "https://bharatdn.com/city/auraiya/",
@@ -601,6 +606,11 @@
       "name": "Baraut",
       "url": "https://bharatdn.com/city/baraut/",
       "population": 93544
+    },
+    "barbil": {
+      "name": "Barbil",
+      "url": "https://bharatdn.com/city/barbil/",
+      "population": 66540
     },
     "bardhaman": {
       "name": "Bardhaman",
@@ -1132,6 +1142,11 @@
       "url": "https://bharatdn.com/city/chalisgaon/",
       "population": 97551
     },
+    "challakere": {
+      "name": "Challakere",
+      "url": "https://bharatdn.com/city/challakere/",
+      "population": 55194
+    },
     "champdani": {
       "name": "Champdani",
       "url": "https://bharatdn.com/city/champdani/",
@@ -1271,6 +1286,11 @@
       "name": "Chitradurga",
       "url": "https://bharatdn.com/city/chitradurga/",
       "population": 145853
+    },
+    "chittaranjan": {
+      "name": "Chittaranjan",
+      "url": "https://bharatdn.com/city/chittaranjan/",
+      "population": 45305
     },
     "chittoor": {
       "name": "Chittoor",
@@ -1667,6 +1687,11 @@
       "url": "https://bharatdn.com/city/etawah/",
       "population": 257448
     },
+    "ettumanoor": {
+      "name": "Ettumanoor",
+      "url": "https://bharatdn.com/city/ettumanoor/",
+      "population": 26993
+    },
     "faizabad": {
       "name": "Faizabad",
       "url": "https://bharatdn.com/city/faizabad/",
@@ -1727,6 +1752,11 @@
       "url": "https://bharatdn.com/city/firozpur/",
       "population": 110313
     },
+    "forbesganj": {
+      "name": "Forbesganj",
+      "url": "https://bharatdn.com/city/forbesganj/",
+      "population": 50475
+    },
     "gadag": {
       "name": "Gadag",
       "url": "https://bharatdn.com/city/gadag/",
@@ -1776,6 +1806,11 @@
       "name": "Gangavati",
       "url": "https://bharatdn.com/city/gangavati/",
       "population": 114642
+    },
+    "gangoh": {
+      "name": "Gangoh",
+      "url": "https://bharatdn.com/city/gangoh/",
+      "population": 59519
     },
     "gangtok": {
       "name": "Gangtok",
@@ -2922,6 +2957,11 @@
       "url": "https://bharatdn.com/city/komarapalayam/",
       "population": 195071
     },
+    "konark": {
+      "name": "Konark",
+      "url": "https://bharatdn.com/city/konark/",
+      "population": 16834
+    },
     "konnagar": {
       "name": "Konnagar",
       "url": "https://bharatdn.com/city/konnagar/",
@@ -3356,6 +3396,11 @@
       "name": "Mapusa",
       "url": "https://bharatdn.com/city/mapusa/",
       "population": 40122
+    },
+    "marthandam": {
+      "name": "Marthandam",
+      "url": "https://bharatdn.com/city/marthandam/",
+      "population": 20938
     },
     "mathura": {
       "name": "Mathura",
@@ -4477,6 +4522,11 @@
       "url": "https://bharatdn.com/city/renukoot/",
       "population": 62413
     },
+    "repalle": {
+      "name": "Repalle",
+      "url": "https://bharatdn.com/city/repalle/",
+      "population": 50866
+    },
     "rewa": {
       "name": "Rewa",
       "url": "https://bharatdn.com/city/rewa/",
@@ -4746,6 +4796,11 @@
       "name": "Shegaon",
       "url": "https://bharatdn.com/city/shegaon/",
       "population": 59672
+    },
+    "sheikhpura": {
+      "name": "Sheikhpura",
+      "url": "https://bharatdn.com/city/sheikhpura/",
+      "population": 62927
     },
     "sheopur": {
       "name": "Sheopur",
@@ -5392,6 +5447,11 @@
       "url": "https://bharatdn.com/city/uppal-kalan/",
       "population": 118259
     },
+    "uran": {
+      "name": "Uran",
+      "url": "https://bharatdn.com/city/uran/",
+      "population": 30439
+    },
     "usilampatti": {
       "name": "Usilampatti",
       "url": "https://bharatdn.com/city/usilampatti/",
@@ -5491,6 +5551,11 @@
       "name": "Vellore",
       "url": "https://bharatdn.com/city/vellore-india/",
       "population": 484690
+    },
+    "venkatagiri": {
+      "name": "Venkatagiri",
+      "url": "https://bharatdn.com/city/venkatagiri/",
+      "population": 52688
     },
     "veraval": {
       "name": "Verāval",
