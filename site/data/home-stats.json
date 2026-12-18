@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:43:59.713Z",
+  "generatedAt": "2026-12-18T23:34:39.956Z",
   "cityGuides": 1139,
   "stateHubs": 34,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-18T19:43:59.668Z",
+      "at": "2026-12-18T23:34:39.922Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -161,8 +161,8 @@
       "tag": "Network",
       "tone": "red",
       "title": "13 new city guides — Chittaranjan, Repalle, Uran +10 more",
-      "desc": "104 published in the last 7 days, each live-verified.",
-      "time": "today"
+      "desc": "91 published in the last 7 days, each live-verified.",
+      "time": "yesterday"
     },
     {
       "tag": "Coverage",
