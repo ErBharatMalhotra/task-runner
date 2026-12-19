@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T06:46:25.739Z",
-  "count": 1139,
+  "generatedAt": "2026-12-19T09:30:59.553Z",
+  "count": 1152,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -316,6 +316,11 @@
       "name": "Arakkonam",
       "url": "https://bharatdn.com/city/arakkonam/",
       "population": 79080
+    },
+    "arcot": {
+      "name": "Arcot",
+      "url": "https://bharatdn.com/city/arcot/",
+      "population": 55955
     },
     "arrah": {
       "name": "Arrah",
@@ -1602,6 +1607,11 @@
       "url": "https://bharatdn.com/city/dindigul-india/",
       "population": 207327
     },
+    "diphu": {
+      "name": "Diphu",
+      "url": "https://bharatdn.com/city/diphu/",
+      "population": 61797
+    },
     "doddaballapura": {
       "name": "Doddaballapura",
       "url": "https://bharatdn.com/city/doddaballapura/",
@@ -1617,6 +1627,11 @@
       "url": "https://bharatdn.com/city/dombivali/",
       "population": 1247327
     },
+    "dongargarh": {
+      "name": "Dongargarh",
+      "url": "https://bharatdn.com/city/dongargarh/",
+      "population": 37372
+    },
     "dum-dum": {
       "name": "Dum Dum",
       "url": "https://bharatdn.com/city/dum-dum/",
@@ -1626,6 +1641,11 @@
       "name": "Dum Dum",
       "url": "https://bharatdn.com/city/dum-dum-india/",
       "population": 114786
+    },
+    "dumraon": {
+      "name": "Dumraon",
+      "url": "https://bharatdn.com/city/dumraon/",
+      "population": 53618
     },
     "durg": {
       "name": "Durg",
@@ -1701,6 +1721,11 @@
       "name": "Faizabad",
       "url": "https://bharatdn.com/city/faizabad-india/",
       "population": 165228
+    },
+    "farakka": {
+      "name": "Farakka",
+      "url": "https://bharatdn.com/city/farakka/",
+      "population": 21834
     },
     "faridabad": {
       "name": "Faridabad",
@@ -2082,6 +2107,11 @@
       "url": "https://bharatdn.com/city/hapur/",
       "population": 242920
     },
+    "harda": {
+      "name": "Harda",
+      "url": "https://bharatdn.com/city/harda/",
+      "population": 74268
+    },
     "hardoi": {
       "name": "Hardoī",
       "url": "https://bharatdn.com/city/hardoi/",
@@ -2391,6 +2421,11 @@
       "name": "Jamālpur",
       "url": "https://bharatdn.com/city/jamalpur/",
       "population": 105434
+    },
+    "jammalamadugu": {
+      "name": "Jammalamadugu",
+      "url": "https://bharatdn.com/city/jammalamadugu/",
+      "population": 46069
     },
     "jammu": {
       "name": "Jammu",
@@ -3072,6 +3107,11 @@
       "url": "https://bharatdn.com/city/kumta/",
       "population": 36719
     },
+    "kunigal": {
+      "name": "Kunigal",
+      "url": "https://bharatdn.com/city/kunigal/",
+      "population": 34155
+    },
     "kunnamkulam": {
       "name": "Kunnamkulam",
       "url": "https://bharatdn.com/city/kunnamkulam/",
@@ -3131,6 +3171,11 @@
       "name": "Latur",
       "url": "https://bharatdn.com/city/latur-india/",
       "population": 266955
+    },
+    "laxmangarh": {
+      "name": "Laxmangarh",
+      "url": "https://bharatdn.com/city/laxmangarh/",
+      "population": 53392
     },
     "leh": {
       "name": "Leh",
@@ -4382,6 +4427,11 @@
       "url": "https://bharatdn.com/city/raipur-rajasthan/",
       "population": 17537
     },
+    "rairangpur": {
+      "name": "Rairangpur",
+      "url": "https://bharatdn.com/city/rairangpur/",
+      "population": 34929
+    },
     "raj-nandgaon": {
       "name": "Rāj-Nāndgaon",
       "url": "https://bharatdn.com/city/raj-nandgaon/",
@@ -4516,6 +4566,11 @@
       "name": "Raxaul",
       "url": "https://bharatdn.com/city/raxaul/",
       "population": 55536
+    },
+    "rayachoti": {
+      "name": "Rayachoti",
+      "url": "https://bharatdn.com/city/rayachoti/",
+      "population": 91234
     },
     "renukoot": {
       "name": "Renukoot",
@@ -4877,6 +4932,11 @@
       "url": "https://bharatdn.com/city/siddipet/",
       "population": 66737
     },
+    "sidhi": {
+      "name": "Sidhi",
+      "url": "https://bharatdn.com/city/sidhi/",
+      "population": 54331
+    },
     "sikandrabad": {
       "name": "Sikandrabad",
       "url": "https://bharatdn.com/city/sikandrabad/",
@@ -4911,6 +4971,11 @@
       "name": "Silvassa",
       "url": "https://bharatdn.com/city/silvassa/",
       "population": 98265
+    },
+    "simdega": {
+      "name": "Simdega",
+      "url": "https://bharatdn.com/city/simdega/",
+      "population": 42944
     },
     "singrauli": {
       "name": "Singrauli",

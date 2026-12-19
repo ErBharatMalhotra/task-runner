@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T06:46:25.360Z",
-  "count": 1139,
-  "shown": 1139,
+  "generatedAt": "2026-12-19T09:30:59.053Z",
+  "count": 1152,
+  "shown": 1152,
   "latest": {
-    "slug": "chittaranjan",
-    "name": "Chittaranjan",
-    "lat": 23.85681,
-    "lon": 86.90324,
-    "at": "2026-12-18T09:56:11.523Z"
+    "slug": "simdega",
+    "name": "Simdega",
+    "lat": 22.61523,
+    "lon": 84.50208,
+    "at": "2026-12-19T09:30:58.410Z"
   },
   "cities": [
     {
@@ -8681,6 +8681,16 @@
       "releasedAt": "2026-11-02T11:31:56.964Z"
     },
     {
+      "slug": "rayachoti",
+      "name": "Rayachoti",
+      "state": "Andhra Pradesh",
+      "lat": 14.05723,
+      "lon": 78.75056,
+      "pop": 91234,
+      "tier": 3,
+      "releasedAt": "2026-12-19T09:30:57.935Z"
+    },
+    {
       "slug": "kadayanallur",
       "name": "Kadayanallur",
       "state": "Tamil Nadu",
@@ -9281,6 +9291,16 @@
       "releasedAt": "2026-12-03T02:52:40.187Z"
     },
     {
+      "slug": "harda",
+      "name": "Harda",
+      "state": "Madhya Pradesh",
+      "lat": 22.34414,
+      "lon": 77.09536,
+      "pop": 74268,
+      "tier": 3,
+      "releasedAt": "2026-12-19T09:30:57.741Z"
+    },
+    {
       "slug": "pilkhuwa",
       "name": "Pilkhuwa",
       "state": "Uttar Pradesh",
@@ -9771,6 +9791,16 @@
       "releasedAt": "2026-10-13T10:53:23.849Z"
     },
     {
+      "slug": "diphu",
+      "name": "Diphu",
+      "state": "Assam",
+      "lat": 25.84341,
+      "lon": 93.43116,
+      "pop": 61797,
+      "tier": 3,
+      "releasedAt": "2026-12-19T09:30:57.345Z"
+    },
+    {
       "slug": "sirhind",
       "name": "Sirhind",
       "state": "Punjab",
@@ -9991,6 +10021,16 @@
       "releasedAt": "2026-11-05T11:20:08.324Z"
     },
     {
+      "slug": "arcot",
+      "name": "Arcot",
+      "state": "Tamil Nadu",
+      "lat": 12.90569,
+      "lon": 79.31897,
+      "pop": 55955,
+      "tier": 3,
+      "releasedAt": "2026-12-19T09:30:57.443Z"
+    },
+    {
       "slug": "ayodhya",
       "name": "Ayodhya",
       "state": "Uttar Pradesh",
@@ -10061,6 +10101,16 @@
       "releasedAt": "2026-12-15T23:36:54.889Z"
     },
     {
+      "slug": "sidhi",
+      "name": "Sidhi",
+      "state": "Madhya Pradesh",
+      "lat": 24.4038,
+      "lon": 81.87954,
+      "pop": 54331,
+      "tier": 3,
+      "releasedAt": "2026-12-19T09:30:57.249Z"
+    },
+    {
       "slug": "kanakapura",
       "name": "Kanakapura",
       "state": "Karnataka",
@@ -10081,6 +10131,16 @@
       "releasedAt": "2026-11-19T11:58:22.928Z"
     },
     {
+      "slug": "dumraon",
+      "name": "Dumraon",
+      "state": "Bihar",
+      "lat": 25.55265,
+      "lon": 84.15149,
+      "pop": 53618,
+      "tier": 3,
+      "releasedAt": "2026-12-19T09:30:57.541Z"
+    },
+    {
       "slug": "tuni",
       "name": "Tuni",
       "state": "Andhra Pradesh",
@@ -10089,6 +10149,16 @@
       "pop": 53425,
       "tier": 3,
       "releasedAt": "2026-12-13T18:11:12.983Z"
+    },
+    {
+      "slug": "laxmangarh",
+      "name": "Laxmangarh",
+      "state": "Rajasthan",
+      "lat": 27.82294,
+      "lon": 75.02754,
+      "pop": 53392,
+      "tier": 3,
+      "releasedAt": "2026-12-19T09:30:58.131Z"
     },
     {
       "slug": "arsikere",
@@ -10341,6 +10411,16 @@
       "releasedAt": "2026-12-16T14:43:13.428Z"
     },
     {
+      "slug": "jammalamadugu",
+      "name": "Jammalamadugu",
+      "state": "Andhra Pradesh",
+      "lat": 14.84677,
+      "lon": 78.38314,
+      "pop": 46069,
+      "tier": 3,
+      "releasedAt": "2026-12-19T09:30:58.034Z"
+    },
+    {
       "slug": "nawanshahr",
       "name": "Nawanshahr",
       "state": "Punjab",
@@ -10449,6 +10529,16 @@
       "pop": 43000,
       "tier": 3,
       "releasedAt": "2026-10-19T09:11:36.552Z"
+    },
+    {
+      "slug": "simdega",
+      "name": "Simdega",
+      "state": "Jharkhand",
+      "lat": 22.61523,
+      "lon": 84.50208,
+      "pop": 42944,
+      "tier": 3,
+      "releasedAt": "2026-12-19T09:30:58.410Z"
     },
     {
       "slug": "sivaganga",
@@ -10581,6 +10671,16 @@
       "releasedAt": "2026-10-06T10:37:29.708Z"
     },
     {
+      "slug": "dongargarh",
+      "name": "Dongargarh",
+      "state": "Chhattisgarh",
+      "lat": 21.18893,
+      "lon": 80.75459,
+      "pop": 37372,
+      "tier": 3,
+      "releasedAt": "2026-12-19T09:30:58.328Z"
+    },
+    {
       "slug": "attingal",
       "name": "Attingal",
       "state": "Kerala",
@@ -10701,6 +10801,16 @@
       "releasedAt": "2026-12-17T10:16:41.240Z"
     },
     {
+      "slug": "rairangpur",
+      "name": "Rairangpur",
+      "state": "Odisha",
+      "lat": 22.26675,
+      "lon": 86.17385,
+      "pop": 34929,
+      "tier": 3,
+      "releasedAt": "2026-12-19T09:30:58.252Z"
+    },
+    {
       "slug": "karjat",
       "name": "Karjat",
       "state": "Maharashtra",
@@ -10719,6 +10829,16 @@
       "pop": 34470,
       "tier": 3,
       "releasedAt": "2026-11-26T12:58:49.727Z"
+    },
+    {
+      "slug": "kunigal",
+      "name": "Kunigal",
+      "state": "Karnataka",
+      "lat": 13.02319,
+      "lon": 77.02518,
+      "pop": 34155,
+      "tier": 3,
+      "releasedAt": "2026-12-19T09:30:57.839Z"
     },
     {
       "slug": "kokrajhar",
@@ -11099,6 +11219,16 @@
       "pop": 21963,
       "tier": 3,
       "releasedAt": "2026-11-27T12:55:12.827Z"
+    },
+    {
+      "slug": "farakka",
+      "name": "Farakka",
+      "state": "West Bengal",
+      "lat": 24.81667,
+      "lon": 87.9,
+      "pop": 21834,
+      "tier": 3,
+      "releasedAt": "2026-12-19T09:30:57.638Z"
     },
     {
       "slug": "pushkar",
