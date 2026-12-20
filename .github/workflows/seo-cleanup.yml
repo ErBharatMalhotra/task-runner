@@ -1,0 +1,52 @@
+name: Clean unverified city rows
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: scheduled-run
+  cancel-in-progress: false
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Clean current core and validate published artifacts
+        env:
+          CORE_TOKEN: ${{ secrets.CORE_TOKEN }}
+          CORE_REPO: ${{ vars.CORE_REPO }}
+        run: |
+          set -euo pipefail
+          CLEAN="$(printf '%s' "$CORE_TOKEN" | tr -d '\r\n\t \"')"
+          git clone --depth 1 "https://x-access-token:${CLEAN}@github.com/${CORE_REPO}.git" core
+          node core/engine/clean-pending-facts.js core --dry-run
+          node core/engine/clean-pending-facts.js core
+          git -C core diff --name-only -z -- city sitemap.xml > "$RUNNER_TEMP/changed"
+          if [ ! -s "$RUNNER_TEMP/changed" ]; then echo 'No pending rows'; exit 0; fi
+          python3 - <<'PY'
+          import os, pathlib, shutil
+          paths = pathlib.Path(os.environ['RUNNER_TEMP'], 'changed').read_bytes().split(b'\0')
+          for raw in filter(None, paths):
+              name = raw.decode()
+              if name != 'sitemap.xml' and not (name.startswith('city/') and name.endswith('/index.html')):
+                  raise RuntimeError('Unexpected path')
+              dest = pathlib.Path('site', name)
+              dest.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copyfile(pathlib.Path('core', name), dest)
+          PY
+          node scripts/privacy-gate.mjs
+          node scripts/site-health.mjs site
+          git config user.name 'Bharat Malhotra'
+          git config user.email 'mr.bharatmalhotra@gmail.com'
+          git -C core config user.name 'Bharat Malhotra'
+          git -C core config user.email 'mr.bharatmalhotra@gmail.com'
+          git -C core add -- city sitemap.xml
+          git -C core commit -m 'Remove pending city fact rows'
+          git add -- site/city site/sitemap.xml
+          git commit -m 'Publish cleaned city guides'
+          git -C core push origin HEAD:main
+          git push origin HEAD:main
