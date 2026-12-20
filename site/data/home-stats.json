@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:16:40.649Z",
+  "generatedAt": "2026-12-20T19:24:28.125Z",
   "cityGuides": 1165,
   "stateHubs": 34,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-20T17:16:40.618Z",
+      "at": "2026-12-20T19:24:28.082Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -161,7 +161,7 @@
       "tag": "Network",
       "tone": "red",
       "title": "13 new city guides — Gangarampur, Sendhwa, Palwancha +10 more",
-      "desc": "104 published in the last 7 days, each live-verified.",
+      "desc": "91 published in the last 7 days, each live-verified.",
       "time": "today"
     },
     {
