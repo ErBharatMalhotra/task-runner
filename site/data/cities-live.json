@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T07:52:49.111Z",
-  "count": 1152,
-  "shown": 1152,
+  "generatedAt": "2026-12-20T09:39:08.307Z",
+  "count": 1165,
+  "shown": 1165,
   "latest": {
-    "slug": "simdega",
-    "name": "Simdega",
-    "lat": 22.61523,
-    "lon": 84.50208,
-    "at": "2026-12-19T09:30:58.410Z"
+    "slug": "gangarampur",
+    "name": "Gangarampur",
+    "lat": 25.40138,
+    "lon": 88.52978,
+    "at": "2026-12-20T09:39:07.911Z"
   },
   "cities": [
     {
@@ -8891,6 +8891,16 @@
       "releasedAt": "2026-10-14T08:56:11.108Z"
     },
     {
+      "slug": "maduravoyal",
+      "name": "Maduravoyal",
+      "state": "Tamil Nadu",
+      "lat": 13.0675,
+      "lon": 80.1632,
+      "pop": 86195,
+      "tier": 3,
+      "releasedAt": "2026-12-20T09:39:07.420Z"
+    },
+    {
       "slug": "dausa",
       "name": "Dausa",
       "state": "Rajasthan",
@@ -8931,6 +8941,16 @@
       "releasedAt": "2026-10-18T08:13:11.170Z"
     },
     {
+      "slug": "dhoraji",
+      "name": "Dhoraji",
+      "state": "Gujarat",
+      "lat": 21.73359,
+      "lon": 70.45004,
+      "pop": 84545,
+      "tier": 3,
+      "releasedAt": "2026-12-20T09:39:07.708Z"
+    },
+    {
       "slug": "udhampur",
       "name": "Udhampur",
       "state": "Jammu and Kashmir",
@@ -8959,6 +8979,16 @@
       "pop": 82960,
       "tier": 3,
       "releasedAt": "2026-10-29T10:17:50.619Z"
+    },
+    {
+      "slug": "phulwari-sharif",
+      "name": "Phulwari Sharif",
+      "state": "Bihar",
+      "lat": 25.57765,
+      "lon": 85.07246,
+      "pop": 81740,
+      "tier": 3,
+      "releasedAt": "2026-12-20T09:39:07.135Z"
     },
     {
       "slug": "mhow",
@@ -9049,6 +9079,16 @@
       "pop": 80432,
       "tier": 3,
       "releasedAt": "2026-11-08T10:39:43.118Z"
+    },
+    {
+      "slug": "palwancha",
+      "name": "Palwancha",
+      "state": "Telangana",
+      "lat": 17.58152,
+      "lon": 80.67651,
+      "pop": 80199,
+      "tier": 3,
+      "releasedAt": "2026-12-20T09:39:07.799Z"
     },
     {
       "slug": "srikalahasti",
@@ -9661,6 +9701,16 @@
       "releasedAt": "2026-12-12T18:43:58.480Z"
     },
     {
+      "slug": "gangarampur",
+      "name": "Gangarampur",
+      "state": "West Bengal",
+      "lat": 25.40138,
+      "lon": 88.52978,
+      "pop": 65316,
+      "tier": 3,
+      "releasedAt": "2026-12-20T09:39:07.911Z"
+    },
+    {
       "slug": "ramanathapuram",
       "name": "Ramanathapuram",
       "state": "Tamil Nadu",
@@ -9809,6 +9859,16 @@
       "pop": 60847,
       "tier": 3,
       "releasedAt": "2026-11-18T12:02:09.415Z"
+    },
+    {
+      "slug": "panruti",
+      "name": "Panruti",
+      "state": "Tamil Nadu",
+      "lat": 11.77662,
+      "lon": 11.77662,
+      "pop": 60323,
+      "tier": 3,
+      "releasedAt": "2026-12-20T09:39:07.206Z"
     },
     {
       "slug": "ilkal",
@@ -9989,6 +10049,16 @@
       "pop": 56531,
       "tier": 3,
       "releasedAt": "2026-12-15T23:36:55.607Z"
+    },
+    {
+      "slug": "sendhwa",
+      "name": "Sendhwa",
+      "state": "Madhya Pradesh",
+      "lat": 21.68562,
+      "lon": 75.09622,
+      "pop": 56485,
+      "tier": 3,
+      "releasedAt": "2026-12-20T09:39:07.855Z"
     },
     {
       "slug": "tiruvallur",
@@ -10261,6 +10331,16 @@
       "releasedAt": "2026-11-19T11:58:22.978Z"
     },
     {
+      "slug": "sidlaghatta",
+      "name": "Sidlaghatta",
+      "state": "Karnataka",
+      "lat": 13.38896,
+      "lon": 77.86444,
+      "pop": 51159,
+      "tier": 3,
+      "releasedAt": "2026-12-20T09:39:07.637Z"
+    },
+    {
       "slug": "fatwa",
       "name": "Fatwa",
       "state": "Bihar",
@@ -10329,6 +10409,16 @@
       "pop": 49857,
       "tier": 3,
       "releasedAt": "2026-12-09T17:09:29.834Z"
+    },
+    {
+      "slug": "yeola",
+      "name": "Yeola",
+      "state": "Maharashtra",
+      "lat": 20.0424,
+      "lon": 74.48944,
+      "pop": 49826,
+      "tier": 3,
+      "releasedAt": "2026-12-20T09:39:07.565Z"
     },
     {
       "slug": "koraput",
@@ -11051,6 +11141,16 @@
       "releasedAt": "2026-12-14T19:51:27.150Z"
     },
     {
+      "slug": "mavelikkara",
+      "name": "Mavelikkara",
+      "state": "Kerala",
+      "lat": 9.25929,
+      "lon": 76.55642,
+      "pop": 28300,
+      "tier": 3,
+      "releasedAt": "2026-12-20T09:39:07.492Z"
+    },
+    {
       "slug": "perumbavoor",
       "name": "Perumbavoor",
       "state": "Kerala",
@@ -11131,6 +11231,16 @@
       "releasedAt": "2026-11-30T14:10:29.992Z"
     },
     {
+      "slug": "kheda",
+      "name": "Kheda",
+      "state": "Gujarat",
+      "lat": 22.75218,
+      "lon": 72.68533,
+      "pop": 25575,
+      "tier": 3,
+      "releasedAt": "2026-12-20T09:39:07.347Z"
+    },
+    {
       "slug": "parangipettai",
       "name": "Parangipettai",
       "state": "Tamil Nadu",
@@ -11141,6 +11251,16 @@
       "releasedAt": "2026-12-16T14:43:13.174Z"
     },
     {
+      "slug": "kakkanad",
+      "name": "Kakkanad",
+      "state": "Kerala",
+      "lat": 10.01636,
+      "lon": 76.34168,
+      "pop": 25531,
+      "tier": 3,
+      "releasedAt": "2026-12-20T09:39:07.276Z"
+    },
+    {
       "slug": "kanigiri",
       "name": "Kanigiri",
       "state": "Andhra Pradesh",
@@ -11149,6 +11269,16 @@
       "pop": 25045,
       "tier": 3,
       "releasedAt": "2026-12-17T10:16:40.663Z"
+    },
+    {
+      "slug": "marayur",
+      "name": "Marayur",
+      "state": "Kerala",
+      "lat": 10.27641,
+      "lon": 77.16205,
+      "pop": 25000,
+      "tier": 3,
+      "releasedAt": "2026-12-20T09:39:07.064Z"
     },
     {
       "slug": "mount-abu",

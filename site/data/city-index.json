@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T07:52:49.406Z",
-  "count": 1152,
+  "generatedAt": "2026-12-20T09:39:08.614Z",
+  "count": 1165,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -1557,6 +1557,11 @@
       "url": "https://bharatdn.com/city/dholka/",
       "population": 80945
     },
+    "dhoraji": {
+      "name": "Dhoraji",
+      "url": "https://bharatdn.com/city/dhoraji/",
+      "population": 84545
+    },
     "dhubri": {
       "name": "Dhubri",
       "url": "https://bharatdn.com/city/dhubri/",
@@ -1826,6 +1831,11 @@
       "name": "Gangāpur",
       "url": "https://bharatdn.com/city/gangapur/",
       "population": 120115
+    },
+    "gangarampur": {
+      "name": "Gangarampur",
+      "url": "https://bharatdn.com/city/gangarampur/",
+      "population": 65316
     },
     "gangavati": {
       "name": "Gangavati",
@@ -2622,6 +2632,11 @@
       "url": "https://bharatdn.com/city/kakinada-india/",
       "population": 384182
     },
+    "kakkanad": {
+      "name": "Kakkanad",
+      "url": "https://bharatdn.com/city/kakkanad/",
+      "population": 25531
+    },
     "kalaburgi": {
       "name": "Kalaburgi",
       "url": "https://bharatdn.com/city/kalaburgi/",
@@ -2901,6 +2916,11 @@
       "name": "Khargone",
       "url": "https://bharatdn.com/city/khargone/",
       "population": 116150
+    },
+    "kheda": {
+      "name": "Kheda",
+      "url": "https://bharatdn.com/city/kheda/",
+      "population": 25575
     },
     "khopoli": {
       "name": "Khopoli",
@@ -3272,6 +3292,11 @@
       "url": "https://bharatdn.com/city/madurai-india/",
       "population": 1561129
     },
+    "maduravoyal": {
+      "name": "Maduravoyal",
+      "url": "https://bharatdn.com/city/maduravoyal/",
+      "population": 86195
+    },
     "mahabubnagar": {
       "name": "Mahabubnagar",
       "url": "https://bharatdn.com/city/mahabubnagar/",
@@ -3442,6 +3467,11 @@
       "url": "https://bharatdn.com/city/mapusa/",
       "population": 40122
     },
+    "marayur": {
+      "name": "Marayur",
+      "url": "https://bharatdn.com/city/marayur/",
+      "population": 25000
+    },
     "marthandam": {
       "name": "Marthandam",
       "url": "https://bharatdn.com/city/marthandam/",
@@ -3456,6 +3486,11 @@
       "name": "Mau",
       "url": "https://bharatdn.com/city/mau/",
       "population": 246050
+    },
+    "mavelikkara": {
+      "name": "Mavelikkara",
+      "url": "https://bharatdn.com/city/mavelikkara/",
+      "population": 28300
     },
     "mayiladuthurai": {
       "name": "Mayiladuthurai",
@@ -4087,6 +4122,11 @@
       "url": "https://bharatdn.com/city/palwal/",
       "population": 131926
     },
+    "palwancha": {
+      "name": "Palwancha",
+      "url": "https://bharatdn.com/city/palwancha/",
+      "population": 80199
+    },
     "panaji": {
       "name": "Panaji",
       "url": "https://bharatdn.com/city/panaji/",
@@ -4121,6 +4161,11 @@
       "name": "Panipat",
       "url": "https://bharatdn.com/city/panipat/",
       "population": 442274
+    },
+    "panruti": {
+      "name": "Panruti",
+      "url": "https://bharatdn.com/city/panruti/",
+      "population": 60323
     },
     "panvel": {
       "name": "Panvel",
@@ -4231,6 +4276,11 @@
       "name": "Phaltan",
       "url": "https://bharatdn.com/city/phaltan/",
       "population": 53202
+    },
+    "phulwari-sharif": {
+      "name": "Phulwari Sharif",
+      "url": "https://bharatdn.com/city/phulwari-sharif/",
+      "population": 81740
     },
     "phusro": {
       "name": "Phusro",
@@ -4802,6 +4852,11 @@
       "url": "https://bharatdn.com/city/sehore/",
       "population": 109118
     },
+    "sendhwa": {
+      "name": "Sendhwa",
+      "url": "https://bharatdn.com/city/sendhwa/",
+      "population": 56485
+    },
     "seoni": {
       "name": "Seoni",
       "url": "https://bharatdn.com/city/seoni/",
@@ -4936,6 +4991,11 @@
       "name": "Sidhi",
       "url": "https://bharatdn.com/city/sidhi/",
       "population": 54331
+    },
+    "sidlaghatta": {
+      "name": "Sidlaghatta",
+      "url": "https://bharatdn.com/city/sidlaghatta/",
+      "population": 51159
     },
     "sikandrabad": {
       "name": "Sikandrabad",
@@ -5751,6 +5811,11 @@
       "name": "Yelahanka",
       "url": "https://bharatdn.com/city/yelahanka/",
       "population": 116447
+    },
+    "yeola": {
+      "name": "Yeola",
+      "url": "https://bharatdn.com/city/yeola/",
+      "population": 49826
     },
     "yercaud": {
       "name": "Yercaud",
