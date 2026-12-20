@@ -42,4 +42,10 @@ https://www.bharatdn.com/* https://bharatdn.com/:splat 308
 /city/ahmedabad-india/ /city/ahmedabad/ 301
 /city/nashik-india /city/nashik/ 301
 /city/nashik-india/ /city/nashik/ 301
+/city/ranchi-india /city/ranchi/ 301
+/city/ranchi-india/ /city/ranchi/ 301
+/city/coimbatore-india /city/coimbatore/ 301
+/city/coimbatore-india/ /city/coimbatore/ 301
+/city/jodhpur-india /city/jodhpur/ 301
+/city/jodhpur-india/ /city/jodhpur/ 301
 # END reviewed city aliases
