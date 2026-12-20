@@ -1,2 +1,9 @@
 # www -> apex canonical redirect (GSC duplicate-host confusion se bachav)
 https://www.bharatdn.com/* https://bharatdn.com/:splat 308
+
+# BEGIN reviewed city aliases
+/city/agra-india /city/agra/ 301
+/city/agra-india/ /city/agra/ 301
+/city/jaipur-india /city/jaipur/ 301
+/city/jaipur-india/ /city/jaipur/ 301
+# END reviewed city aliases
