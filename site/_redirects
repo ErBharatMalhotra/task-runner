@@ -22,4 +22,12 @@ https://www.bharatdn.com/* https://bharatdn.com/:splat 308
 /city/shimla-india/ /city/shimla/ 301
 /city/udaipur-india /city/udaipur/ 301
 /city/udaipur-india/ /city/udaipur/ 301
+/city/bathinda-india /city/bathinda/ 301
+/city/bathinda-india/ /city/bathinda/ 301
+/city/bhopal-india /city/bhopal/ 301
+/city/bhopal-india/ /city/bhopal/ 301
+/city/nellore-india /city/nellore/ 301
+/city/nellore-india/ /city/nellore/ 301
+/city/vijayapura-india /city/vijayapura/ 301
+/city/vijayapura-india/ /city/vijayapura/ 301
 # END reviewed city aliases
