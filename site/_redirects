@@ -108,4 +108,20 @@ https://www.bharatdn.com/* https://bharatdn.com/:splat 308
 /city/bharatpur-india/ /city/bharatpur/ 301
 /city/narnaul-india /city/narnaul/ 301
 /city/narnaul-india/ /city/narnaul/ 301
+/city/bareilly-india /city/bareilly/ 301
+/city/bareilly-india/ /city/bareilly/ 301
+/city/aurangabad-india /city/aurangabad/ 301
+/city/aurangabad-india/ /city/aurangabad/ 301
+/city/asansol-india /city/asansol/ 301
+/city/asansol-india/ /city/asansol/ 301
+/city/jalgaon-india /city/jalgaon/ 301
+/city/jalgaon-india/ /city/jalgaon/ 301
+/city/bhuj-india /city/bhuj/ 301
+/city/bhuj-india/ /city/bhuj/ 301
+/city/rajpur-sonarpur-india /city/rajpur-sonarpur/ 301
+/city/rajpur-sonarpur-india/ /city/rajpur-sonarpur/ 301
+/city/maheshtala-india /city/maheshtala/ 301
+/city/maheshtala-india/ /city/maheshtala/ 301
+/city/madhyamgram-india /city/madhyamgram/ 301
+/city/madhyamgram-india/ /city/madhyamgram/ 301
 # END reviewed city aliases
