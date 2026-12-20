@@ -6,4 +6,20 @@ https://www.bharatdn.com/* https://bharatdn.com/:splat 308
 /city/agra-india/ /city/agra/ 301
 /city/jaipur-india /city/jaipur/ 301
 /city/jaipur-india/ /city/jaipur/ 301
+/city/dehradun-india /city/dehradun/ 301
+/city/dehradun-india/ /city/dehradun/ 301
+/city/lucknow-india /city/lucknow/ 301
+/city/lucknow-india/ /city/lucknow/ 301
+/city/puri-india /city/puri/ 301
+/city/puri-india/ /city/puri/ 301
+/city/patna-india /city/patna/ 301
+/city/patna-india/ /city/patna/ 301
+/city/prayagraj-india /city/prayagraj/ 301
+/city/prayagraj-india/ /city/prayagraj/ 301
+/city/tirupati-india /city/tirupati/ 301
+/city/tirupati-india/ /city/tirupati/ 301
+/city/shimla-india /city/shimla/ 301
+/city/shimla-india/ /city/shimla/ 301
+/city/udaipur-india /city/udaipur/ 301
+/city/udaipur-india/ /city/udaipur/ 301
 # END reviewed city aliases
