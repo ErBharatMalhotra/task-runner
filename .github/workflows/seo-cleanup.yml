@@ -22,10 +22,11 @@ jobs:
         run: |
           set -euo pipefail
           CLEAN="$(printf '%s' "$CORE_TOKEN" | tr -d '\r\n\t \"')"
-          git clone --depth 1 "https://x-access-token:${CLEAN}@github.com/${CORE_REPO}.git" core
-          node core/engine/clean-pending-facts.js core --dry-run
-          node core/engine/clean-pending-facts.js core
-          git -C core diff --name-only -z -- city sitemap.xml > "$RUNNER_TEMP/changed"
+          export CORE_DIR="$RUNNER_TEMP/core"
+          git clone --depth 1 "https://x-access-token:${CLEAN}@github.com/${CORE_REPO}.git" "$CORE_DIR"
+          node "$CORE_DIR/engine/clean-pending-facts.js" "$CORE_DIR" --dry-run
+          node "$CORE_DIR/engine/clean-pending-facts.js" "$CORE_DIR"
+          git -C "$CORE_DIR" diff --name-only -z -- city sitemap.xml > "$RUNNER_TEMP/changed"
           if [ ! -s "$RUNNER_TEMP/changed" ]; then echo 'No pending rows'; exit 0; fi
           python3 - <<'PY'
           import os, pathlib, shutil
@@ -36,17 +37,17 @@ jobs:
                   raise RuntimeError('Unexpected path')
               dest = pathlib.Path('site', name)
               dest.parent.mkdir(parents=True, exist_ok=True)
-              shutil.copyfile(pathlib.Path('core', name), dest)
+              shutil.copyfile(pathlib.Path(os.environ['CORE_DIR'], name), dest)
           PY
           node scripts/privacy-gate.mjs
           node scripts/site-health.mjs site
           git config user.name 'Bharat Malhotra'
           git config user.email 'mr.bharatmalhotra@gmail.com'
-          git -C core config user.name 'Bharat Malhotra'
-          git -C core config user.email 'mr.bharatmalhotra@gmail.com'
-          git -C core add -- city sitemap.xml
-          git -C core commit -m 'Remove pending city fact rows'
+          git -C "$CORE_DIR" config user.name 'Bharat Malhotra'
+          git -C "$CORE_DIR" config user.email 'mr.bharatmalhotra@gmail.com'
+          git -C "$CORE_DIR" add -- city sitemap.xml
+          git -C "$CORE_DIR" commit -m 'Remove pending city fact rows'
           git add -- site/city site/sitemap.xml
           git commit -m 'Publish cleaned city guides'
-          git -C core push origin HEAD:main
+          git -C "$CORE_DIR" push origin HEAD:main
           git push origin HEAD:main
