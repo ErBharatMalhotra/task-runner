@@ -26,14 +26,16 @@ jobs:
           git clone --depth 1 "https://x-access-token:${CLEAN}@github.com/${CORE_REPO}.git" "$CORE_DIR"
           node "$CORE_DIR/engine/clean-pending-facts.js" "$CORE_DIR" --dry-run
           node "$CORE_DIR/engine/clean-pending-facts.js" "$CORE_DIR"
-          git -C "$CORE_DIR" diff --name-only -z -- city sitemap.xml > "$RUNNER_TEMP/changed"
+          node "$CORE_DIR/engine/consolidate-city-aliases.js" "$CORE_DIR" --dry-run
+          node "$CORE_DIR/engine/consolidate-city-aliases.js" "$CORE_DIR"
+          git -C "$CORE_DIR" diff --name-only -z -- city sitemap.xml _redirects > "$RUNNER_TEMP/changed"
           if [ ! -s "$RUNNER_TEMP/changed" ]; then echo 'No pending rows'; exit 0; fi
           python3 - <<'PY'
           import os, pathlib, shutil
           paths = pathlib.Path(os.environ['RUNNER_TEMP'], 'changed').read_bytes().split(b'\0')
           for raw in filter(None, paths):
               name = raw.decode()
-              if name != 'sitemap.xml' and not (name.startswith('city/') and name.endswith('/index.html')):
+              if name not in ('sitemap.xml', '_redirects') and not (name.startswith('city/') and name.endswith('/index.html')):
                   raise RuntimeError('Unexpected path')
               dest = pathlib.Path('site', name)
               dest.parent.mkdir(parents=True, exist_ok=True)
@@ -45,9 +47,9 @@ jobs:
           git config user.email 'mr.bharatmalhotra@gmail.com'
           git -C "$CORE_DIR" config user.name 'Bharat Malhotra'
           git -C "$CORE_DIR" config user.email 'mr.bharatmalhotra@gmail.com'
-          git -C "$CORE_DIR" add -- city sitemap.xml
-          git -C "$CORE_DIR" commit -m 'Remove pending city fact rows'
-          git add -- site/city site/sitemap.xml
-          git commit -m 'Publish cleaned city guides'
+          git -C "$CORE_DIR" add -- city sitemap.xml _redirects
+          git -C "$CORE_DIR" commit -m 'Clean unverified city facts and consolidate reviewed aliases'
+          git add -- site/city site/sitemap.xml site/_redirects
+          git commit -m 'Publish reviewed city guide changes'
           git -C "$CORE_DIR" push origin HEAD:main
           git push origin HEAD:main
