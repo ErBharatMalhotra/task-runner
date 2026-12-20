@@ -30,4 +30,16 @@ https://www.bharatdn.com/* https://bharatdn.com/:splat 308
 /city/nellore-india/ /city/nellore/ 301
 /city/vijayapura-india /city/vijayapura/ 301
 /city/vijayapura-india/ /city/vijayapura/ 301
+/city/nagpur-india /city/nagpur/ 301
+/city/nagpur-india/ /city/nagpur/ 301
+/city/kanpur-india /city/kanpur/ 301
+/city/kanpur-india/ /city/kanpur/ 301
+/city/vadodara-india /city/vadodara/ 301
+/city/vadodara-india/ /city/vadodara/ 301
+/city/bengaluru-india /city/bengaluru/ 301
+/city/bengaluru-india/ /city/bengaluru/ 301
+/city/ahmedabad-india /city/ahmedabad/ 301
+/city/ahmedabad-india/ /city/ahmedabad/ 301
+/city/nashik-india /city/nashik/ 301
+/city/nashik-india/ /city/nashik/ 301
 # END reviewed city aliases
