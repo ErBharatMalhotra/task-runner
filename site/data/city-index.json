@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T07:41:19.091Z",
-  "count": 1165,
+  "generatedAt": "2026-12-21T10:59:52.543Z",
+  "count": 1178,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -1752,6 +1752,11 @@
       "url": "https://bharatdn.com/city/farrukhabad-india/",
       "population": 291374
     },
+    "fatehgarh": {
+      "name": "Fatehgarh",
+      "url": "https://bharatdn.com/city/fatehgarh/",
+      "population": 14847
+    },
     "fatehpur": {
       "name": "Fatehpur",
       "url": "https://bharatdn.com/city/fatehpur/",
@@ -1856,6 +1861,11 @@
       "name": "Gangtok",
       "url": "https://bharatdn.com/city/gangtok-india/",
       "population": 100286
+    },
+    "garhwa": {
+      "name": "Garhwa",
+      "url": "https://bharatdn.com/city/garhwa/",
+      "population": 46059
     },
     "gaya": {
       "name": "Gaya",
@@ -2917,6 +2927,11 @@
       "url": "https://bharatdn.com/city/khargone/",
       "population": 116150
     },
+    "khatauli": {
+      "name": "Khatauli",
+      "url": "https://bharatdn.com/city/khatauli/",
+      "population": 64731
+    },
     "kheda": {
       "name": "Kheda",
       "url": "https://bharatdn.com/city/kheda/",
@@ -3396,6 +3411,11 @@
       "name": "Manali",
       "url": "https://bharatdn.com/city/manali/",
       "population": 8096
+    },
+    "manapparai": {
+      "name": "Manapparai",
+      "url": "https://bharatdn.com/city/manapparai/",
+      "population": 40510
     },
     "mancherial": {
       "name": "Mancherial",
@@ -4027,6 +4047,11 @@
       "url": "https://bharatdn.com/city/north-dum-dum/",
       "population": 249142
     },
+    "north-lakhimpur": {
+      "name": "North Lakhimpur",
+      "url": "https://bharatdn.com/city/north-lakhimpur/",
+      "population": 59841
+    },
     "nowrangapur": {
       "name": "Nowrangapur",
       "url": "https://bharatdn.com/city/nowrangapur/",
@@ -4076,6 +4101,11 @@
       "name": "Paithan",
       "url": "https://bharatdn.com/city/paithan/",
       "population": 41536
+    },
+    "pakur": {
+      "name": "Pakur",
+      "url": "https://bharatdn.com/city/pakur/",
+      "population": 45840
     },
     "palakkad": {
       "name": "Palakkad",
@@ -4337,6 +4367,11 @@
       "url": "https://bharatdn.com/city/port-blair/",
       "population": 112050
     },
+    "porur": {
+      "name": "Porur",
+      "url": "https://bharatdn.com/city/porur/",
+      "population": 46690
+    },
     "prayagraj": {
       "name": "Prayagraj",
       "url": "https://bharatdn.com/city/prayagraj/",
@@ -4482,6 +4517,11 @@
       "url": "https://bharatdn.com/city/rairangpur/",
       "population": 34929
     },
+    "raisen": {
+      "name": "Raisen",
+      "url": "https://bharatdn.com/city/raisen/",
+      "population": 44162
+    },
     "raj-nandgaon": {
       "name": "Rāj-Nāndgaon",
       "url": "https://bharatdn.com/city/raj-nandgaon/",
@@ -4592,6 +4632,11 @@
       "url": "https://bharatdn.com/city/rasapudipalem/",
       "population": 1728128
     },
+    "rasipuram": {
+      "name": "Rasipuram",
+      "url": "https://bharatdn.com/city/rasipuram/",
+      "population": 50244
+    },
     "ratlam": {
       "name": "Ratlām",
       "url": "https://bharatdn.com/city/ratlam/",
@@ -4621,6 +4666,11 @@
       "name": "Rayachoti",
       "url": "https://bharatdn.com/city/rayachoti/",
       "population": 91234
+    },
+    "renigunta": {
+      "name": "Renigunta",
+      "url": "https://bharatdn.com/city/renigunta/",
+      "population": 26031
     },
     "renukoot": {
       "name": "Renukoot",
@@ -4966,6 +5016,11 @@
       "name": "Shivpuri",
       "url": "https://bharatdn.com/city/shivpuri/",
       "population": 179977
+    },
+    "sholinganallur": {
+      "name": "Sholinganallur",
+      "url": "https://bharatdn.com/city/sholinganallur/",
+      "population": 35602
     },
     "sholinghur": {
       "name": "Sholinghur",
@@ -5316,6 +5371,11 @@
       "name": "Thenali",
       "url": "https://bharatdn.com/city/thenali/",
       "population": 164937
+    },
+    "thiruthuraipoondi": {
+      "name": "Thiruthuraipoondi",
+      "url": "https://bharatdn.com/city/thiruthuraipoondi/",
+      "population": 24404
     },
     "thiruvananthapuram": {
       "name": "Thiruvananthapuram",
@@ -5746,6 +5806,11 @@
       "name": "Visakhapatnam",
       "url": "https://bharatdn.com/city/visakhapatnam/",
       "population": 1728128
+    },
+    "visnagar": {
+      "name": "Visnagar",
+      "url": "https://bharatdn.com/city/visnagar/",
+      "population": 76753
     },
     "vizianagaram": {
       "name": "Vizianagaram",

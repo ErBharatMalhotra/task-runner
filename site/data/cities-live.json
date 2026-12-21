@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T07:41:18.813Z",
-  "count": 1165,
-  "shown": 1165,
+  "generatedAt": "2026-12-21T10:59:52.009Z",
+  "count": 1178,
+  "shown": 1178,
   "latest": {
-    "slug": "gangarampur",
-    "name": "Gangarampur",
-    "lat": 25.40138,
-    "lon": 88.52978,
-    "at": "2026-12-20T09:39:07.911Z"
+    "slug": "manapparai",
+    "name": "Manapparai",
+    "lat": 10.60772,
+    "lon": 78.42582,
+    "at": "2026-12-21T10:59:51.312Z"
   },
   "cities": [
     {
@@ -9201,6 +9201,16 @@
       "releasedAt": "2026-12-15T23:36:55.358Z"
     },
     {
+      "slug": "visnagar",
+      "name": "Visnagar",
+      "state": "Gujarat",
+      "lat": 23.69855,
+      "lon": 72.5521,
+      "pop": 76753,
+      "tier": 3,
+      "releasedAt": "2026-12-21T10:59:50.380Z"
+    },
+    {
       "slug": "kannauj",
       "name": "Kannauj",
       "state": "Uttar Pradesh",
@@ -9761,6 +9771,16 @@
       "releasedAt": "2026-12-14T19:51:27.287Z"
     },
     {
+      "slug": "khatauli",
+      "name": "Khatauli",
+      "state": "Uttar Pradesh",
+      "lat": 29.27844,
+      "lon": 77.73302,
+      "pop": 64731,
+      "tier": 3,
+      "releasedAt": "2026-12-21T10:59:50.275Z"
+    },
+    {
       "slug": "baheri",
       "name": "Baheri",
       "state": "Uttar Pradesh",
@@ -9899,6 +9919,16 @@
       "pop": 59866,
       "tier": 3,
       "releasedAt": "2026-12-06T12:21:07.847Z"
+    },
+    {
+      "slug": "north-lakhimpur",
+      "name": "North Lakhimpur",
+      "state": "Assam",
+      "lat": 27.23517,
+      "lon": 94.10357,
+      "pop": 59841,
+      "tier": 3,
+      "releasedAt": "2026-12-21T10:59:50.906Z"
     },
     {
       "slug": "shegaon",
@@ -10381,6 +10411,16 @@
       "releasedAt": "2026-12-05T11:13:33.734Z"
     },
     {
+      "slug": "rasipuram",
+      "name": "Rasipuram",
+      "state": "Tamil Nadu",
+      "lat": 11.46009,
+      "lon": 78.18635,
+      "pop": 50244,
+      "tier": 3,
+      "releasedAt": "2026-12-21T10:59:50.166Z"
+    },
+    {
       "slug": "khagaria",
       "name": "Khagaria",
       "state": "Bihar",
@@ -10481,6 +10521,16 @@
       "releasedAt": "2026-11-02T11:31:57.046Z"
     },
     {
+      "slug": "porur",
+      "name": "Porur",
+      "state": "Tamil Nadu",
+      "lat": 13.03565,
+      "lon": 80.15821,
+      "pop": 46690,
+      "tier": 3,
+      "releasedAt": "2026-12-21T10:59:50.061Z"
+    },
+    {
       "slug": "kurseong",
       "name": "Kurseong",
       "state": "West Bengal",
@@ -10511,6 +10561,16 @@
       "releasedAt": "2026-12-19T09:30:58.034Z"
     },
     {
+      "slug": "garhwa",
+      "name": "Garhwa",
+      "state": "Jharkhand",
+      "lat": 24.16002,
+      "lon": 83.80755,
+      "pop": 46059,
+      "tier": 3,
+      "releasedAt": "2026-12-21T10:59:50.696Z"
+    },
+    {
       "slug": "nawanshahr",
       "name": "Nawanshahr",
       "state": "Punjab",
@@ -10519,6 +10579,16 @@
       "pop": 46024,
       "tier": 3,
       "releasedAt": "2026-11-09T11:56:24.341Z"
+    },
+    {
+      "slug": "pakur",
+      "name": "Pakur",
+      "state": "Jharkhand",
+      "lat": 24.63925,
+      "lon": 87.84239,
+      "pop": 45840,
+      "tier": 3,
+      "releasedAt": "2026-12-21T10:59:51.225Z"
     },
     {
       "slug": "cherthala",
@@ -10601,6 +10671,16 @@
       "releasedAt": "2026-11-10T11:30:02.064Z"
     },
     {
+      "slug": "raisen",
+      "name": "Raisen",
+      "state": "Madhya Pradesh",
+      "lat": 23.33033,
+      "lon": 77.7811,
+      "pop": 44162,
+      "tier": 3,
+      "releasedAt": "2026-12-21T10:59:51.138Z"
+    },
+    {
       "slug": "varkala",
       "name": "Varkala",
       "state": "Kerala",
@@ -10669,6 +10749,16 @@
       "pop": 41215,
       "tier": 3,
       "releasedAt": "2026-12-11T19:57:00.496Z"
+    },
+    {
+      "slug": "manapparai",
+      "name": "Manapparai",
+      "state": "Tamil Nadu",
+      "lat": 10.60772,
+      "lon": 78.42582,
+      "pop": 40510,
+      "tier": 3,
+      "releasedAt": "2026-12-21T10:59:51.312Z"
     },
     {
       "slug": "solan",
@@ -10869,6 +10959,16 @@
       "pop": 35611,
       "tier": 3,
       "releasedAt": "2026-12-13T18:11:13.065Z"
+    },
+    {
+      "slug": "sholinganallur",
+      "name": "Sholinganallur",
+      "state": "Tamil Nadu",
+      "lat": 12.88996,
+      "lon": 80.23127,
+      "pop": 35602,
+      "tier": 3,
+      "releasedAt": "2026-12-21T10:59:50.800Z"
     },
     {
       "slug": "igatpuri",
@@ -11201,6 +11301,16 @@
       "releasedAt": "2026-12-18T09:56:10.634Z"
     },
     {
+      "slug": "renigunta",
+      "name": "Renigunta",
+      "state": "Andhra Pradesh",
+      "lat": 13.65143,
+      "lon": 79.51256,
+      "pop": 26031,
+      "tier": 3,
+      "releasedAt": "2026-12-21T10:59:50.592Z"
+    },
+    {
       "slug": "junnar",
       "name": "Junnar",
       "state": "Maharashtra",
@@ -11309,6 +11419,16 @@
       "pop": 24411,
       "tier": 3,
       "releasedAt": "2026-10-25T08:37:41.114Z"
+    },
+    {
+      "slug": "thiruthuraipoondi",
+      "name": "Thiruthuraipoondi",
+      "state": "Tamil Nadu",
+      "lat": 10.52819,
+      "lon": 79.63268,
+      "pop": 24404,
+      "tier": 3,
+      "releasedAt": "2026-12-21T10:59:50.485Z"
     },
     {
       "slug": "aluva",
@@ -11539,6 +11659,16 @@
       "pop": 16338,
       "tier": 3,
       "releasedAt": "2026-10-23T08:44:52.951Z"
+    },
+    {
+      "slug": "fatehgarh",
+      "name": "Fatehgarh",
+      "state": "Uttar Pradesh",
+      "lat": 27.36409,
+      "lon": 79.63111,
+      "pop": 14847,
+      "tier": 3,
+      "releasedAt": "2026-12-21T10:59:51.010Z"
     },
     {
       "slug": "moth",
