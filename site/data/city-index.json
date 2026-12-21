@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:07:56.773Z",
+  "generatedAt": "2026-12-21T07:41:19.091Z",
   "count": 1165,
   "cities": {
     "abohar": {
@@ -1735,7 +1735,7 @@
     "faridabad": {
       "name": "Faridabad",
       "url": "https://bharatdn.com/city/faridabad/",
-      "population": 1414050
+      "population": 1404653
     },
     "faridabad-india": {
       "name": "Faridabad",
@@ -3525,7 +3525,7 @@
     "meerut": {
       "name": "Meerut",
       "url": "https://bharatdn.com/city/meerut/",
-      "population": 1305429
+      "population": 1424908
     },
     "meerut-india": {
       "name": "Meerut",
@@ -5195,7 +5195,7 @@
     "surat": {
       "name": "Surat",
       "url": "https://bharatdn.com/city/surat/",
-      "population": 4467797
+      "population": 4594194
     },
     "surat-india": {
       "name": "Surat",
