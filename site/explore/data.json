@@ -7884,18 +7884,6 @@
     "lon": 72.84
   },
   {
-    "slug": "rajkot-india",
-    "name": "Rajkot",
-    "nameHi": "",
-    "state": "Gujarat",
-    "district": "Rajkot District",
-    "population": 2043000,
-    "literacy": 82.2,
-    "pin": "360001",
-    "lat": 22.291666666,
-    "lon": 70.793333333
-  },
-  {
     "slug": "indore-india",
     "name": "Indore",
     "nameHi": "",
@@ -7966,18 +7954,6 @@
     "pin": "411017",
     "lat": 18.627777777,
     "lon": 73.813055555
-  },
-  {
-    "slug": "meerut-india",
-    "name": "Meerut",
-    "nameHi": "",
-    "state": "Uttar Pradesh",
-    "district": "Meerut",
-    "population": 1571434,
-    "literacy": 74.8,
-    "pin": "250001",
-    "lat": 28.98,
-    "lon": 77.706388888
   },
   {
     "slug": "madurai-india",
@@ -8112,18 +8088,6 @@
     "lon": 73.01
   },
   {
-    "slug": "guwahati-india",
-    "name": "Guwahati",
-    "nameHi": "",
-    "state": "Assam",
-    "district": "Kamrup Metropolitan",
-    "population": 1116267,
-    "literacy": 88.66,
-    "pin": "781001",
-    "lat": 26.1805876,
-    "lon": 91.750238
-  },
-  {
     "slug": "raxaul",
     "name": "Raxaul",
     "nameHi": "",
@@ -8196,18 +8160,6 @@
     "lon": 81.6336833
   },
   {
-    "slug": "kota-india",
-    "name": "Kota",
-    "nameHi": "",
-    "state": "Rajasthan",
-    "district": "Kota",
-    "population": 1001694,
-    "literacy": 82.8,
-    "pin": "324001",
-    "lat": 25.18,
-    "lon": 75.83
-  },
-  {
     "slug": "mysore",
     "name": "Mysore",
     "nameHi": "",
@@ -8218,18 +8170,6 @@
     "pin": "",
     "lat": 12.308611111,
     "lon": 76.653055555
-  },
-  {
-    "slug": "tiruchirappalli-india",
-    "name": "Tiruchirappalli",
-    "nameHi": "",
-    "state": "Tamil Nadu",
-    "district": "Tiruchirappalli",
-    "population": 916857,
-    "literacy": 83.14,
-    "pin": "",
-    "lat": 10.826944444,
-    "lon": 78.692777777
   },
   {
     "slug": "gobichettipalayam",
@@ -8340,18 +8280,6 @@
     "lon": 76.9525
   },
   {
-    "slug": "bhiwandi-india",
-    "name": "Bhiwandi",
-    "nameHi": "",
-    "state": "Maharashtra",
-    "district": "Thane",
-    "population": 709665,
-    "literacy": 84.7,
-    "pin": "421302",
-    "lat": 19.3,
-    "lon": 73.066666666
-  },
-  {
     "slug": "kotagiri",
     "name": "Kotagiri",
     "nameHi": "",
@@ -8400,18 +8328,6 @@
     "lon": 77.546
   },
   {
-    "slug": "warangal-india",
-    "name": "Warangal",
-    "nameHi": "",
-    "state": "Telangana",
-    "district": "Warangal",
-    "population": 704570,
-    "literacy": 82.5,
-    "pin": "506001",
-    "lat": 17.975555555,
-    "lon": 79.601111111
-  },
-  {
     "slug": "kochi-india",
     "name": "Kochi",
     "nameHi": "",
@@ -8436,18 +8352,6 @@
     "lon": 83.366666666
   },
   {
-    "slug": "noida-india",
-    "name": "Noida",
-    "nameHi": "",
-    "state": "Uttar Pradesh",
-    "district": "Gautam Buddha Nagar",
-    "population": 637272,
-    "literacy": 80.12,
-    "pin": "201301",
-    "lat": 28.57,
-    "lon": 77.32
-  },
-  {
     "slug": "bidhannagar",
     "name": "Bidhannagar",
     "nameHi": "",
@@ -8458,18 +8362,6 @@
     "pin": "700091",
     "lat": 22.58,
     "lon": 88.42
-  },
-  {
-    "slug": "bhilai-india",
-    "name": "Bhilai",
-    "nameHi": "",
-    "state": "Chhattisgarh",
-    "district": "Durg",
-    "population": 625700,
-    "literacy": 86.82,
-    "pin": "490001",
-    "lat": 21.21,
-    "lon": 81.38
   },
   {
     "slug": "mangaluru-india",
@@ -8554,18 +8446,6 @@
     "pin": "423203",
     "lat": 20.55,
     "lon": 74.55
-  },
-  {
-    "slug": "durgapur-india",
-    "name": "Durgapur",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "Paschim Bardhaman",
-    "population": 566517,
-    "literacy": 86.8,
-    "pin": "",
-    "lat": 23.55,
-    "lon": 87.32
   },
   {
     "slug": "rourkela-india",
@@ -8746,30 +8626,6 @@
     "pin": "",
     "lat": 12.933333333,
     "lon": 79.133333333
-  },
-  {
-    "slug": "gaya-india",
-    "name": "Gaya",
-    "nameHi": "",
-    "state": "Bihar",
-    "district": "Gaya",
-    "population": 474093,
-    "literacy": 82.5,
-    "pin": "823001",
-    "lat": 24.75,
-    "lon": 85.016666666
-  },
-  {
-    "slug": "kurnool-india",
-    "name": "Kurnool",
-    "nameHi": "",
-    "state": "Andhra Pradesh",
-    "district": "Kurnool District",
-    "population": 457633,
-    "literacy": 77.37,
-    "pin": "518001",
-    "lat": 15.822222222,
-    "lon": 78.035
   },
   {
     "slug": "sangli-india",
@@ -9046,18 +8902,6 @@
     "pin": "311001",
     "lat": 25.346944444,
     "lon": 74.640833333
-  },
-  {
-    "slug": "kadapa-india",
-    "name": "Kadapa",
-    "nameHi": "",
-    "state": "Andhra Pradesh",
-    "district": "YSR District",
-    "population": 344893,
-    "literacy": 73,
-    "pin": "516001",
-    "lat": 14.466666666,
-    "lon": 78.816666666
   },
   {
     "slug": "khajuraho",
@@ -9444,18 +9288,6 @@
     "lon": 84.671111111
   },
   {
-    "slug": "tuni-india",
-    "name": "Tuni",
-    "nameHi": "",
-    "state": "Andhra Pradesh",
-    "district": "Kakinada",
-    "population": 254425,
-    "literacy": 70.3,
-    "pin": "533401",
-    "lat": 17.35,
-    "lon": 82.55
-  },
-  {
     "slug": "godavarikhani",
     "name": "Godavarikhani",
     "nameHi": "",
@@ -9562,18 +9394,6 @@
     "pin": "700035",
     "lat": 22.64,
     "lon": 88.37
-  },
-  {
-    "slug": "ramagundam-india",
-    "name": "Ramagundam",
-    "nameHi": "",
-    "state": "Telangana",
-    "district": "Peddapalli",
-    "population": 242979,
-    "literacy": 75.8,
-    "pin": "",
-    "lat": 18.8,
-    "lon": 79.45
   },
   {
     "slug": "uluberia",
@@ -9802,18 +9622,6 @@
     "pin": "523001",
     "lat": 15.5,
     "lon": 80.05
-  },
-  {
-    "slug": "eluru-india",
-    "name": "Eluru",
-    "nameHi": "",
-    "state": "Andhra Pradesh",
-    "district": "Eluru",
-    "population": 203780,
-    "literacy": 83.9,
-    "pin": "",
-    "lat": 16.711666666,
-    "lon": 81.103055555
   },
   {
     "slug": "haldia-india",
@@ -10164,18 +9972,6 @@
     "lon": 87.333333333
   },
   {
-    "slug": "udupi-india",
-    "name": "Udupi",
-    "nameHi": "",
-    "state": "Karnataka",
-    "district": "Udupi",
-    "population": 165401,
-    "literacy": 92.07,
-    "pin": "576101",
-    "lat": 13.332222222,
-    "lon": 74.746111111
-  },
-  {
     "slug": "tonk-india",
     "name": "Tonk",
     "nameHi": "",
@@ -10308,18 +10104,6 @@
     "lon": 72.966666666
   },
   {
-    "slug": "saharsa-india",
-    "name": "Saharsa",
-    "nameHi": "",
-    "state": "Bihar",
-    "district": "Saharsa",
-    "population": 156540,
-    "literacy": 72,
-    "pin": "",
-    "lat": 25.88,
-    "lon": 86.6
-  },
-  {
     "slug": "tanuku",
     "name": "Tanuku",
     "nameHi": "",
@@ -10366,18 +10150,6 @@
     "pin": "145001",
     "lat": 32.268888888,
     "lon": 75.649722222
-  },
-  {
-    "slug": "rudrapur-india",
-    "name": "Rudrapur",
-    "nameHi": "",
-    "state": "Uttarakhand",
-    "district": "Udham Singh Nagar",
-    "population": 154485,
-    "literacy": 76,
-    "pin": "263148",
-    "lat": 28.970833333,
-    "lon": 79.397222222
   },
   {
     "slug": "nalgonda-india",
@@ -10500,18 +10272,6 @@
     "lon": 88.43
   },
   {
-    "slug": "hindupur-india",
-    "name": "Hindupur",
-    "nameHi": "",
-    "state": "Andhra Pradesh",
-    "district": "Sri Sathya Sai",
-    "population": 151677,
-    "literacy": 70,
-    "pin": "515131",
-    "lat": 13.83,
-    "lon": 77.49
-  },
-  {
     "slug": "beawar-india",
     "name": "Beawar",
     "nameHi": "",
@@ -10558,18 +10318,6 @@
     "pin": "431122",
     "lat": 18.9904059,
     "lon": 75.7542291
-  },
-  {
-    "slug": "etah-india",
-    "name": "Etah",
-    "nameHi": "",
-    "state": "Uttar Pradesh",
-    "district": "Etah",
-    "population": 145601,
-    "literacy": 70.15,
-    "pin": "207001",
-    "lat": 27.63,
-    "lon": 78.67
   },
   {
     "slug": "mettur",
@@ -10786,18 +10534,6 @@
     "pin": "695571",
     "lat": 10.6930835,
     "lon": 76.718788
-  },
-  {
-    "slug": "anand-india",
-    "name": "Anand",
-    "nameHi": "",
-    "state": "Gujarat",
-    "district": "Anand",
-    "population": 130462,
-    "literacy": 84.4,
-    "pin": "",
-    "lat": 22.556,
-    "lon": 72.951
   },
   {
     "slug": "modinagar-india",
@@ -11064,18 +10800,6 @@
     "lon": 80.99
   },
   {
-    "slug": "balasore-india",
-    "name": "Balasore",
-    "nameHi": "",
-    "state": "Odisha",
-    "district": "Balasore",
-    "population": 118162,
-    "literacy": 78.21,
-    "pin": "",
-    "lat": 21.492777777,
-    "lon": 86.933611111
-  },
-  {
     "slug": "yavatmal-india",
     "name": "Yavatmal",
     "nameHi": "",
@@ -11134,18 +10858,6 @@
     "pin": "700119",
     "lat": 22.74,
     "lon": 88.37
-  },
-  {
-    "slug": "dum-dum-india",
-    "name": "Dum Dum",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "North 24 Parganas",
-    "population": 114786,
-    "literacy": 84.4,
-    "pin": "",
-    "lat": 22.633333333,
-    "lon": 88.422777777
   },
   {
     "slug": "ambikapur-india",
@@ -11266,18 +10978,6 @@
     "pin": "201310",
     "lat": 28.496152777,
     "lon": 77.536011111
-  },
-  {
-    "slug": "bhadrak-india",
-    "name": "Bhadrak",
-    "nameHi": "",
-    "state": "Odisha",
-    "district": "Bhadrak",
-    "population": 107463,
-    "literacy": 73,
-    "pin": "",
-    "lat": 21.052777777,
-    "lon": 86.52
   },
   {
     "slug": "jalpaiguri-india",
