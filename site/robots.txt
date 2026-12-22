@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://bharatdn.com/sitemap.xml
+Sitemap: https://bharatdn.com/explore/sitemap.xml
