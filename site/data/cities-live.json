@@ -136,7 +136,7 @@
       "state": "Gujarat",
       "lat": 21.1702,
       "lon": 72.8311,
-      "pop": null,
+      "pop": 4467797,
       "tier": 1,
       "releasedAt": "2026-09-26T11:53:46.108Z"
     },
@@ -226,7 +226,7 @@
       "state": "Maharashtra",
       "lat": 21.1458,
       "lon": 79.0882,
-      "pop": null,
+      "pop": 2405665,
       "tier": 1,
       "releasedAt": "2026-09-26T14:19:38.280Z"
     },
@@ -246,7 +246,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.666666666,
       "lon": 77.416666666,
-      "pop": 2375820,
+      "pop": null,
       "tier": 1,
       "releasedAt": "2026-11-12T11:38:40.464Z"
     },
@@ -256,7 +256,7 @@
       "state": "Gujarat",
       "lat": 22.3,
       "lon": 73.2,
-      "pop": 2065771,
+      "pop": null,
       "tier": 1,
       "releasedAt": "2026-11-12T11:38:40.541Z"
     },
@@ -316,7 +316,7 @@
       "state": "Gujarat",
       "lat": 22.3072,
       "lon": 73.1812,
-      "pop": null,
+      "pop": 1670806,
       "tier": 1,
       "releasedAt": "2026-09-26T14:19:22.213Z"
     },
@@ -416,7 +416,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.6692,
       "lon": 77.4538,
-      "pop": null,
+      "pop": 1648643,
       "tier": 1,
       "releasedAt": "2026-09-26T14:19:59.792Z"
     },
@@ -436,7 +436,7 @@
       "state": "Tamil Nadu",
       "lat": 11.0168,
       "lon": 76.9558,
-      "pop": null,
+      "pop": 1050721,
       "tier": 1,
       "releasedAt": "2026-09-26T14:19:57.057Z"
     },
@@ -476,7 +476,7 @@
       "state": "Maharashtra",
       "lat": 19.9975,
       "lon": 73.7898,
-      "pop": null,
+      "pop": 1486053,
       "tier": 1,
       "releasedAt": "2026-09-26T14:20:19.480Z"
     },
@@ -526,7 +526,7 @@
       "state": "Haryana",
       "lat": 28.4089,
       "lon": 77.3178,
-      "pop": null,
+      "pop": 1414050,
       "tier": 1,
       "releasedAt": "2026-09-26T14:19:59.226Z"
     },
@@ -546,7 +546,7 @@
       "state": "Gujarat",
       "lat": 22.3039,
       "lon": 70.8022,
-      "pop": null,
+      "pop": 1286678,
       "tier": 1,
       "releasedAt": "2026-09-26T14:20:21.026Z"
     },
@@ -626,7 +626,7 @@
       "state": "Maharashtra",
       "lat": 19.233333333,
       "lon": 73.133333333,
-      "pop": 1246381,
+      "pop": null,
       "tier": 1,
       "releasedAt": "2026-11-14T10:45:33.847Z"
     },
@@ -706,7 +706,7 @@
       "state": "Rajasthan",
       "lat": 26.28,
       "lon": 73.02,
-      "pop": null,
+      "pop": 1033756,
       "tier": 1,
       "releasedAt": "2026-09-26T14:21:23.538Z"
     },
@@ -726,7 +726,7 @@
       "state": "Maharashtra",
       "lat": 19.033,
       "lon": 73.0297,
-      "pop": 1119477,
+      "pop": null,
       "tier": 1,
       "releasedAt": "2026-09-26T14:20:07.681Z"
     },
@@ -766,7 +766,7 @@
       "state": "Madhya Pradesh",
       "lat": 26.2183,
       "lon": 78.1828,
-      "pop": null,
+      "pop": 1054420,
       "tier": 1,
       "releasedAt": "2026-09-26T14:20:15.877Z"
     },
@@ -796,7 +796,7 @@
       "state": "Jharkhand",
       "lat": 23.36,
       "lon": 85.33,
-      "pop": null,
+      "pop": 1073427,
       "tier": 1,
       "releasedAt": "2026-09-26T14:21:23.373Z"
     },
@@ -806,7 +806,7 @@
       "state": "Jharkhand",
       "lat": 23.355555555,
       "lon": 85.334722222,
-      "pop": 1073440,
+      "pop": null,
       "tier": 1,
       "releasedAt": "2026-11-14T10:45:34.230Z"
     },
@@ -816,7 +816,7 @@
       "state": "Madhya Pradesh",
       "lat": 26.2125,
       "lon": 78.1775,
-      "pop": 1069276,
+      "pop": null,
       "tier": 1,
       "releasedAt": "2026-11-14T10:45:34.395Z"
     },
@@ -856,7 +856,7 @@
       "state": "Rajasthan",
       "lat": 26.294444444,
       "lon": 73.027777777,
-      "pop": 1033918,
+      "pop": null,
       "tier": 1,
       "releasedAt": "2026-11-15T11:21:05.929Z"
     },
@@ -866,7 +866,7 @@
       "state": "Chandigarh",
       "lat": 30.7333,
       "lon": 76.7794,
-      "pop": 1026545,
+      "pop": null,
       "tier": 1,
       "releasedAt": "2026-09-26T11:53:14.725Z"
     },
@@ -886,7 +886,7 @@
       "state": "Tamil Nadu",
       "lat": 9.9252,
       "lon": 78.1198,
-      "pop": 1017861,
+      "pop": null,
       "tier": 1,
       "releasedAt": "2026-09-26T11:53:36.572Z"
     },
@@ -926,7 +926,7 @@
       "state": "Rajasthan",
       "lat": 25.2138,
       "lon": 75.8648,
-      "pop": 1001365,
+      "pop": null,
       "tier": 1,
       "releasedAt": "2026-09-26T14:20:29.143Z"
     },
@@ -946,7 +946,7 @@
       "state": "Jammu and Kashmir",
       "lat": 34.0837,
       "lon": 74.7973,
-      "pop": 979170,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T14:19:58.669Z"
     },
@@ -976,7 +976,7 @@
       "state": "Tamil Nadu",
       "lat": 11.000833333,
       "lon": 76.963333333,
-      "pop": 959823,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-15T11:21:06.241Z"
     },
@@ -986,7 +986,7 @@
       "state": "Kerala",
       "lat": 8.5241,
       "lon": 76.9366,
-      "pop": 957738,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T14:19:57.591Z"
     },
@@ -1006,7 +1006,7 @@
       "state": "Maharashtra",
       "lat": 17.6599,
       "lon": 75.9064,
-      "pop": null,
+      "pop": 951558,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:19.999Z"
     },
@@ -1056,7 +1056,7 @@
       "state": "Tamil Nadu",
       "lat": 10.826944444,
       "lon": 78.692777777,
-      "pop": 916857,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-15T11:21:06.475Z"
     },
@@ -1066,7 +1066,7 @@
       "state": "Tamil Nadu",
       "lat": 10.7905,
       "lon": 78.7047,
-      "pop": 916674,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:13.244Z"
     },
@@ -1076,7 +1076,7 @@
       "state": "Uttar Pradesh",
       "lat": 27.8974,
       "lon": 78.088,
-      "pop": null,
+      "pop": 874408,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:17.397Z"
     },
@@ -1096,7 +1096,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.8386,
       "lon": 78.7733,
-      "pop": null,
+      "pop": 887871,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:17.922Z"
     },
@@ -1166,7 +1166,7 @@
       "state": "Punjab",
       "lat": 31.326,
       "lon": 75.5762,
-      "pop": null,
+      "pop": 862886,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:25.279Z"
     },
@@ -1176,7 +1176,7 @@
       "state": "Punjab",
       "lat": 31.325555555,
       "lon": 75.579166666,
-      "pop": 873725,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-16T11:53:06.893Z"
     },
@@ -1186,7 +1186,7 @@
       "state": "Kerala",
       "lat": 9.96667,
       "lon": 76.26667,
-      "pop": 851406,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-17T07:57:48.347Z"
     },
@@ -1196,7 +1196,7 @@
       "state": "Odisha",
       "lat": 20.295,
       "lon": 85.825,
-      "pop": 837737,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-16T11:53:06.975Z"
     },
@@ -1266,7 +1266,7 @@
       "state": "Andhra Pradesh",
       "lat": 16.3067,
       "lon": 80.4365,
-      "pop": null,
+      "pop": 647508,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:12.663Z"
     },
@@ -1286,7 +1286,7 @@
       "state": "Gujarat",
       "lat": 21.7645,
       "lon": 72.1519,
-      "pop": 713895,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:21.547Z"
     },
@@ -1336,7 +1336,7 @@
       "state": "Tamil Nadu",
       "lat": 11.65,
       "lon": 78.166666666,
-      "pop": 693236,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-17T12:15:09.977Z"
     },
@@ -1376,7 +1376,7 @@
       "state": "Gujarat",
       "lat": 22.4707,
       "lon": 70.0577,
-      "pop": 654040,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:22.077Z"
     },
@@ -1386,7 +1386,7 @@
       "state": "Maharashtra",
       "lat": 16.705,
       "lon": 74.2433,
-      "pop": 653886,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:20.532Z"
     },
@@ -1396,7 +1396,7 @@
       "state": "Jammu and Kashmir",
       "lat": 32.7266,
       "lon": 74.857,
-      "pop": 650458,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:28.089Z"
     },
@@ -1446,7 +1446,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.5355,
       "lon": 77.391,
-      "pop": 637078,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:01.543Z"
     },
@@ -1556,7 +1556,7 @@
       "state": "Kerala",
       "lat": 11.247777777,
       "lon": 75.780277777,
-      "pop": 609224,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-18T12:02:08.372Z"
     },
@@ -1566,7 +1566,7 @@
       "state": "Odisha",
       "lat": 20.45,
       "lon": 85.866666666,
-      "pop": 606007,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-18T12:02:08.452Z"
     },
@@ -1666,7 +1666,7 @@
       "state": "Jharkhand",
       "lat": 23.66934,
       "lon": 86.15161,
-      "pop": 564319,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-25T08:37:40.948Z"
     },
@@ -1696,7 +1696,7 @@
       "state": "Rajasthan",
       "lat": 26.4499,
       "lon": 74.6399,
-      "pop": null,
+      "pop": 542321,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:28.627Z"
     },
@@ -1706,7 +1706,7 @@
       "state": "Tamil Nadu",
       "lat": 8.7139,
       "lon": 77.7567,
-      "pop": 550721,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:14.297Z"
     },
@@ -1746,7 +1746,7 @@
       "state": "Andhra Pradesh",
       "lat": 14.433333333,
       "lon": 79.966666666,
-      "pop": 547621,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-19T11:58:22.388Z"
     },
@@ -1796,7 +1796,7 @@
       "state": "Tripura",
       "lat": 23.833333333,
       "lon": 91.266666666,
-      "pop": 522613,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-19T11:58:22.594Z"
     },
@@ -1806,7 +1806,7 @@
       "state": "Tamil Nadu",
       "lat": 11.3428,
       "lon": 77.72741,
-      "pop": 521891,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-03T09:20:54.592Z"
     },
@@ -1816,7 +1816,7 @@
       "state": "Maharashtra",
       "lat": 19.21667,
       "lon": 73.15,
-      "pop": 516584,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-06T10:37:29.473Z"
     },
@@ -1926,7 +1926,7 @@
       "state": "Uttar Pradesh",
       "lat": 29.9679,
       "lon": 77.54522,
-      "pop": 484873,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-30T10:19:49.844Z"
     },
@@ -1936,7 +1936,7 @@
       "state": "Tamil Nadu",
       "lat": 12.9184,
       "lon": 79.13255,
-      "pop": 484690,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-04T09:59:35.385Z"
     },
@@ -1966,7 +1966,7 @@
       "state": "Maharashtra",
       "lat": 20.54966,
       "lon": 74.53462,
-      "pop": 481228,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-05T10:44:19.891Z"
     },
@@ -1976,7 +1976,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.83059,
       "lon": 77.57295,
-      "pop": 475843,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-11T11:19:21.667Z"
     },
@@ -1986,7 +1986,7 @@
       "state": "Bihar",
       "lat": 24.79686,
       "lon": 85.00385,
-      "pop": 474093,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-21T08:47:11.472Z"
     },
@@ -1996,7 +1996,7 @@
       "state": "Bihar",
       "lat": 24.75,
       "lon": 85.016666666,
-      "pop": 474093,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-20T11:59:21.495Z"
     },
@@ -2016,7 +2016,7 @@
       "state": "Maharashtra",
       "lat": 21.016666666,
       "lon": 75.566666666,
-      "pop": 460468,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-20T11:59:21.574Z"
     },
@@ -2106,7 +2106,7 @@
       "state": "Punjab",
       "lat": 30.33625,
       "lon": 76.3922,
-      "pop": 446246,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-30T10:19:49.915Z"
     },
@@ -2116,7 +2116,7 @@
       "state": "Haryana",
       "lat": 29.3909,
       "lon": 76.9635,
-      "pop": 442274,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:27.027Z"
     },
@@ -2186,7 +2186,7 @@
       "state": "Maharashtra",
       "lat": 20.70957,
       "lon": 76.9981,
-      "pop": 428857,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-05T10:44:21.251Z"
     },
@@ -2276,7 +2276,7 @@
       "state": "Bihar",
       "lat": 25.244444444,
       "lon": 86.971944444,
-      "pop": 410210,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-21T11:33:25.418Z"
     },
@@ -2296,7 +2296,7 @@
       "state": "Tripura",
       "lat": 23.8315,
       "lon": 91.28,
-      "pop": null,
+      "pop": 400004,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:30.745Z"
     },
@@ -2356,7 +2356,7 @@
       "state": "Maharashtra",
       "lat": 18.8275,
       "lon": 74.374722222,
-      "pop": 385414,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-21T11:33:25.758Z"
     },
@@ -2416,7 +2416,7 @@
       "state": "Andhra Pradesh",
       "lat": 17.00517,
       "lon": 81.77784,
-      "pop": null,
+      "pop": 341831,
       "tier": 2,
       "releasedAt": "2026-10-06T10:37:29.132Z"
     },
@@ -2476,7 +2476,7 @@
       "state": "Kerala",
       "lat": 8.88113,
       "lon": 76.58469,
-      "pop": 367107,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-05T10:44:20.771Z"
     },
@@ -2546,7 +2546,7 @@
       "state": "Odisha",
       "lat": 19.32,
       "lon": 84.78,
-      "pop": 355823,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-22T11:47:42.336Z"
     },
@@ -2576,7 +2576,7 @@
       "state": "Odisha",
       "lat": 20.2961,
       "lon": 85.8245,
-      "pop": null,
+      "pop": 843402,
       "tier": 2,
       "releasedAt": "2026-09-26T14:19:58.142Z"
     },
@@ -2606,7 +2606,7 @@
       "state": "Uttar Pradesh",
       "lat": 29.47091,
       "lon": 77.70332,
-      "pop": 349706,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-04T14:13:01.396Z"
     },
@@ -2666,7 +2666,7 @@
       "state": "Rajasthan",
       "lat": 27.566666666,
       "lon": 76.616666666,
-      "pop": 341422,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-23T13:26:54.793Z"
     },
@@ -2706,7 +2706,7 @@
       "state": "Maharashtra",
       "lat": 19.95076,
       "lon": 79.29523,
-      "pop": 328351,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-04T14:13:01.453Z"
     },
@@ -2746,7 +2746,7 @@
       "state": "Rajasthan",
       "lat": 27.56246,
       "lon": 76.625,
-      "pop": null,
+      "pop": 315379,
       "tier": 2,
       "releasedAt": "2026-10-07T10:28:43.894Z"
     },
@@ -2836,7 +2836,7 @@
       "state": "Haryana",
       "lat": 29.6857,
       "lon": 76.9905,
-      "pop": 314000,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:27.532Z"
     },
@@ -2896,7 +2896,7 @@
       "state": "Haryana",
       "lat": 29.15394,
       "lon": 75.72294,
-      "pop": 307024,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-26T09:14:29.039Z"
     },
@@ -2916,7 +2916,7 @@
       "state": "Uttar Pradesh",
       "lat": 27.15092,
       "lon": 78.39781,
-      "pop": 306409,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-04T14:13:01.338Z"
     },
@@ -3006,7 +3006,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.81014,
       "lon": 79.02699,
-      "pop": 296418,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-03T11:11:39.817Z"
     },
@@ -3026,7 +3026,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.49615,
       "lon": 77.53601,
-      "pop": 293908,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-04T14:13:01.227Z"
     },
@@ -3066,7 +3066,7 @@
       "state": "Tamil Nadu",
       "lat": 10.36896,
       "lon": 77.98036,
-      "pop": 292512,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-07T10:28:43.951Z"
     },
@@ -3076,7 +3076,7 @@
       "state": "Gujarat",
       "lat": 23.2156,
       "lon": 72.6369,
-      "pop": null,
+      "pop": 206167,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:22.598Z"
     },
@@ -3086,7 +3086,7 @@
       "state": "Gujarat",
       "lat": 23.223,
       "lon": 72.65,
-      "pop": 292167,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-24T14:05:35.338Z"
     },
@@ -3106,7 +3106,7 @@
       "state": "Tamil Nadu",
       "lat": 10.78523,
       "lon": 79.13909,
-      "pop": null,
+      "pop": 222943,
       "tier": 2,
       "releasedAt": "2026-10-02T09:58:08.295Z"
     },
@@ -3116,7 +3116,7 @@
       "state": "Telangana",
       "lat": 18.43915,
       "lon": 79.12856,
-      "pop": 289821,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-03T11:11:39.884Z"
     },
@@ -3146,7 +3146,7 @@
       "state": "Haryana",
       "lat": 28.99478,
       "lon": 77.01937,
-      "pop": 289333,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-03T11:11:39.952Z"
     },
@@ -3156,7 +3156,7 @@
       "state": "Maharashtra",
       "lat": 16.7,
       "lon": 74.47,
-      "pop": 287570,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-24T14:05:35.493Z"
     },
@@ -3186,7 +3186,7 @@
       "state": "Punjab",
       "lat": 30.211,
       "lon": 74.9455,
-      "pop": 285813,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:26.511Z"
     },
@@ -3196,7 +3196,7 @@
       "state": "Punjab",
       "lat": 30.213333333,
       "lon": 74.951944444,
-      "pop": 285813,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-24T14:05:35.600Z"
     },
@@ -3236,7 +3236,7 @@
       "state": "Madhya Pradesh",
       "lat": 24.57726,
       "lon": 80.82719,
-      "pop": null,
+      "pop": 280222,
       "tier": 2,
       "releasedAt": "2026-10-09T10:48:18.489Z"
     },
@@ -3286,7 +3286,7 @@
       "state": "Uttar Pradesh",
       "lat": 26.74134,
       "lon": 83.88689,
-      "pop": 274403,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-02T09:58:08.352Z"
     },
@@ -3296,7 +3296,7 @@
       "state": "Madhya Pradesh",
       "lat": 23.316666666,
       "lon": 75.066666666,
-      "pop": 273892,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-25T13:18:48.731Z"
     },
@@ -3326,7 +3326,7 @@
       "state": "Jharkhand",
       "lat": 23.7957,
       "lon": 86.4304,
-      "pop": 269766,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:15.362Z"
     },
@@ -3396,7 +3396,7 @@
       "state": "Maharashtra",
       "lat": 18.4,
       "lon": 76.583333333,
-      "pop": 266955,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-25T13:18:49.122Z"
     },
@@ -3476,7 +3476,7 @@
       "state": "Uttar Pradesh",
       "lat": 26.77615,
       "lon": 79.02133,
-      "pop": 257448,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-30T10:19:50.419Z"
     },
@@ -3506,7 +3506,7 @@
       "state": "West Bengal",
       "lat": 22.339,
       "lon": 87.325,
-      "pop": null,
+      "pop": 207604,
       "tier": 2,
       "releasedAt": "2026-09-26T14:20:24.773Z"
     },
@@ -3526,7 +3526,7 @@
       "state": "Rajasthan",
       "lat": 27.21731,
       "lon": 77.49009,
-      "pop": null,
+      "pop": 252342,
       "tier": 2,
       "releasedAt": "2026-10-25T08:37:40.626Z"
     },
@@ -3536,7 +3536,7 @@
       "state": "Haryana",
       "lat": 28.044444444,
       "lon": 76.108333333,
-      "pop": 252786,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-26T12:58:49.037Z"
     },
@@ -3666,7 +3666,7 @@
       "state": "Rajasthan",
       "lat": 27.61206,
       "lon": 75.13996,
-      "pop": 244497,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-04T11:22:02.589Z"
     },
@@ -3726,7 +3726,7 @@
       "state": "Kerala",
       "lat": 9.49004,
       "lon": 76.3264,
-      "pop": 240991,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-04T14:13:01.668Z"
     },
@@ -3736,7 +3736,7 @@
       "state": "Bihar",
       "lat": 25.53852,
       "lon": 87.57044,
-      "pop": 240838,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-11T13:50:45.373Z"
     },
@@ -3796,7 +3796,7 @@
       "state": "Tamil Nadu",
       "lat": 9.44999,
       "lon": 77.79797,
-      "pop": 234704,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-07T10:28:44.006Z"
     },
@@ -3806,7 +3806,7 @@
       "state": "Tamil Nadu",
       "lat": 10.95771,
       "lon": 78.08095,
-      "pop": 234191,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-11T10:13:22.902Z"
     },
@@ -3836,7 +3836,7 @@
       "state": "Tamil Nadu",
       "lat": 11.4134,
       "lon": 76.69521,
-      "pop": 233426,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-20T08:46:26.368Z"
     },
@@ -3886,7 +3886,7 @@
       "state": "Tamil Nadu",
       "lat": 12.73647,
       "lon": 77.83264,
-      "pop": 229528,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-31T09:52:17.554Z"
     },
@@ -3896,7 +3896,7 @@
       "state": "Assam",
       "lat": 24.816666666,
       "lon": 92.8,
-      "pop": 228985,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-27T12:55:12.287Z"
     },
@@ -3906,7 +3906,7 @@
       "state": "Andhra Pradesh",
       "lat": 18.11692,
       "lon": 83.41148,
-      "pop": 228720,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-07T10:28:44.065Z"
     },
@@ -3966,7 +3966,7 @@
       "state": "Gujarat",
       "lat": 22.69385,
       "lon": 72.86157,
-      "pop": 225071,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-04T11:22:02.877Z"
     },
@@ -4136,7 +4136,7 @@
       "state": "Karnataka",
       "lat": 17.90802,
       "lon": 77.51524,
-      "pop": 216020,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-06T10:37:29.359Z"
     },
@@ -4206,7 +4206,7 @@
       "state": "Gujarat",
       "lat": 22.55251,
       "lon": 72.9552,
-      "pop": 209410,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-20T08:46:26.524Z"
     },
@@ -4216,7 +4216,7 @@
       "state": "Andhra Pradesh",
       "lat": 15.50357,
       "lon": 80.04454,
-      "pop": 208344,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-09T10:48:18.796Z"
     },
@@ -4246,7 +4246,7 @@
       "state": "Himachal Pradesh",
       "lat": 31.103333333,
       "lon": 77.172222222,
-      "pop": 206575,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-28T12:07:21.977Z"
     },
@@ -4336,7 +4336,7 @@
       "state": "Jharkhand",
       "lat": 24.48,
       "lon": 86.7,
-      "pop": 203116,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-29T12:20:34.894Z"
     },
@@ -4356,7 +4356,7 @@
       "state": "Odisha",
       "lat": 19.8,
       "lon": 85.816666666,
-      "pop": 201026,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-29T12:20:34.949Z"
     },
@@ -4416,7 +4416,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.40392,
       "lon": 77.85773,
-      "pop": 198612,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-07T10:28:43.720Z"
     },
@@ -4476,7 +4476,7 @@
       "state": "Telangana",
       "lat": 17.24767,
       "lon": 80.14368,
-      "pop": 196283,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-11T10:13:22.675Z"
     },
@@ -4576,7 +4576,7 @@
       "state": "Andhra Pradesh",
       "lat": 16.18747,
       "lon": 81.13888,
-      "pop": 192827,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-07T10:28:44.121Z"
     },
@@ -4586,7 +4586,7 @@
       "state": "Gujarat",
       "lat": 23.59864,
       "lon": 72.38472,
-      "pop": 190753,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-05T11:20:07.657Z"
     },
@@ -4626,7 +4626,7 @@
       "state": "Odisha",
       "lat": 21.46527,
       "lon": 83.97573,
-      "pop": 189366,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-08T10:49:33.303Z"
     },
@@ -4676,7 +4676,7 @@
       "state": "Jharkhand",
       "lat": 23.75644,
       "lon": 86.0051,
-      "pop": 185555,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-23T08:44:51.960Z"
     },
@@ -4696,7 +4696,7 @@
       "state": "Andhra Pradesh",
       "lat": 15.62788,
       "lon": 77.27495,
-      "pop": null,
+      "pop": 166344,
       "tier": 2,
       "releasedAt": "2026-10-14T08:56:10.305Z"
     },
@@ -4706,7 +4706,7 @@
       "state": "Andhra Pradesh",
       "lat": 15.63,
       "lon": 77.28,
-      "pop": 184625,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-30T14:10:29.795Z"
     },
@@ -4716,7 +4716,7 @@
       "state": "Rajasthan",
       "lat": 27.7,
       "lon": 74.46667,
-      "pop": 183808,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-05T11:20:07.818Z"
     },
@@ -4736,7 +4736,7 @@
       "state": "Punjab",
       "lat": 31.8186,
       "lon": 75.2028,
-      "pop": 183314,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-01T21:46:24.592Z"
     },
@@ -4766,7 +4766,7 @@
       "state": "Uttar Pradesh",
       "lat": 27.57429,
       "lon": 81.59474,
-      "pop": 182218,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-10T10:03:10.577Z"
     },
@@ -4906,7 +4906,7 @@
       "state": "Tamil Nadu",
       "lat": 11.60877,
       "lon": 79.4994,
-      "pop": 179150,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-15T08:30:01.997Z"
     },
@@ -4916,7 +4916,7 @@
       "state": "Assam",
       "lat": 24.82733,
       "lon": 92.79787,
-      "pop": null,
+      "pop": 172830,
       "tier": 2,
       "releasedAt": "2026-10-07T10:28:44.238Z"
     },
@@ -4986,7 +4986,7 @@
       "state": "Madhya Pradesh",
       "lat": 22.05697,
       "lon": 78.93958,
-      "pop": 175052,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-05T11:20:08.049Z"
     },
@@ -5046,7 +5046,7 @@
       "state": "Tamil Nadu",
       "lat": 11.75,
       "lon": 79.75,
-      "pop": 173676,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-01T21:46:25.025Z"
     },
@@ -5116,7 +5116,7 @@
       "state": "Karnataka",
       "lat": 17.9,
       "lon": 77.55,
-      "pop": 172298,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-03T02:52:39.710Z"
     },
@@ -5126,7 +5126,7 @@
       "state": "Himachal Pradesh",
       "lat": 31.1048,
       "lon": 77.1734,
-      "pop": 171817,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T11:53:46.001Z"
     },
@@ -5146,7 +5146,7 @@
       "state": "Gujarat",
       "lat": 20.94237,
       "lon": 72.92467,
-      "pop": 171109,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-08T10:49:33.592Z"
     },
@@ -5166,7 +5166,7 @@
       "state": "West Bengal",
       "lat": 22.06046,
       "lon": 88.10975,
-      "pop": 170695,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-14T08:56:10.610Z"
     },
@@ -5176,7 +5176,7 @@
       "state": "West Bengal",
       "lat": 25.61281,
       "lon": 88.12449,
-      "pop": 170252,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-06T11:17:36.774Z"
     },
@@ -5206,7 +5206,7 @@
       "state": "Uttar Pradesh",
       "lat": 25.75356,
       "lon": 82.68689,
-      "pop": 169572,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-26T09:14:28.494Z"
     },
@@ -5266,7 +5266,7 @@
       "state": "Tamil Nadu",
       "lat": 10.96209,
       "lon": 79.39124,
-      "pop": 167155,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-05T10:44:21.373Z"
     },
@@ -5296,7 +5296,7 @@
       "state": "Uttar Pradesh",
       "lat": 25.92774,
       "lon": 80.81266,
-      "pop": 166480,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-26T09:14:29.196Z"
     },
@@ -5306,7 +5306,7 @@
       "state": "Karnataka",
       "lat": 13.332222222,
       "lon": 74.746111111,
-      "pop": 165401,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-03T02:52:39.964Z"
     },
@@ -5346,7 +5346,7 @@
       "state": "Karnataka",
       "lat": 13.33467,
       "lon": 74.74617,
-      "pop": 165000,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-06T10:37:29.420Z"
     },
@@ -5376,7 +5376,7 @@
       "state": "Uttar Pradesh",
       "lat": 27.56192,
       "lon": 80.68265,
-      "pop": 164435,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-06T11:17:37.097Z"
     },
@@ -5426,7 +5426,7 @@
       "state": "Punjab",
       "lat": 30.81383,
       "lon": 75.16878,
-      "pop": 163397,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-26T09:14:28.647Z"
     },
@@ -5436,7 +5436,7 @@
       "state": "Punjab",
       "lat": 30.816666666,
       "lon": 75.17,
-      "pop": 163397,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-04T04:40:33.772Z"
     },
@@ -5476,7 +5476,7 @@
       "state": "Uttar Pradesh",
       "lat": 26.54706,
       "lon": 80.48781,
-      "pop": 161671,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-06T11:17:37.178Z"
     },
@@ -5486,7 +5486,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.03811,
       "lon": 79.12668,
-      "pop": 161555,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-11T10:13:22.789Z"
     },
@@ -5506,7 +5506,7 @@
       "state": "Andhra Pradesh",
       "lat": 13.21055,
       "lon": 79.0956,
-      "pop": 160722,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-11T13:27:57.701Z"
     },
@@ -5556,7 +5556,7 @@
       "state": "Punjab",
       "lat": 31.80921,
       "lon": 75.20294,
-      "pop": 158621,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-06T11:17:37.262Z"
     },
@@ -5566,7 +5566,7 @@
       "state": "Uttar Pradesh",
       "lat": 25.99023,
       "lon": 79.45334,
-      "pop": 158265,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-15T08:30:01.494Z"
     },
@@ -5586,7 +5586,7 @@
       "state": "Odisha",
       "lat": 19.8135,
       "lon": 85.8312,
-      "pop": 157613,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T11:53:45.672Z"
     },
@@ -5616,7 +5616,7 @@
       "state": "Madhya Pradesh",
       "lat": 23.5239,
       "lon": 77.8061,
-      "pop": 155959,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-04T04:40:34.244Z"
     },
@@ -5646,7 +5646,7 @@
       "state": "Rajasthan",
       "lat": 29.58182,
       "lon": 74.32938,
-      "pop": 155687,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-06T11:17:37.344Z"
     },
@@ -5666,7 +5666,7 @@
       "state": "Karnataka",
       "lat": 13.00715,
       "lon": 76.0962,
-      "pop": 155006,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-21T08:47:11.323Z"
     },
@@ -5696,7 +5696,7 @@
       "state": "Uttarakhand",
       "lat": 28.98,
       "lon": 79.4,
-      "pop": 154554,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-27T09:14:46.803Z"
     },
@@ -5706,7 +5706,7 @@
       "state": "Uttarakhand",
       "lat": 28.970833333,
       "lon": 79.397222222,
-      "pop": 154485,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-05T11:13:33.208Z"
     },
@@ -5716,7 +5716,7 @@
       "state": "Telangana",
       "lat": 17.05439,
       "lon": 79.26707,
-      "pop": 154326,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-15T08:30:01.564Z"
     },
@@ -5776,7 +5776,7 @@
       "state": "West Bengal",
       "lat": 22.42114,
       "lon": 87.32257,
-      "pop": 153349,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-07T10:32:33.059Z"
     },
@@ -5786,7 +5786,7 @@
       "state": "West Bengal",
       "lat": 25.22099,
       "lon": 88.77732,
-      "pop": 153279,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-07T10:32:33.135Z"
     },
@@ -5796,7 +5796,7 @@
       "state": "West Bengal",
       "lat": 25.216666666,
       "lon": 88.766666666,
-      "pop": 153279,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-05T11:13:33.486Z"
     },
@@ -5806,7 +5806,7 @@
       "state": "Assam",
       "lat": 26.75751,
       "lon": 94.20306,
-      "pop": 153249,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-05T11:13:33.540Z"
     },
@@ -5856,7 +5856,7 @@
       "state": "Gujarat",
       "lat": 21.64219,
       "lon": 69.60929,
-      "pop": 152760,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-08T10:49:33.421Z"
     },
@@ -5866,7 +5866,7 @@
       "state": "Uttar Pradesh",
       "lat": 25.47758,
       "lon": 80.33491,
-      "pop": 152218,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-07T10:32:33.209Z"
     },
@@ -5916,7 +5916,7 @@
       "state": "Tamil Nadu",
       "lat": 11.340833333,
       "lon": 77.717222222,
-      "pop": 151184,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-05T12:24:34.708Z"
     },
@@ -5936,7 +5936,7 @@
       "state": "Jammu and Kashmir",
       "lat": 33.73068,
       "lon": 75.15418,
-      "pop": 150592,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-11T13:27:57.645Z"
     },
@@ -5956,7 +5956,7 @@
       "state": "Chhattisgarh",
       "lat": 21.89764,
       "lon": 83.3966,
-      "pop": 150019,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-12T11:12:02.131Z"
     },
@@ -6006,7 +6006,7 @@
       "state": "Madhya Pradesh",
       "lat": 23.4561,
       "lon": 75.4124,
-      "pop": 148000,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-05T12:24:34.787Z"
     },
@@ -6056,7 +6056,7 @@
       "state": "Andhra Pradesh",
       "lat": 16.54078,
       "lon": 81.52322,
-      "pop": 146961,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-11T13:50:45.197Z"
     },
@@ -6106,7 +6106,7 @@
       "state": "West Bengal",
       "lat": 23.40576,
       "lon": 88.49073,
-      "pop": 145926,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-25T08:37:40.503Z"
     },
@@ -6116,7 +6116,7 @@
       "state": "Karnataka",
       "lat": 14.22262,
       "lon": 76.40038,
-      "pop": 145853,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-10T10:03:10.460Z"
     },
@@ -6126,7 +6126,7 @@
       "state": "Uttar Pradesh",
       "lat": 27.63,
       "lon": 78.67,
-      "pop": 145601,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-05T12:24:35.180Z"
     },
@@ -6136,7 +6136,7 @@
       "state": "Assam",
       "lat": 27.47989,
       "lon": 94.90837,
-      "pop": 145488,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-11T13:27:57.409Z"
     },
@@ -6206,7 +6206,7 @@
       "state": "Jharkhand",
       "lat": 24.18138889,
       "lon": 86.31083333,
-      "pop": 143529,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-06T12:21:07.278Z"
     },
@@ -6256,7 +6256,7 @@
       "state": "Madhya Pradesh",
       "lat": 24.9177,
       "lon": 79.58871,
-      "pop": 142128,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-12T11:12:02.252Z"
     },
@@ -6326,7 +6326,7 @@
       "state": "Madhya Pradesh",
       "lat": 23.83312,
       "lon": 79.4419,
-      "pop": 139561,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-18T08:13:10.275Z"
     },
@@ -6376,7 +6376,7 @@
       "state": "Andhra Pradesh",
       "lat": 18.2989,
       "lon": 83.89751,
-      "pop": 137944,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-13T10:53:23.105Z"
     },
@@ -6436,7 +6436,7 @@
       "state": "Nagaland",
       "lat": 25.91174,
       "lon": 93.7217,
-      "pop": 135860,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-08T10:39:42.726Z"
     },
@@ -6466,7 +6466,7 @@
       "state": "Gujarat",
       "lat": 23.24656,
       "lon": 72.49508,
-      "pop": 134426,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-27T09:14:47.109Z"
     },
@@ -6476,7 +6476,7 @@
       "state": "West Bengal",
       "lat": 23.23241,
       "lon": 87.0716,
-      "pop": 133966,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-08T10:39:42.827Z"
     },
@@ -6486,7 +6486,7 @@
       "state": "Gujarat",
       "lat": 23.8507,
       "lon": 72.12963,
-      "pop": 133737,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-01T10:42:47.092Z"
     },
@@ -6556,7 +6556,7 @@
       "state": "Kerala",
       "lat": 10.77319,
       "lon": 76.65366,
-      "pop": 132728,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-07T10:28:44.179Z"
     },
@@ -6576,7 +6576,7 @@
       "state": "Haryana",
       "lat": 28.14469,
       "lon": 77.32546,
-      "pop": 131926,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-13T10:53:23.515Z"
     },
@@ -6606,7 +6606,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.63124,
       "lon": 79.80436,
-      "pop": 131008,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-08T10:39:42.934Z"
     },
@@ -6636,7 +6636,7 @@
       "state": "Gujarat",
       "lat": 22.556,
       "lon": 72.951,
-      "pop": 130462,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-07T13:58:16.405Z"
     },
@@ -6696,7 +6696,7 @@
       "state": "Uttar Pradesh",
       "lat": 26.50167,
       "lon": 83.77936,
-      "pop": 129570,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-28T09:55:17.971Z"
     },
@@ -6786,7 +6786,7 @@
       "state": "Assam",
       "lat": 26.75751,
       "lon": 94.20306,
-      "pop": 126736,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-11T13:50:45.660Z"
     },
@@ -6796,7 +6796,7 @@
       "state": "Uttar Pradesh",
       "lat": 24.69007,
       "lon": 78.41915,
-      "pop": 126475,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-27T09:14:47.049Z"
     },
@@ -6846,7 +6846,7 @@
       "state": "Kerala",
       "lat": 12.30814,
       "lon": 75.10632,
-      "pop": 125564,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-17T07:57:48.222Z"
     },
@@ -6956,7 +6956,7 @@
       "state": "Uttar Pradesh",
       "lat": 27.39491,
       "lon": 80.13165,
-      "pop": 122635,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-09T11:56:23.774Z"
     },
@@ -7006,7 +7006,7 @@
       "state": "Assam",
       "lat": 26.35,
       "lon": 92.66667,
-      "pop": 121628,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-13T10:53:23.160Z"
     },
@@ -7046,7 +7046,7 @@
       "state": "Odisha",
       "lat": 21.05447,
       "lon": 86.5156,
-      "pop": 121338,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-18T08:13:10.965Z"
     },
@@ -7076,7 +7076,7 @@
       "state": "Chhattisgarh",
       "lat": 23.11892,
       "lon": 83.19537,
-      "pop": 121071,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-09T11:56:23.827Z"
     },
@@ -7096,7 +7096,7 @@
       "state": "Uttar Pradesh",
       "lat": 25.583333333,
       "lon": 83.566666666,
-      "pop": 121020,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-09T17:09:28.747Z"
     },
@@ -7136,7 +7136,7 @@
       "state": "Rajasthan",
       "lat": 28.30415,
       "lon": 74.96718,
-      "pop": 120157,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-01T10:42:47.507Z"
     },
@@ -7156,7 +7156,7 @@
       "state": "Maharashtra",
       "lat": 17.683333333,
       "lon": 73.983333333,
-      "pop": 120079,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-09T17:09:28.817Z"
     },
@@ -7226,7 +7226,7 @@
       "state": "Telangana",
       "lat": 19.67203,
       "lon": 78.5359,
-      "pop": 118526,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-14T08:56:10.756Z"
     },
@@ -7326,7 +7326,7 @@
       "state": "Gujarat",
       "lat": 21.59983,
       "lon": 71.21169,
-      "pop": 117967,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-19T09:11:35.532Z"
     },
@@ -7376,7 +7376,7 @@
       "state": "Odisha",
       "lat": 21.93458,
       "lon": 86.72852,
-      "pop": 116849,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-09T11:56:23.988Z"
     },
@@ -7396,7 +7396,7 @@
       "state": "Uttar Pradesh",
       "lat": 26.06832,
       "lon": 83.18358,
-      "pop": 116644,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-09T10:48:18.549Z"
     },
@@ -7466,7 +7466,7 @@
       "state": "Assam",
       "lat": 27.48905,
       "lon": 95.35992,
-      "pop": 116322,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-15T08:30:02.146Z"
     },
@@ -7506,7 +7506,7 @@
       "state": "Uttar Pradesh",
       "lat": 26.78817,
       "lon": 82.71617,
-      "pop": 115115,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-26T09:14:28.801Z"
     },
@@ -7546,7 +7546,7 @@
       "state": "Chhattisgarh",
       "lat": 23.12,
       "lon": 83.2,
-      "pop": 114575,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-10T18:42:48.084Z"
     },
@@ -7566,7 +7566,7 @@
       "state": "Goa",
       "lat": 15.4989,
       "lon": 73.8278,
-      "pop": 114405,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-09-26T14:21:23.673Z"
     },
@@ -7576,7 +7576,7 @@
       "state": "Maharashtra",
       "lat": 20.73933,
       "lon": 78.59784,
-      "pop": 113759,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-13T10:53:23.345Z"
     },
@@ -7586,7 +7586,7 @@
       "state": "Andhra Pradesh",
       "lat": 16.81467,
       "lon": 81.52717,
-      "pop": 112655,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-17T07:57:48.535Z"
     },
@@ -7656,7 +7656,7 @@
       "state": "Andaman and Nicobar",
       "lat": 11.66613,
       "lon": 92.74635,
-      "pop": 112050,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-04T14:13:01.056Z"
     },
@@ -7726,7 +7726,7 @@
       "state": "West Bengal",
       "lat": 23.4067,
       "lon": 88.36861,
-      "pop": 111123,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-13T10:53:23.570Z"
     },
@@ -7746,7 +7746,7 @@
       "state": "Uttar Pradesh",
       "lat": 26.25788,
       "lon": 82.07269,
-      "pop": 110368,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-09T11:56:24.151Z"
     },
@@ -7786,7 +7786,7 @@
       "state": "Madhya Pradesh",
       "lat": 23.2,
       "lon": 77.08333,
-      "pop": 109118,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-14T08:56:10.234Z"
     },
@@ -7816,7 +7816,7 @@
       "state": "Jammu and Kashmir",
       "lat": 33.73,
       "lon": 75.15,
-      "pop": 108505,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-10T18:42:48.490Z"
     },
@@ -7866,7 +7866,7 @@
       "state": "West Bengal",
       "lat": 26.51667,
       "lon": 88.73333,
-      "pop": 107832,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-02T11:31:56.256Z"
     },
@@ -7906,7 +7906,7 @@
       "state": "Andhra Pradesh",
       "lat": 16.43083,
       "lon": 80.56815,
-      "pop": 107197,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-22T08:49:08.196Z"
     },
@@ -7956,7 +7956,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.25382,
       "lon": 77.85535,
-      "pop": 105909,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-16T08:23:37.423Z"
     },
@@ -7976,7 +7976,7 @@
       "state": "Tamil Nadu",
       "lat": 11.6,
       "lon": 79.48,
-      "pop": 105687,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-11T19:57:00.304Z"
     },
@@ -7986,7 +7986,7 @@
       "state": "Kerala",
       "lat": 10.76695,
       "lon": 75.92523,
-      "pop": 105512,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-02T11:31:56.341Z"
     },
@@ -8016,7 +8016,7 @@
       "state": "Rajasthan",
       "lat": 27.20201,
       "lon": 73.73394,
-      "pop": 105218,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-10T11:30:01.217Z"
     },
@@ -8026,7 +8026,7 @@
       "state": "Haryana",
       "lat": 30.33544,
       "lon": 76.86265,
-      "pop": 104974,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-26T09:14:28.725Z"
     },
@@ -8046,7 +8046,7 @@
       "state": "Rajasthan",
       "lat": 25.43855,
       "lon": 75.63735,
-      "pop": 104919,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-10T11:30:01.303Z"
     },
@@ -8056,7 +8056,7 @@
       "state": "Telangana",
       "lat": 16.8722,
       "lon": 79.56247,
-      "pop": 104918,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-18T08:13:10.426Z"
     },
@@ -8076,7 +8076,7 @@
       "state": "Andhra Pradesh",
       "lat": 16.81,
       "lon": 81.527,
-      "pop": 104032,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-12T18:43:57.662Z"
     },
@@ -8136,7 +8136,7 @@
       "state": "Madhya Pradesh",
       "lat": 23.45834,
       "lon": 75.41759,
-      "pop": 103501,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-19T09:11:35.837Z"
     },
@@ -8186,7 +8186,7 @@
       "state": "Uttarakhand",
       "lat": 29.21399,
       "lon": 78.95693,
-      "pop": 103138,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-28T09:55:18.131Z"
     },
@@ -8196,7 +8196,7 @@
       "state": "Uttar Pradesh",
       "lat": 25.58333,
       "lon": 83.58526,
-      "pop": 103095,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-10T11:30:01.632Z"
     },
@@ -8256,7 +8256,7 @@
       "state": "Goa",
       "lat": 15.38914,
       "lon": 73.81491,
-      "pop": 102345,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-20T08:46:26.293Z"
     },
@@ -8316,7 +8316,7 @@
       "state": "Chhattisgarh",
       "lat": 20.70718,
       "lon": 81.54874,
-      "pop": 101677,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-21T08:47:11.102Z"
     },
@@ -8356,7 +8356,7 @@
       "state": "Kerala",
       "lat": 11.04199,
       "lon": 76.08154,
-      "pop": 101386,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-11T13:27:57.522Z"
     },
@@ -8366,7 +8366,7 @@
       "state": "Rajasthan",
       "lat": 23.54109,
       "lon": 74.4425,
-      "pop": 101017,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-10T11:30:01.864Z"
     },
@@ -8426,7 +8426,7 @@
       "state": "Assam",
       "lat": 26.62,
       "lon": 92.79,
-      "pop": 100437,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-12-13T18:11:12.662Z"
     },
@@ -8466,7 +8466,7 @@
       "state": "Punjab",
       "lat": 31.22452,
       "lon": 75.77387,
-      "pop": 100146,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-11T11:19:21.509Z"
     },
@@ -8476,7 +8476,7 @@
       "state": "Uttar Pradesh",
       "lat": 27.55879,
       "lon": 78.65692,
-      "pop": 100000,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-10-16T08:23:37.504Z"
     },
@@ -8496,7 +8496,7 @@
       "state": "Uttar Pradesh",
       "lat": 27.108,
       "lon": 78.58661,
-      "pop": 99678,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-15T11:21:06.676Z"
     },
@@ -8576,7 +8576,7 @@
       "state": "Maharashtra",
       "lat": 21.03983,
       "lon": 75.05887,
-      "pop": 97369,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-25T13:18:49.321Z"
     },
@@ -8586,7 +8586,7 @@
       "state": "Kerala",
       "lat": 11.74811,
       "lon": 75.4929,
-      "pop": 97201,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-14T08:56:11.219Z"
     },
@@ -8636,7 +8636,7 @@
       "state": "Uttar Pradesh",
       "lat": 27.22857,
       "lon": 79.02882,
-      "pop": 94619,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-24T08:19:31.927Z"
     },
@@ -8646,7 +8646,7 @@
       "state": "Tamil Nadu",
       "lat": 12.94601,
       "lon": 78.87377,
-      "pop": 93973,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-21T11:33:25.902Z"
     },
@@ -8656,7 +8656,7 @@
       "state": "Uttar Pradesh",
       "lat": 29.10199,
       "lon": 77.26334,
-      "pop": 93544,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-25T13:18:49.398Z"
     },
@@ -8706,7 +8706,7 @@
       "state": "Tamil Nadu",
       "lat": 10.32691,
       "lon": 76.95116,
-      "pop": 90353,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-16T08:23:37.699Z"
     },
@@ -8746,7 +8746,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.78069,
       "lon": 77.49865,
-      "pop": 89482,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-01T21:46:25.166Z"
     },
@@ -8776,7 +8776,7 @@
       "state": "Madhya Pradesh",
       "lat": 23.29356,
       "lon": 81.3619,
-      "pop": 89289,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-17T12:15:10.727Z"
     },
@@ -8796,7 +8796,7 @@
       "state": "Uttar Pradesh",
       "lat": 25.2905,
       "lon": 79.87533,
-      "pop": 89170,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-28T09:55:18.385Z"
     },
@@ -8806,7 +8806,7 @@
       "state": "West Bengal",
       "lat": 21.77985,
       "lon": 87.74892,
-      "pop": 88702,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-07T10:32:33.858Z"
     },
@@ -8816,7 +8816,7 @@
       "state": "Punjab",
       "lat": 30.24506,
       "lon": 75.84488,
-      "pop": 88615,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-11T11:19:22.330Z"
     },
@@ -8836,7 +8836,7 @@
       "state": "Uttar Pradesh",
       "lat": 29.69505,
       "lon": 77.67964,
-      "pop": 88171,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-13T10:53:23.787Z"
     },
@@ -8866,7 +8866,7 @@
       "state": "Odisha",
       "lat": 18.77619,
       "lon": 84.09504,
-      "pop": 87152,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-08T14:45:56.508Z"
     },
@@ -8936,7 +8936,7 @@
       "state": "Uttar Pradesh",
       "lat": 29.373,
       "lon": 78.13636,
-      "pop": 84593,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-18T08:13:11.170Z"
     },
@@ -8956,7 +8956,7 @@
       "state": "Jammu and Kashmir",
       "lat": 32.92431,
       "lon": 75.13573,
-      "pop": 84015,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-22T08:49:08.489Z"
     },
@@ -8966,7 +8966,7 @@
       "state": "Karnataka",
       "lat": 14.51288,
       "lon": 75.80716,
-      "pop": 83219,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-18T12:02:09.249Z"
     },
@@ -9146,7 +9146,7 @@
       "state": "Andhra Pradesh",
       "lat": 16.75438,
       "lon": 81.68143,
-      "pop": 77962,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-04T04:40:34.362Z"
     },
@@ -9156,7 +9156,7 @@
       "state": "Punjab",
       "lat": 32.03933,
       "lon": 75.40318,
-      "pop": 77928,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-21T08:47:11.822Z"
     },
@@ -9176,7 +9176,7 @@
       "state": "Karnataka",
       "lat": 14.81361,
       "lon": 74.12972,
-      "pop": 77139,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-11T10:13:23.279Z"
     },
@@ -9216,7 +9216,7 @@
       "state": "Uttar Pradesh",
       "lat": 27.05524,
       "lon": 79.9188,
-      "pop": 76714,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-08T10:49:33.697Z"
     },
@@ -9286,7 +9286,7 @@
       "state": "Assam",
       "lat": 26.63333,
       "lon": 92.8,
-      "pop": 75540,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-09T10:48:19.033Z"
     },
@@ -9306,7 +9306,7 @@
       "state": "Madhya Pradesh",
       "lat": 23.63783,
       "lon": 75.12711,
-      "pop": 74907,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-28T12:07:22.345Z"
     },
@@ -9346,7 +9346,7 @@
       "state": "Madhya Pradesh",
       "lat": 22.34414,
       "lon": 77.09536,
-      "pop": 74268,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-19T09:30:57.741Z"
     },
@@ -9386,7 +9386,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.45226,
       "lon": 77.70004,
-      "pop": 73379,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-09T11:56:24.235Z"
     },
@@ -9446,7 +9446,7 @@
       "state": "Tamil Nadu",
       "lat": 10.73828,
       "lon": 77.53223,
-      "pop": 72291,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-09T10:48:18.970Z"
     },
@@ -9466,7 +9466,7 @@
       "state": "Madhya Pradesh",
       "lat": 25.66472,
       "lon": 76.69616,
-      "pop": 71951,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-17T10:16:41.076Z"
     },
@@ -9526,7 +9526,7 @@
       "state": "West Bengal",
       "lat": 23.66278,
       "lon": 87.69695,
-      "pop": 70998,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-26T12:58:49.599Z"
     },
@@ -9536,7 +9536,7 @@
       "state": "Kerala",
       "lat": 11.17151,
       "lon": 75.80611,
-      "pop": 70751,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-16T14:43:13.837Z"
     },
@@ -9556,7 +9556,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.55257,
       "lon": 77.55403,
-      "pop": 70609,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-26T09:14:29.397Z"
     },
@@ -9576,7 +9576,7 @@
       "state": "Uttar Pradesh",
       "lat": 26.46517,
       "lon": 79.50918,
-      "pop": 70508,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-13T18:11:12.813Z"
     },
@@ -9636,7 +9636,7 @@
       "state": "Rajasthan",
       "lat": 26.91763,
       "lon": 70.90387,
-      "pop": 67604,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-08T10:49:33.814Z"
     },
@@ -9716,7 +9716,7 @@
       "state": "West Bengal",
       "lat": 25.40138,
       "lon": 88.52978,
-      "pop": 65316,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-20T09:39:07.911Z"
     },
@@ -9726,7 +9726,7 @@
       "state": "Tamil Nadu",
       "lat": 9.37158,
       "lon": 78.83077,
-      "pop": 65314,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-17T07:57:48.866Z"
     },
@@ -9736,7 +9736,7 @@
       "state": "Punjab",
       "lat": 30.78783,
       "lon": 75.47391,
-      "pop": 65305,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-15T23:36:55.524Z"
     },
@@ -9776,7 +9776,7 @@
       "state": "Uttar Pradesh",
       "lat": 29.27844,
       "lon": 77.73302,
-      "pop": 64731,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-21T10:59:50.275Z"
     },
@@ -9786,7 +9786,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.77416,
       "lon": 79.4974,
-      "pop": 63953,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-10T18:42:48.691Z"
     },
@@ -9796,7 +9796,7 @@
       "state": "Kerala",
       "lat": 10.64667,
       "lon": 76.06695,
-      "pop": 63903,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-15T23:36:55.688Z"
     },
@@ -9826,7 +9826,7 @@
       "state": "Kerala",
       "lat": 11.86752,
       "lon": 75.35763,
-      "pop": 62836,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-11T13:50:45.886Z"
     },
@@ -9846,7 +9846,7 @@
       "state": "Uttar Pradesh",
       "lat": 24.21641,
       "lon": 83.0358,
-      "pop": 62413,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-14T19:51:27.797Z"
     },
@@ -9916,7 +9916,7 @@
       "state": "Jammu and Kashmir",
       "lat": 32.36941,
       "lon": 75.52539,
-      "pop": 59866,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-06T12:21:07.847Z"
     },
@@ -9926,7 +9926,7 @@
       "state": "Assam",
       "lat": 27.23517,
       "lon": 94.10357,
-      "pop": 59841,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-21T10:59:50.906Z"
     },
@@ -9956,7 +9956,7 @@
       "state": "Uttar Pradesh",
       "lat": 29.78004,
       "lon": 77.26346,
-      "pop": 59519,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-18T09:56:10.877Z"
     },
@@ -9986,7 +9986,7 @@
       "state": "Karnataka",
       "lat": 12.80569,
       "lon": 74.86058,
-      "pop": 59116,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-14T19:51:27.357Z"
     },
@@ -9996,7 +9996,7 @@
       "state": "Tamil Nadu",
       "lat": 10.77269,
       "lon": 79.6368,
-      "pop": 58777,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-29T10:17:50.506Z"
     },
@@ -10056,7 +10056,7 @@
       "state": "Tamil Nadu",
       "lat": 11.78796,
       "lon": 77.8008,
-      "pop": 56743,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-05T12:24:35.303Z"
     },
@@ -10116,7 +10116,7 @@
       "state": "Tamil Nadu",
       "lat": 11.22126,
       "lon": 78.16524,
-      "pop": 55997,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-05T11:20:08.324Z"
     },
@@ -10266,7 +10266,7 @@
       "state": "Karnataka",
       "lat": 13.31446,
       "lon": 76.25704,
-      "pop": 53216,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-28T12:07:22.260Z"
     },
@@ -10276,7 +10276,7 @@
       "state": "Maharashtra",
       "lat": 17.99113,
       "lon": 74.43177,
-      "pop": 53202,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-06T12:21:07.794Z"
     },
@@ -10316,7 +10316,7 @@
       "state": "Karnataka",
       "lat": 15.26667,
       "lon": 74.61667,
-      "pop": 52295,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-24T14:05:35.690Z"
     },
@@ -10356,7 +10356,7 @@
       "state": "Kerala",
       "lat": 9.44203,
       "lon": 76.53604,
-      "pop": 51430,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-19T11:58:22.978Z"
     },
@@ -10426,7 +10426,7 @@
       "state": "Bihar",
       "lat": 25.5022,
       "lon": 86.46708,
-      "pop": 49982,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-16T14:43:13.517Z"
     },
@@ -10446,7 +10446,7 @@
       "state": "Uttar Pradesh",
       "lat": 29.14551,
       "lon": 77.61433,
-      "pop": 49857,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-09T17:09:29.834Z"
     },
@@ -10486,7 +10486,7 @@
       "state": "Uttar Pradesh",
       "lat": 26.90403,
       "lon": 83.98087,
-      "pop": 47181,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-17T10:16:41.481Z"
     },
@@ -10496,7 +10496,7 @@
       "state": "Telangana",
       "lat": 18.04531,
       "lon": 78.26078,
-      "pop": 46880,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-17T10:16:40.996Z"
     },
@@ -10686,7 +10686,7 @@
       "state": "Kerala",
       "lat": 8.7333,
       "lon": 76.7167,
-      "pop": 43276,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-20T08:46:26.881Z"
     },
@@ -10716,7 +10716,7 @@
       "state": "Tamil Nadu",
       "lat": 9.84701,
       "lon": 78.48358,
-      "pop": 42785,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-03T02:52:40.318Z"
     },
@@ -10766,7 +10766,7 @@
       "state": "Himachal Pradesh",
       "lat": 30.90908,
       "lon": 77.10869,
-      "pop": 40283,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-24T08:19:32.127Z"
     },
@@ -10786,7 +10786,7 @@
       "state": "Goa",
       "lat": 15.59154,
       "lon": 73.80898,
-      "pop": 40122,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-16T14:43:13.006Z"
     },
@@ -10896,7 +10896,7 @@
       "state": "Karnataka",
       "lat": 14.42853,
       "lon": 74.4189,
-      "pop": 36719,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-09T17:09:30.490Z"
     },
@@ -10966,7 +10966,7 @@
       "state": "Tamil Nadu",
       "lat": 12.88996,
       "lon": 80.23127,
-      "pop": 35602,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-21T10:59:50.800Z"
     },
@@ -10976,7 +10976,7 @@
       "state": "Maharashtra",
       "lat": 19.69522,
       "lon": 73.5626,
-      "pop": 35461,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-14T19:51:27.852Z"
     },
@@ -10996,7 +10996,7 @@
       "state": "Odisha",
       "lat": 22.26675,
       "lon": 86.17385,
-      "pop": 34929,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-19T09:30:58.252Z"
     },
@@ -11046,7 +11046,7 @@
       "state": "Karnataka",
       "lat": 12.42602,
       "lon": 75.7382,
-      "pop": 33540,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-01T10:42:47.966Z"
     },
@@ -11166,7 +11166,7 @@
       "state": "Uttar Pradesh",
       "lat": 27.0937,
       "lon": 77.66003,
-      "pop": 30026,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-10T10:03:10.789Z"
     },
@@ -11176,7 +11176,7 @@
       "state": "Himachal Pradesh",
       "lat": 30.95783,
       "lon": 76.79136,
-      "pop": 29911,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-21T11:33:25.960Z"
     },
@@ -11196,7 +11196,7 @@
       "state": "Uttar Pradesh",
       "lat": 28.122,
       "lon": 77.55734,
-      "pop": 29316,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-17T10:16:40.747Z"
     },
@@ -11226,7 +11226,7 @@
       "state": "Tamil Nadu",
       "lat": 11.42072,
       "lon": 76.86035,
-      "pop": 28848,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-16T11:53:07.409Z"
     },
@@ -11246,7 +11246,7 @@
       "state": "Kerala",
       "lat": 9.25929,
       "lon": 76.55642,
-      "pop": 28300,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-20T09:39:07.492Z"
     },
@@ -11316,7 +11316,7 @@
       "state": "Maharashtra",
       "lat": 19.20815,
       "lon": 73.8752,
-      "pop": 25997,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-14T19:51:27.218Z"
     },
@@ -11326,7 +11326,7 @@
       "state": "Madhya Pradesh",
       "lat": 24.84809,
       "lon": 79.93351,
-      "pop": 25662,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-22T11:47:42.691Z"
     },
@@ -11336,7 +11336,7 @@
       "state": "Arunachal Pradesh",
       "lat": 28.06631,
       "lon": 95.32678,
-      "pop": 25581,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-30T14:10:29.992Z"
     },
@@ -11376,7 +11376,7 @@
       "state": "Andhra Pradesh",
       "lat": 15.40555,
       "lon": 79.50694,
-      "pop": 25045,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-17T10:16:40.663Z"
     },
@@ -11396,7 +11396,7 @@
       "state": "Rajasthan",
       "lat": 24.59365,
       "lon": 72.71756,
-      "pop": 24981,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-16T08:23:37.849Z"
     },
@@ -11406,7 +11406,7 @@
       "state": "Karnataka",
       "lat": 12.94119,
       "lon": 75.78467,
-      "pop": 24931,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-07T13:58:16.965Z"
     },
@@ -11436,7 +11436,7 @@
       "state": "Kerala",
       "lat": 10.10764,
       "lon": 76.35158,
-      "pop": 24108,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-03T11:11:40.461Z"
     },
@@ -11446,7 +11446,7 @@
       "state": "Punjab",
       "lat": 31.82198,
       "lon": 75.37663,
-      "pop": 23632,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-17T12:15:10.648Z"
     },
@@ -11456,7 +11456,7 @@
       "state": "Karnataka",
       "lat": 14.66049,
       "lon": 74.3047,
-      "pop": 22249,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-11T13:27:58.038Z"
     },
@@ -11636,7 +11636,7 @@
       "state": "Odisha",
       "lat": 19.89021,
       "lon": 86.09761,
-      "pop": 16834,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-18T09:56:11.040Z"
     },
@@ -11676,7 +11676,7 @@
       "state": "Uttar Pradesh",
       "lat": 25.72595,
       "lon": 78.95029,
-      "pop": 14077,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-10-06T10:37:29.635Z"
     },
@@ -11686,7 +11686,7 @@
       "state": "Arunachal Pradesh",
       "lat": 27.59497,
       "lon": 93.83854,
-      "pop": 13893,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-11-24T14:05:35.799Z"
     },
@@ -11786,7 +11786,7 @@
       "state": "Himachal Pradesh",
       "lat": 30.89856,
       "lon": 76.96587,
-      "pop": 5215,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-17T10:16:41.418Z"
     }

@@ -277,7 +277,7 @@ footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:44px
   <p class="fresh" style="margin:12px 0 0;font-family:var(--font-mono);font-size:.78rem;color:var(--green)"><span aria-hidden="true">●</span> <!--live:month-->Updated November 2026<!--/live:month--></p>
 
   <div class="chips">
-    <span class="chip">Population <b>95,335</b> <span style="color:var(--dim)">(Census 2011)</span></span>
+    
     <span class="chip">PIN <b>637211</b></span>
     <span class="chip">STD <b>04288</b></span>
     <span class="chip">Elevation <b>226 m</b></span>
@@ -331,7 +331,7 @@ footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:44px
   </div>
 
   <!-- city-source-note --><p class="note">Source verification is pending.</p>
-  <!-- FAST FACTS -->
+  <!-- FAST FACTS --><!-- census-2011-evidence:start --><p class="note">2011 Census · Tiruchengode (M) · Population 95,335 · Literacy 83.68% · Sex ratio 994 females per 1,000 males · <a href="https://censusindia.gov.in/nada/index.php/catalog/42559/download/46185/2011-IndiaStateDistSbDistTwn-0000.xlsx">Census PCA</a> (town code 803484)</p><!-- census-2011-evidence:end --><!-- city-field-review --><p class="note">Some figures are withheld pending source verification.</p>
   <div class="section-head"><h2>Fast facts</h2></div>
   <div class="grid g2">
     <div class="card" style="padding:6px 6px 6px">
@@ -369,14 +369,14 @@ footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:44px
   <!-- DEMOGRAPHICS -->
   <div class="section-head"><h2>Demographics <span style="font-family:var(--font-mono);font-size:.6em;color:var(--dim)">CENSUS 2011</span></h2><p>Last official census — 2021 census deferred, estimates update on release.</p></div>
   <div class="grid g4">
-    <div class="card"><div class="mono">City population</div><div class="stat">95,335</div><p>95,335 residents</p></div>
+    
     <div class="card"><div class="mono">Sex ratio</div><div class="stat red">988</div><p>per 1,000 males</p></div>
     <div class="card"><div class="mono">Literacy (city)</div><div class="stat green">79.1%</div><p>municipal area (2011)</p></div>
     <div class="card"><div class="mono">Children (0–6)</div><div class="stat blue">10,487</div><p>≈10,487 children (est.)</p></div>
   </div>
   <div class="grid g2" style="margin-top:14px">
-    <div class="card"><div class="mono">Males / Females</div><div class="stat" style="font-size:1.4rem">47,955 / 47,380</div></div>
-    <div class="card"><div class="mono">Total literates</div><div class="stat" style="font-size:1.4rem">≈67,115 (est.)</div></div>
+    
+    
   </div>
 
   <!-- HIDDEN PLACES -->
@@ -494,7 +494,8 @@ footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:44px
   document.getElementById("expNearby").innerHTML=near.map(function(c){
    return '<a class="exp-item" href="/city/'+c.slug+'/\"><b>'+c.name+'</b><span class="exp-d">'+fmt(c.km)+'</span><small>'+c.state+'</small></a>';
   }).join("");
-  var others=cities.filter(function(c){return c.pop>0});
+  if(!SELF.pop){document.getElementById("expCompare").textContent="—";return;}
+    var others=cities.filter(function(c){return c.pop>0});
   var bigger=others.filter(function(c){return c.pop>SELF.pop}).sort(function(a,b){return b.pop-a.pop}).slice(0,3);
   var smaller=others.filter(function(c){return c.pop<SELF.pop}).sort(function(a,b){return b.pop-a.pop}).slice(0,3);
   var maxPop=SELF.pop;bigger.concat(smaller).forEach(function(c){if(c.pop>maxPop)maxPop=c.pop});
