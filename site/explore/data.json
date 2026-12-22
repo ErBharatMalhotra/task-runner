@@ -7824,30 +7824,6 @@
     "lon": 72.8775
   },
   {
-    "slug": "bengaluru-india",
-    "name": "Bengaluru",
-    "nameHi": "",
-    "state": "Karnataka",
-    "district": "Bengaluru Urban",
-    "population": 12327000,
-    "literacy": 87.67,
-    "pin": "560001",
-    "lat": 12.9791198,
-    "lon": 77.5912997
-  },
-  {
-    "slug": "ahmedabad-india",
-    "name": "Ahmedabad",
-    "nameHi": "",
-    "state": "Gujarat",
-    "district": "Ahmedabad",
-    "population": 7645000,
-    "literacy": 88,
-    "pin": "380001",
-    "lat": 23.021944444,
-    "lon": 72.579722222
-  },
-  {
     "slug": "pune-india",
     "name": "Pune",
     "nameHi": "",
@@ -7896,18 +7872,6 @@
     "lon": 78.84858
   },
   {
-    "slug": "prayagraj-india",
-    "name": "Prayagraj",
-    "nameHi": "",
-    "state": "Uttar Pradesh",
-    "district": "Prayagraj",
-    "population": 5954391,
-    "literacy": 72,
-    "pin": "211001",
-    "lat": 25.45,
-    "lon": 81.85
-  },
-  {
     "slug": "surat-india",
     "name": "Surat",
     "nameHi": "",
@@ -7918,78 +7882,6 @@
     "pin": "",
     "lat": 21.205,
     "lon": 72.84
-  },
-  {
-    "slug": "kanpur-india",
-    "name": "Kanpur",
-    "nameHi": "",
-    "state": "Uttar Pradesh",
-    "district": "Kanpur Nagar",
-    "population": 4581268,
-    "literacy": 79.65,
-    "pin": "208001",
-    "lat": 26.4725,
-    "lon": 80.331111111
-  },
-  {
-    "slug": "lucknow-india",
-    "name": "Lucknow",
-    "nameHi": "",
-    "state": "Uttar Pradesh",
-    "district": "Lucknow",
-    "population": 3382000,
-    "literacy": 82.5,
-    "pin": "226001",
-    "lat": 26.847,
-    "lon": 80.947
-  },
-  {
-    "slug": "jaipur-india",
-    "name": "Jaipur",
-    "nameHi": "",
-    "state": "Rajasthan",
-    "district": "Jaipur",
-    "population": 3073350,
-    "literacy": 76.44,
-    "pin": "302001",
-    "lat": 26.915,
-    "lon": 75.82
-  },
-  {
-    "slug": "nagpur-india",
-    "name": "Nagpur",
-    "nameHi": "",
-    "state": "Maharashtra",
-    "district": "Nagpur",
-    "population": 2405665,
-    "literacy": 88.39,
-    "pin": "440001",
-    "lat": 21.149722222,
-    "lon": 79.080555555
-  },
-  {
-    "slug": "ghaziabad-india",
-    "name": "Ghaziabad",
-    "nameHi": "",
-    "state": "Uttar Pradesh",
-    "district": "Ghaziabad",
-    "population": 2375820,
-    "literacy": 85,
-    "pin": "201001",
-    "lat": 28.666666666,
-    "lon": 77.416666666
-  },
-  {
-    "slug": "vadodara-india",
-    "name": "Vadodara",
-    "nameHi": "",
-    "state": "Gujarat",
-    "district": "Vadodara",
-    "population": 2065771,
-    "literacy": 75.1,
-    "pin": "390001",
-    "lat": 22.3,
-    "lon": 73.2
   },
   {
     "slug": "rajkot-india",
@@ -8064,18 +7956,6 @@
     "lon": 72.963333333
   },
   {
-    "slug": "bhopal-india",
-    "name": "Bhopal",
-    "nameHi": "",
-    "state": "Madhya Pradesh",
-    "district": "Bhopal",
-    "population": 1798218,
-    "literacy": 80.37,
-    "pin": "462001",
-    "lat": 23.258888888,
-    "lon": 77.4125
-  },
-  {
     "slug": "pimpri-chinchwad-india",
     "name": "Pimpri-Chinchwad",
     "nameHi": "",
@@ -8086,30 +7966,6 @@
     "pin": "411017",
     "lat": 18.627777777,
     "lon": 73.813055555
-  },
-  {
-    "slug": "patna-india",
-    "name": "Patna",
-    "nameHi": "",
-    "state": "Bihar",
-    "district": "Patna",
-    "population": 1684222,
-    "literacy": 82.73,
-    "pin": "800001",
-    "lat": 25.61,
-    "lon": 85.141388888
-  },
-  {
-    "slug": "agra-india",
-    "name": "Agra",
-    "nameHi": "",
-    "state": "Uttar Pradesh",
-    "district": "Agra",
-    "population": 1585705,
-    "literacy": 73.11,
-    "pin": "282001",
-    "lat": 27.18,
-    "lon": 78.02
   },
   {
     "slug": "meerut-india",
@@ -8134,30 +7990,6 @@
     "pin": "625001",
     "lat": 9.919661111,
     "lon": 78.119394444
-  },
-  {
-    "slug": "jamshedpur-india",
-    "name": "Jamshedpur",
-    "nameHi": "",
-    "state": "Jharkhand",
-    "district": "East Singhbhum",
-    "population": 1558000,
-    "literacy": 89.41,
-    "pin": "831001",
-    "lat": 22.8,
-    "lon": 86.183333333
-  },
-  {
-    "slug": "nashik-india",
-    "name": "Nashik",
-    "nameHi": "",
-    "state": "Maharashtra",
-    "district": "Nashik",
-    "population": 1486053,
-    "literacy": 82.31,
-    "pin": "422001",
-    "lat": 20,
-    "lon": 73.783333333
   },
   {
     "slug": "faridabad-india",
@@ -8268,18 +8100,6 @@
     "lon": 74.806111111
   },
   {
-    "slug": "aurangabad-india",
-    "name": "Aurangabad",
-    "nameHi": "",
-    "state": "Maharashtra",
-    "district": "Chhatrapati Sambhajinagar",
-    "population": 1175116,
-    "literacy": 89.85,
-    "pin": "431001",
-    "lat": 19.88,
-    "lon": 75.32
-  },
-  {
     "slug": "navi-mumbai-india",
     "name": "Navi Mumbai",
     "nameHi": "",
@@ -8302,30 +8122,6 @@
     "pin": "781001",
     "lat": 26.1805876,
     "lon": 91.750238
-  },
-  {
-    "slug": "ranchi-india",
-    "name": "Ranchi",
-    "nameHi": "",
-    "state": "Jharkhand",
-    "district": "Ranchi",
-    "population": 1073440,
-    "literacy": 87.68,
-    "pin": "834001",
-    "lat": 23.355555555,
-    "lon": 85.334722222
-  },
-  {
-    "slug": "gwalior-india",
-    "name": "Gwalior",
-    "nameHi": "",
-    "state": "Madhya Pradesh",
-    "district": "Gwalior",
-    "population": 1069276,
-    "literacy": 84.14,
-    "pin": "474001",
-    "lat": 26.2125,
-    "lon": 78.1775
   },
   {
     "slug": "raxaul",
@@ -8388,18 +8184,6 @@
     "lon": 80.616666666
   },
   {
-    "slug": "jodhpur-india",
-    "name": "Jodhpur",
-    "nameHi": "",
-    "state": "Rajasthan",
-    "district": "Jodhpur",
-    "population": 1033918,
-    "literacy": 80.5,
-    "pin": "342001",
-    "lat": 26.294444444,
-    "lon": 73.027777777
-  },
-  {
     "slug": "raipur-india",
     "name": "Raipur",
     "nameHi": "",
@@ -8422,42 +8206,6 @@
     "pin": "324001",
     "lat": 25.18,
     "lon": 75.83
-  },
-  {
-    "slug": "bareilly-india",
-    "name": "Bareilly",
-    "nameHi": "",
-    "state": "Uttar Pradesh",
-    "district": "Bareilly",
-    "population": 898167,
-    "literacy": 74.3,
-    "pin": "243001",
-    "lat": 28.364,
-    "lon": 79.415
-  },
-  {
-    "slug": "coimbatore-india",
-    "name": "Coimbatore",
-    "nameHi": "",
-    "state": "Tamil Nadu",
-    "district": "Coimbatore",
-    "population": 959823,
-    "literacy": 89.23,
-    "pin": "641001",
-    "lat": 11.000833333,
-    "lon": 76.963333333
-  },
-  {
-    "slug": "solapur-india",
-    "name": "Solapur",
-    "nameHi": "",
-    "state": "Maharashtra",
-    "district": "Solapur",
-    "population": 951558,
-    "literacy": 77.02,
-    "pin": "413001",
-    "lat": 17.670277777,
-    "lon": 75.901111111
   },
   {
     "slug": "mysore",
@@ -8554,42 +8302,6 @@
     "pin": "122001",
     "lat": 28.466666666,
     "lon": 77.033333333
-  },
-  {
-    "slug": "aligarh-india",
-    "name": "Aligarh",
-    "nameHi": "",
-    "state": "Uttar Pradesh",
-    "district": "Aligarh",
-    "population": 874408,
-    "literacy": 70.54,
-    "pin": "202001",
-    "lat": 27.88,
-    "lon": 78.08
-  },
-  {
-    "slug": "jalandhar-india",
-    "name": "Jalandhar",
-    "nameHi": "",
-    "state": "Punjab",
-    "district": "Jalandhar",
-    "population": 873725,
-    "literacy": 82.48,
-    "pin": "144001",
-    "lat": 31.325555555,
-    "lon": 75.579166666
-  },
-  {
-    "slug": "bhubaneswar-india",
-    "name": "Bhubaneswar",
-    "nameHi": "",
-    "state": "Odisha",
-    "district": "Khordha",
-    "population": 837737,
-    "literacy": 93.15,
-    "pin": "751001",
-    "lat": 20.295,
-    "lon": 85.825
   },
   {
     "slug": "mira-bhayandar",
@@ -8700,18 +8412,6 @@
     "lon": 79.601111111
   },
   {
-    "slug": "salem-india",
-    "name": "Salem",
-    "nameHi": "",
-    "state": "Tamil Nadu",
-    "district": "Salem",
-    "population": 693236,
-    "literacy": 82.4,
-    "pin": "636001",
-    "lat": 11.65,
-    "lon": 78.166666666
-  },
-  {
     "slug": "kochi-india",
     "name": "Kochi",
     "nameHi": "",
@@ -8734,18 +8434,6 @@
     "pin": "273001",
     "lat": 26.761111111,
     "lon": 83.366666666
-  },
-  {
-    "slug": "guntur-india",
-    "name": "Guntur",
-    "nameHi": "",
-    "state": "Andhra Pradesh",
-    "district": "Guntur",
-    "population": 647508,
-    "literacy": 75.4,
-    "pin": "",
-    "lat": 16.3,
-    "lon": 80.45
   },
   {
     "slug": "noida-india",
@@ -8832,30 +8520,6 @@
     "lon": 82.5703
   },
   {
-    "slug": "kozhikode-india",
-    "name": "Kozhikode",
-    "nameHi": "",
-    "state": "Kerala",
-    "district": "Kozhikode",
-    "population": 609224,
-    "literacy": 96.8,
-    "pin": "673001",
-    "lat": 11.247777777,
-    "lon": 75.780277777
-  },
-  {
-    "slug": "cuttack-india",
-    "name": "Cuttack",
-    "nameHi": "",
-    "state": "Odisha",
-    "district": "Cuttack",
-    "population": 606007,
-    "literacy": 85.7,
-    "pin": "",
-    "lat": 20.45,
-    "lon": 85.866666666
-  },
-  {
     "slug": "cochin-municipal-corporation",
     "name": "Cochin Municipal Corporation",
     "nameHi": "",
@@ -8880,18 +8544,6 @@
     "lon": 75.33
   },
   {
-    "slug": "dehradun-india",
-    "name": "Dehradun",
-    "nameHi": "",
-    "state": "Uttarakhand",
-    "district": "Dehradun",
-    "population": 578420,
-    "literacy": 84.25,
-    "pin": "248001",
-    "lat": 30.318,
-    "lon": 78.029
-  },
-  {
     "slug": "malegaon-india",
     "name": "Malegaon",
     "nameHi": "",
@@ -8914,18 +8566,6 @@
     "pin": "",
     "lat": 23.55,
     "lon": 87.32
-  },
-  {
-    "slug": "asansol-india",
-    "name": "Asansol",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "Paschim Bardhaman",
-    "population": 563917,
-    "literacy": 82.33,
-    "pin": "",
-    "lat": 23.683333333,
-    "lon": 86.966666666
   },
   {
     "slug": "rourkela-india",
@@ -8988,18 +8628,6 @@
     "lon": 76.38421
   },
   {
-    "slug": "nellore-india",
-    "name": "Nellore",
-    "nameHi": "",
-    "state": "Andhra Pradesh",
-    "district": "Sri Potti Sriramulu Nellore",
-    "population": 547621,
-    "literacy": 78.48,
-    "pin": "524001",
-    "lat": 14.433333333,
-    "lon": 79.966666666
-  },
-  {
     "slug": "mahasi",
     "name": "Mahasi",
     "nameHi": "",
@@ -9012,18 +8640,6 @@
     "lon": 81.385555555
   },
   {
-    "slug": "ajmer-india",
-    "name": "Ajmer",
-    "nameHi": "",
-    "state": "Rajasthan",
-    "district": "Ajmer",
-    "population": 542321,
-    "literacy": 87.53,
-    "pin": "305001",
-    "lat": 26.468,
-    "lon": 74.639
-  },
-  {
     "slug": "bikaner-india",
     "name": "Bikaner",
     "nameHi": "",
@@ -9034,30 +8650,6 @@
     "pin": "334001",
     "lat": 28.018055555,
     "lon": 73.316944444
-  },
-  {
-    "slug": "agartala-india",
-    "name": "Agartala",
-    "nameHi": "",
-    "state": "Tripura",
-    "district": "West Tripura",
-    "population": 522613,
-    "literacy": 93.88,
-    "pin": "799001",
-    "lat": 23.833333333,
-    "lon": 91.266666666
-  },
-  {
-    "slug": "ujjain-india",
-    "name": "Ujjain",
-    "nameHi": "",
-    "state": "Madhya Pradesh",
-    "district": "Ujjain",
-    "population": 515215,
-    "literacy": 85.55,
-    "pin": "456001",
-    "lat": 23.182777777,
-    "lon": 75.777222222
   },
   {
     "slug": "jhansi-india",
@@ -9168,18 +8760,6 @@
     "lon": 85.016666666
   },
   {
-    "slug": "jalgaon-india",
-    "name": "Jalgaon",
-    "nameHi": "",
-    "state": "Maharashtra",
-    "district": "Jalgaon",
-    "population": 460468,
-    "literacy": 88,
-    "pin": "425001",
-    "lat": 21.016666666,
-    "lon": 75.566666666
-  },
-  {
     "slug": "kurnool-india",
     "name": "Kurnool",
     "nameHi": "",
@@ -9190,30 +8770,6 @@
     "pin": "518001",
     "lat": 15.822222222,
     "lon": 78.035
-  },
-  {
-    "slug": "udaipur-india",
-    "name": "Udaipur",
-    "nameHi": "",
-    "state": "Rajasthan",
-    "district": "Udaipur",
-    "population": 451100,
-    "literacy": 77.7,
-    "pin": "313001",
-    "lat": 24.583333333,
-    "lon": 73.683333333
-  },
-  {
-    "slug": "maheshtala-india",
-    "name": "Maheshtala",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "South 24 Parganas",
-    "population": 448317,
-    "literacy": 82.02,
-    "pin": "700140",
-    "lat": 22.5060294,
-    "lon": 88.2501665
   },
   {
     "slug": "sangli-india",
@@ -9250,18 +8806,6 @@
     "pin": "444001",
     "lat": 20.733333333,
     "lon": 77
-  },
-  {
-    "slug": "rajpur-sonarpur-india",
-    "name": "Rajpur Sonarpur",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "South 24 Parganas",
-    "population": 424368,
-    "literacy": 89.47,
-    "pin": "700149",
-    "lat": 22.4408748,
-    "lon": 88.4246368
   },
   {
     "slug": "bongaigaon",
@@ -9322,18 +8866,6 @@
     "pin": "583101",
     "lat": 15.15,
     "lon": 76.933333333
-  },
-  {
-    "slug": "bhagalpur-india",
-    "name": "Bhagalpur",
-    "nameHi": "",
-    "state": "Bihar",
-    "district": "Bhagalpur",
-    "population": 410210,
-    "literacy": 63,
-    "pin": "812001",
-    "lat": 25.244444444,
-    "lon": 86.971944444
   },
   {
     "slug": "patiala-india",
@@ -9480,18 +9012,6 @@
     "lon": 74.7775
   },
   {
-    "slug": "rohtak-india",
-    "name": "Rohtak",
-    "nameHi": "",
-    "state": "Haryana",
-    "district": "Rohtak",
-    "population": 374292,
-    "literacy": 80.22,
-    "pin": "124001",
-    "lat": 28.9,
-    "lon": 76.566666666
-  },
-  {
     "slug": "bilaspur-india",
     "name": "Bilaspur",
     "nameHi": "",
@@ -9528,30 +9048,6 @@
     "lon": 74.640833333
   },
   {
-    "slug": "brahmapur-india",
-    "name": "Brahmapur",
-    "nameHi": "",
-    "state": "Odisha",
-    "district": "Ganjam",
-    "population": 355823,
-    "literacy": 87.04,
-    "pin": "760001",
-    "lat": 19.32,
-    "lon": 84.78
-  },
-  {
-    "slug": "ahilyanagar-india",
-    "name": "Ahilyanagar",
-    "nameHi": "",
-    "state": "Maharashtra",
-    "district": "Ahilyanagar",
-    "population": 350859,
-    "literacy": 77,
-    "pin": "414001",
-    "lat": 19.083333333,
-    "lon": 74.733333333
-  },
-  {
     "slug": "kadapa-india",
     "name": "Kadapa",
     "nameHi": "",
@@ -9562,18 +9058,6 @@
     "pin": "516001",
     "lat": 14.466666666,
     "lon": 78.816666666
-  },
-  {
-    "slug": "rajahmundry-india",
-    "name": "Rajahmundry",
-    "nameHi": "",
-    "state": "Andhra Pradesh",
-    "district": "East Godavari",
-    "population": 341831,
-    "literacy": 81,
-    "pin": "533101",
-    "lat": 16.983333333,
-    "lon": 81.783333333
   },
   {
     "slug": "khajuraho",
@@ -9612,18 +9096,6 @@
     "lon": 85.52951
   },
   {
-    "slug": "alwar-india",
-    "name": "Alwar",
-    "nameHi": "",
-    "state": "Rajasthan",
-    "district": "Alwar",
-    "population": 341422,
-    "literacy": 79.8,
-    "pin": "301001",
-    "lat": 27.566666666,
-    "lon": 76.616666666
-  },
-  {
     "slug": "muzaffarpur-india",
     "name": "Muzaffarpur",
     "nameHi": "",
@@ -9646,18 +9118,6 @@
     "pin": "700058",
     "lat": 22.67,
     "lon": 88.37
-  },
-  {
-    "slug": "vijayapura-india",
-    "name": "Vijayapura",
-    "nameHi": "",
-    "state": "Karnataka",
-    "district": "Vijayapura",
-    "population": 327427,
-    "literacy": 79.5,
-    "pin": "586101",
-    "lat": 16.82442,
-    "lon": 75.71537
   },
   {
     "slug": "junagadh-india",
@@ -9792,18 +9252,6 @@
     "lon": 79.7737
   },
   {
-    "slug": "aizawl-india",
-    "name": "Aizawl",
-    "nameHi": "",
-    "state": "Mizoram",
-    "district": "Aizawl",
-    "population": 293416,
-    "literacy": 97.89,
-    "pin": "796001",
-    "lat": 23.733333333,
-    "lon": 92.716666666
-  },
-  {
     "slug": "bally",
     "name": "Bally",
     "nameHi": "",
@@ -9814,18 +9262,6 @@
     "pin": "711201",
     "lat": 22.65,
     "lon": 88.34
-  },
-  {
-    "slug": "gandhinagar-india",
-    "name": "Gandhinagar",
-    "nameHi": "",
-    "state": "Gujarat",
-    "district": "Gandhinagar",
-    "population": 292167,
-    "literacy": 84.4,
-    "pin": "",
-    "lat": 23.223,
-    "lon": 72.65
   },
   {
     "slug": "farrukhabad-india",
@@ -9850,42 +9286,6 @@
     "pin": "505001",
     "lat": 18.43554,
     "lon": 79.13371
-  },
-  {
-    "slug": "ichalkaranji-india",
-    "name": "Ichalkaranji",
-    "nameHi": "",
-    "state": "Maharashtra",
-    "district": "Kolhapur",
-    "population": 287570,
-    "literacy": 86.8,
-    "pin": "416115",
-    "lat": 16.7,
-    "lon": 74.47
-  },
-  {
-    "slug": "tirupati-india",
-    "name": "Tirupati",
-    "nameHi": "",
-    "state": "Andhra Pradesh",
-    "district": "Tirupati",
-    "population": 287482,
-    "literacy": 85.22,
-    "pin": "517501",
-    "lat": 13.65,
-    "lon": 79.42
-  },
-  {
-    "slug": "bathinda-india",
-    "name": "Bathinda",
-    "nameHi": "",
-    "state": "Punjab",
-    "district": "Bathinda",
-    "population": 285813,
-    "literacy": 82.84,
-    "pin": "151001",
-    "lat": 30.213333333,
-    "lon": 74.951944444
   },
   {
     "slug": "dandeli",
@@ -9936,18 +9336,6 @@
     "lon": 75.883333333
   },
   {
-    "slug": "satna-india",
-    "name": "Satna",
-    "nameHi": "",
-    "state": "Madhya Pradesh",
-    "district": "Satna",
-    "population": 280222,
-    "literacy": 72.26,
-    "pin": "485001",
-    "lat": 24.598351185,
-    "lon": 80.828125281
-  },
-  {
     "slug": "barasat-india",
     "name": "Barasat",
     "nameHi": "",
@@ -9996,18 +9384,6 @@
     "lon": 74.28
   },
   {
-    "slug": "durg-india",
-    "name": "Durg",
-    "nameHi": "",
-    "state": "Chhattisgarh",
-    "district": "Durg",
-    "population": 268806,
-    "literacy": 79.69,
-    "pin": "491001",
-    "lat": 21.19,
-    "lon": 81.28
-  },
-  {
     "slug": "ananthapuram",
     "name": "Ananthapuram",
     "nameHi": "",
@@ -10018,30 +9394,6 @@
     "pin": "515001",
     "lat": 14.683333333,
     "lon": 77.6
-  },
-  {
-    "slug": "latur-india",
-    "name": "Latur",
-    "nameHi": "",
-    "state": "Maharashtra",
-    "district": "Latur",
-    "population": 266955,
-    "literacy": 78.5,
-    "pin": "",
-    "lat": 18.4,
-    "lon": 76.583333333
-  },
-  {
-    "slug": "imphal-india",
-    "name": "Imphal",
-    "nameHi": "",
-    "state": "Manipur",
-    "district": "Imphal West",
-    "population": 264986,
-    "literacy": 86.7,
-    "pin": "795001",
-    "lat": 24.82,
-    "lon": 93.95
   },
   {
     "slug": "amalner",
@@ -10104,18 +9456,6 @@
     "lon": 82.55
   },
   {
-    "slug": "narnaul-india",
-    "name": "Narnaul",
-    "nameHi": "",
-    "state": "Haryana",
-    "district": "Mahendragarh",
-    "population": 252786,
-    "literacy": 70,
-    "pin": "123001",
-    "lat": 28.044444444,
-    "lon": 76.108333333
-  },
-  {
     "slug": "godavarikhani",
     "name": "Godavarikhani",
     "nameHi": "",
@@ -10126,18 +9466,6 @@
     "pin": "505209",
     "lat": 18.751891666,
     "lon": 79.513311111
-  },
-  {
-    "slug": "bharatpur-india",
-    "name": "Bharatpur",
-    "nameHi": "",
-    "state": "Rajasthan",
-    "district": "Bharatpur",
-    "population": 252342,
-    "literacy": 70.1,
-    "pin": "321001",
-    "lat": 27.217222222,
-    "lon": 77.49
   },
   {
     "slug": "begusarai-india",
@@ -10162,18 +9490,6 @@
     "pin": "110001",
     "lat": 28.613888888,
     "lon": 77.208888888
-  },
-  {
-    "slug": "sri-ganganagar-india",
-    "name": "Sri Ganganagar",
-    "nameHi": "",
-    "state": "Rajasthan",
-    "district": "Sri Ganganagar",
-    "population": 249914,
-    "literacy": 70.25,
-    "pin": "335001",
-    "lat": 29.92,
-    "lon": 73.875
   },
   {
     "slug": "north-dum-dum",
@@ -10308,18 +9624,6 @@
     "lon": 73.323333333
   },
   {
-    "slug": "silchar-india",
-    "name": "Silchar",
-    "nameHi": "",
-    "state": "Assam",
-    "district": "Cachar",
-    "population": 228985,
-    "literacy": 80.36,
-    "pin": "788001",
-    "lat": 24.816666666,
-    "lon": 92.8
-  },
-  {
     "slug": "vizianagaram-india",
     "name": "Vizianagaram",
     "nameHi": "",
@@ -10342,18 +9646,6 @@
     "pin": "387001",
     "lat": 22.7,
     "lon": 72.87
-  },
-  {
-    "slug": "thanjavur-india",
-    "name": "Thanjavur",
-    "nameHi": "",
-    "state": "Tamil Nadu",
-    "district": "Thanjavur",
-    "population": 222943,
-    "literacy": 82.64,
-    "pin": "",
-    "lat": 10.787,
-    "lon": 79.137806
   },
   {
     "slug": "suratgarh",
@@ -10428,18 +9720,6 @@
     "lon": 81.318611111
   },
   {
-    "slug": "siliguri-india",
-    "name": "Siliguri",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "Darjeeling",
-    "population": 218718,
-    "literacy": 80.89,
-    "pin": "734001",
-    "lat": 26.72,
-    "lon": 88.42
-  },
-  {
     "slug": "naihati-india",
     "name": "Naihati",
     "nameHi": "",
@@ -10450,54 +9730,6 @@
     "pin": "743165",
     "lat": 22.89,
     "lon": 88.42
-  },
-  {
-    "slug": "munger-india",
-    "name": "Munger",
-    "nameHi": "",
-    "state": "Bihar",
-    "district": "Munger",
-    "population": 213303,
-    "literacy": 73.3,
-    "pin": "811201",
-    "lat": 25.381,
-    "lon": 86.465
-  },
-  {
-    "slug": "kharagpur-india",
-    "name": "Kharagpur",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "Paschim Medinipur",
-    "population": 207604,
-    "literacy": 82.6,
-    "pin": "721301",
-    "lat": 22.330239,
-    "lon": 87.323653
-  },
-  {
-    "slug": "dindigul-india",
-    "name": "Dindigul",
-    "nameHi": "",
-    "state": "Tamil Nadu",
-    "district": "Dindigul",
-    "population": 207327,
-    "literacy": 81.33,
-    "pin": "624001",
-    "lat": 10.362,
-    "lon": 77.973611111
-  },
-  {
-    "slug": "shimla-india",
-    "name": "Shimla",
-    "nameHi": "",
-    "state": "Himachal Pradesh",
-    "district": "Shimla",
-    "population": 206575,
-    "literacy": 83.68,
-    "pin": "171001",
-    "lat": 31.103333333,
-    "lon": 77.172222222
   },
   {
     "slug": "nangloi-jat-india",
@@ -10584,30 +9816,6 @@
     "lon": 81.103055555
   },
   {
-    "slug": "deoghar-india",
-    "name": "Deoghar",
-    "nameHi": "",
-    "state": "Jharkhand",
-    "district": "Deoghar",
-    "population": 203116,
-    "literacy": 81.45,
-    "pin": "814112",
-    "lat": 24.48,
-    "lon": 86.7
-  },
-  {
-    "slug": "puri-india",
-    "name": "Puri",
-    "nameHi": "",
-    "state": "Odisha",
-    "district": "Puri",
-    "population": 201026,
-    "literacy": 84.67,
-    "pin": "752001",
-    "lat": 19.8,
-    "lon": 85.816666666
-  },
-  {
     "slug": "haldia-india",
     "name": "Haldia",
     "nameHi": "",
@@ -10630,30 +9838,6 @@
     "pin": "518501",
     "lat": 15.48,
     "lon": 78.48
-  },
-  {
-    "slug": "amroha-india",
-    "name": "Amroha",
-    "nameHi": "",
-    "state": "Uttar Pradesh",
-    "district": "Amroha",
-    "population": 198471,
-    "literacy": 63.84,
-    "pin": "244221",
-    "lat": 28.9044,
-    "lon": 78.4675
-  },
-  {
-    "slug": "chakradharpur-india",
-    "name": "Chakradharpur",
-    "nameHi": "",
-    "state": "Jharkhand",
-    "district": "West Singhbhum",
-    "population": 197953,
-    "literacy": 76.5,
-    "pin": "833102",
-    "lat": 22.7,
-    "lon": 85.63
   },
   {
     "slug": "bhiwani-india",
@@ -10716,18 +9900,6 @@
     "lon": 80.15
   },
   {
-    "slug": "madhyamgram-india",
-    "name": "Madhyamgram",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "North 24 Parganas",
-    "population": 196127,
-    "literacy": 84,
-    "pin": "700129",
-    "lat": 22.7,
-    "lon": 88.45
-  },
-  {
     "slug": "berhampore",
     "name": "Berhampore",
     "nameHi": "",
@@ -10776,18 +9948,6 @@
     "lon": 78.948055555
   },
   {
-    "slug": "bhuj-india",
-    "name": "Bhuj",
-    "nameHi": "",
-    "state": "Gujarat",
-    "district": "Kutch",
-    "population": 188236,
-    "literacy": 79,
-    "pin": "370001",
-    "lat": 23.25,
-    "lon": 69.67
-  },
-  {
     "slug": "bahraich-india",
     "name": "Bahraich",
     "nameHi": "",
@@ -10810,18 +9970,6 @@
     "pin": "384001",
     "lat": 23.6,
     "lon": 72.4
-  },
-  {
-    "slug": "adoni-india",
-    "name": "Adoni",
-    "nameHi": "",
-    "state": "Andhra Pradesh",
-    "district": "Kurnool",
-    "population": 184625,
-    "literacy": 62.17,
-    "pin": "518301",
-    "lat": 15.63,
-    "lon": 77.28
   },
   {
     "slug": "boisar",
@@ -10884,30 +10032,6 @@
     "lon": 75.2028
   },
   {
-    "slug": "serampore-india",
-    "name": "Serampore",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "Hooghly",
-    "population": 181842,
-    "literacy": 85.34,
-    "pin": "712201",
-    "lat": 22.75,
-    "lon": 88.34
-  },
-  {
-    "slug": "jaunpur-india",
-    "name": "Jaunpur",
-    "nameHi": "",
-    "state": "Uttar Pradesh",
-    "district": "Jaunpur",
-    "population": 180362,
-    "literacy": 73.66,
-    "pin": "222001",
-    "lat": 25.753611111,
-    "lon": 82.686944444
-  },
-  {
     "slug": "madanapalle-india",
     "name": "Madanapalle",
     "nameHi": "",
@@ -10966,18 +10090,6 @@
     "pin": "831013",
     "lat": 22.7808,
     "lon": 86.1522
-  },
-  {
-    "slug": "cuddalore-india",
-    "name": "Cuddalore",
-    "nameHi": "",
-    "state": "Tamil Nadu",
-    "district": "Cuddalore",
-    "population": 173676,
-    "literacy": 83.2,
-    "pin": "607001",
-    "lat": 11.75,
-    "lon": 79.75
   },
   {
     "slug": "roha",
@@ -11040,42 +10152,6 @@
     "lon": 80.35
   },
   {
-    "slug": "gadag-betageri-india",
-    "name": "Gadag-Betageri",
-    "nameHi": "",
-    "state": "Karnataka",
-    "district": "Gadag",
-    "population": 172813,
-    "literacy": 75,
-    "pin": "582101",
-    "lat": 15.416666666,
-    "lon": 75.616666666
-  },
-  {
-    "slug": "bidar-india",
-    "name": "Bidar",
-    "nameHi": "",
-    "state": "Karnataka",
-    "district": "Bidar",
-    "population": 172298,
-    "literacy": 70.5,
-    "pin": "585401",
-    "lat": 17.9,
-    "lon": 77.55
-  },
-  {
-    "slug": "machilipatnam-india",
-    "name": "Machilipatnam",
-    "nameHi": "",
-    "state": "Andhra Pradesh",
-    "district": "Krishna",
-    "population": 169892,
-    "literacy": 75.25,
-    "pin": "521001",
-    "lat": 16.166666666,
-    "lon": 81.133333333
-  },
-  {
     "slug": "medinipur-india",
     "name": "Medinipur",
     "nameHi": "",
@@ -11086,18 +10162,6 @@
     "pin": "721101",
     "lat": 22.433333333,
     "lon": 87.333333333
-  },
-  {
-    "slug": "chandannagar-india",
-    "name": "Chandannagar",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "Hooghly",
-    "population": 166867,
-    "literacy": 86.99,
-    "pin": "712136",
-    "lat": 22.8670577,
-    "lon": 88.3674112
   },
   {
     "slug": "udupi-india",
@@ -11208,30 +10272,6 @@
     "lon": 78.55
   },
   {
-    "slug": "moga-india",
-    "name": "Moga",
-    "nameHi": "",
-    "state": "Punjab",
-    "district": "Moga",
-    "population": 163397,
-    "literacy": 70.68,
-    "pin": "142001",
-    "lat": 30.816666666,
-    "lon": 75.17
-  },
-  {
-    "slug": "godhra-india",
-    "name": "Godhra",
-    "nameHi": "",
-    "state": "Gujarat",
-    "district": "Panchmahal",
-    "population": 161925,
-    "literacy": 72.23,
-    "pin": "389001",
-    "lat": 22.777222222,
-    "lon": 73.620277777
-  },
-  {
     "slug": "chittoor-india",
     "name": "Chittoor",
     "nameHi": "",
@@ -11278,18 +10318,6 @@
     "pin": "",
     "lat": 25.88,
     "lon": 86.6
-  },
-  {
-    "slug": "vidisha-india",
-    "name": "Vidisha",
-    "nameHi": "",
-    "state": "Madhya Pradesh",
-    "district": "Vidisha",
-    "population": 155959,
-    "literacy": 86.88,
-    "pin": "464001",
-    "lat": 23.5239,
-    "lon": 77.8061
   },
   {
     "slug": "tanuku",
@@ -11412,30 +10440,6 @@
     "lon": 88.766666666
   },
   {
-    "slug": "jorhat-india",
-    "name": "Jorhat",
-    "nameHi": "",
-    "state": "Assam",
-    "district": "Jorhat",
-    "population": 153249,
-    "literacy": 82.15,
-    "pin": "785001",
-    "lat": 26.75751,
-    "lon": 94.20306
-  },
-  {
-    "slug": "krishnanagar-india",
-    "name": "Krishnanagar",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "Nadia",
-    "population": 153062,
-    "literacy": 86.5,
-    "pin": "741101",
-    "lat": 23.4,
-    "lon": 88.5
-  },
-  {
     "slug": "barrackpore",
     "name": "Barrackpore",
     "nameHi": "",
@@ -11520,30 +10524,6 @@
     "lon": 74.320277777
   },
   {
-    "slug": "erode-india",
-    "name": "Erode",
-    "nameHi": "",
-    "state": "Tamil Nadu",
-    "district": "Erode",
-    "population": 151184,
-    "literacy": 88.3,
-    "pin": "638001",
-    "lat": 11.340833333,
-    "lon": 77.717222222
-  },
-  {
-    "slug": "nagda-india",
-    "name": "Nagda",
-    "nameHi": "",
-    "state": "Madhya Pradesh",
-    "district": "Ujjain",
-    "population": 148000,
-    "literacy": 80,
-    "pin": "456335",
-    "lat": 23.4561,
-    "lon": 75.4124
-  },
-  {
     "slug": "habra-india",
     "name": "Habra",
     "nameHi": "",
@@ -11578,18 +10558,6 @@
     "pin": "431122",
     "lat": 18.9904059,
     "lon": 75.7542291
-  },
-  {
-    "slug": "mohali-india",
-    "name": "Mohali",
-    "nameHi": "",
-    "state": "Punjab",
-    "district": "Sahibzada Ajit Singh Nagar",
-    "population": 146213,
-    "literacy": 83.8,
-    "pin": "160055",
-    "lat": 30.719444444,
-    "lon": 76.718055555
   },
   {
     "slug": "etah-india",
@@ -11650,30 +10618,6 @@
     "pin": "606601",
     "lat": 12.25,
     "lon": 79.08333333
-  },
-  {
-    "slug": "giridih-india",
-    "name": "Giridih",
-    "nameHi": "",
-    "state": "Jharkhand",
-    "district": "Giridih",
-    "population": 143529,
-    "literacy": 73.12,
-    "pin": "815301",
-    "lat": 24.18138889,
-    "lon": 86.31083333
-  },
-  {
-    "slug": "shillong-india",
-    "name": "Shillong",
-    "nameHi": "",
-    "state": "Meghalaya",
-    "district": "East Khasi Hills",
-    "population": 143229,
-    "literacy": 86.82,
-    "pin": "793001",
-    "lat": 25.574444444,
-    "lon": 91.878888888
   },
   {
     "slug": "bhimavaram-india",
@@ -11880,18 +10824,6 @@
     "lon": 74.316666666
   },
   {
-    "slug": "kanchrapara-india",
-    "name": "Kanchrapara",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "North 24 Parganas",
-    "population": 129576,
-    "literacy": 89.26,
-    "pin": "743145",
-    "lat": 22.94563,
-    "lon": 88.43322
-  },
-  {
     "slug": "deoria-uttar-pradesh",
     "name": "Deoria, Uttar Pradesh",
     "nameHi": "",
@@ -11976,18 +10908,6 @@
     "lon": 72.116666666
   },
   {
-    "slug": "jagdalpur-india",
-    "name": "Jagdalpur",
-    "nameHi": "",
-    "state": "Chhattisgarh",
-    "district": "Bastar",
-    "population": 125463,
-    "literacy": 86,
-    "pin": "494001",
-    "lat": 19.07,
-    "lon": 82.03
-  },
-  {
     "slug": "basirhat",
     "name": "Basirhat",
     "nameHi": "",
@@ -12010,30 +10930,6 @@
     "pin": "743134",
     "lat": 22.95,
     "lon": 88.42
-  },
-  {
-    "slug": "rishra-india",
-    "name": "Rishra",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "Hooghly",
-    "population": 124577,
-    "literacy": 83.6,
-    "pin": "712248",
-    "lat": 22.71,
-    "lon": 88.35
-  },
-  {
-    "slug": "dharmavaram-india",
-    "name": "Dharmavaram",
-    "nameHi": "",
-    "state": "Andhra Pradesh",
-    "district": "Sri Sathya Sai",
-    "population": 121874,
-    "literacy": 0.72,
-    "pin": "515671",
-    "lat": 14.4142,
-    "lon": 77.715
   },
   {
     "slug": "ashokenagar-kalyangarh",
@@ -12120,18 +11016,6 @@
     "lon": 83.566666666
   },
   {
-    "slug": "satara-india",
-    "name": "Satara",
-    "nameHi": "",
-    "state": "Maharashtra",
-    "district": "Satara",
-    "population": 120079,
-    "literacy": 82.87,
-    "pin": "415001",
-    "lat": 17.683333333,
-    "lon": 73.983333333
-  },
-  {
     "slug": "dabgram",
     "name": "Dabgram",
     "nameHi": "",
@@ -12190,30 +11074,6 @@
     "pin": "",
     "lat": 21.492777777,
     "lon": 86.933611111
-  },
-  {
-    "slug": "narmadapuram-india",
-    "name": "Narmadapuram",
-    "nameHi": "",
-    "state": "Madhya Pradesh",
-    "district": "Narmadapuram",
-    "population": 117988,
-    "literacy": 75.2,
-    "pin": "461001",
-    "lat": 22.75,
-    "lon": 77.72
-  },
-  {
-    "slug": "adilabad-india",
-    "name": "Adilabad",
-    "nameHi": "",
-    "state": "Telangana",
-    "district": "Adilabad",
-    "population": 117167,
-    "literacy": 76.5,
-    "pin": "504001",
-    "lat": 19.669,
-    "lon": 78.53548
   },
   {
     "slug": "yavatmal-india",
@@ -12276,30 +11136,6 @@
     "lon": 88.37
   },
   {
-    "slug": "chittorgarh-india",
-    "name": "Chittorgarh",
-    "nameHi": "",
-    "state": "Rajasthan",
-    "district": "Chittorgarh",
-    "population": 116406,
-    "literacy": 66,
-    "pin": "312001",
-    "lat": 24.889444444,
-    "lon": 74.623888888
-  },
-  {
-    "slug": "narasaraopet-india",
-    "name": "Narasaraopet",
-    "nameHi": "",
-    "state": "Andhra Pradesh",
-    "district": "Palnadu",
-    "population": 116250,
-    "literacy": 70,
-    "pin": "522601",
-    "lat": 16.236,
-    "lon": 80.054
-  },
-  {
     "slug": "dum-dum-india",
     "name": "Dum Dum",
     "nameHi": "",
@@ -12358,30 +11194,6 @@
     "pin": "504208",
     "lat": 18.872080555,
     "lon": 79.447211111
-  },
-  {
-    "slug": "bangaon-india",
-    "name": "Bangaon",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "North 24 Parganas",
-    "population": 108864,
-    "literacy": 84,
-    "pin": "743235",
-    "lat": 23.0434655,
-    "lon": 88.8317765
-  },
-  {
-    "slug": "anantnag-india",
-    "name": "Anantnag",
-    "nameHi": "",
-    "state": "Jammu and Kashmir",
-    "district": "Anantnag",
-    "population": 108505,
-    "literacy": 62.67,
-    "pin": "192101",
-    "lat": 33.73,
-    "lon": 75.15
   },
   {
     "slug": "patancheru",
@@ -12516,18 +11328,6 @@
     "lon": 92.233782
   },
   {
-    "slug": "neyveli-india",
-    "name": "Neyveli",
-    "nameHi": "",
-    "state": "Tamil Nadu",
-    "district": "Cuddalore",
-    "population": 105687,
-    "literacy": 86.8,
-    "pin": "607801",
-    "lat": 11.6,
-    "lon": 79.48
-  },
-  {
     "slug": "miryalaguda-india",
     "name": "Miryalaguda",
     "nameHi": "",
@@ -12576,18 +11376,6 @@
     "lon": 77.39364
   },
   {
-    "slug": "tadepalligudem-india",
-    "name": "Tadepalligudem",
-    "nameHi": "",
-    "state": "Andhra Pradesh",
-    "district": "West Godavari",
-    "population": 104032,
-    "literacy": 74.32,
-    "pin": "534101",
-    "lat": 16.81,
-    "lon": 81.527
-  },
-  {
     "slug": "bansberia",
     "name": "Bansberia",
     "nameHi": "",
@@ -12624,18 +11412,6 @@
     "lon": 84.987222222
   },
   {
-    "slug": "nagapattinam-india",
-    "name": "Nagapattinam",
-    "nameHi": "",
-    "state": "Tamil Nadu",
-    "district": "Nagapattinam",
-    "population": 102905,
-    "literacy": 83.3,
-    "pin": "611001",
-    "lat": 10.766666666,
-    "lon": 79.833333333
-  },
-  {
     "slug": "aurangabad-590550",
     "name": "Aurangabad",
     "nameHi": "",
@@ -12658,18 +11434,6 @@
     "pin": "144601",
     "lat": 31.38,
     "lon": 75.381111111
-  },
-  {
-    "slug": "bhadreswar-india",
-    "name": "Bhadreswar",
-    "nameHi": "",
-    "state": "West Bengal",
-    "district": "Hooghly",
-    "population": 101477,
-    "literacy": 78.5,
-    "pin": "712124",
-    "lat": 22.82,
-    "lon": 88.35
   },
   {
     "slug": "chilakaluripet",
@@ -12742,18 +11506,6 @@
     "pin": "741235",
     "lat": 22.975,
     "lon": 88.434444444
-  },
-  {
-    "slug": "tezpur-india",
-    "name": "Tezpur",
-    "nameHi": "",
-    "state": "Assam",
-    "district": "Sonitpur",
-    "population": 100437,
-    "literacy": 89.14,
-    "pin": "784001",
-    "lat": 26.62,
-    "lon": 92.79
   },
   {
     "slug": "gangtok-india",
