@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:59:19.212Z",
+  "generatedAt": "2026-12-22T07:11:15.620Z",
   "count": 1178,
   "cities": {
     "abohar": {
@@ -1880,7 +1880,7 @@
     "ghaziabad": {
       "name": "Ghaziabad",
       "url": "https://bharatdn.com/city/ghaziabad/",
-      "population": 1648643
+      "population": 1636069
     },
     "ghaziabad-india": {
       "name": "Ghaziabad",
@@ -3625,7 +3625,7 @@
     "moradabad": {
       "name": "Moradabad",
       "url": "https://bharatdn.com/city/moradabad/",
-      "population": 887871
+      "population": 889810
     },
     "moradabad-india": {
       "name": "Moradabad",
@@ -4545,7 +4545,7 @@
     "rajkot": {
       "name": "Rajkot",
       "url": "https://bharatdn.com/city/rajkot/",
-      "population": 1286678
+      "population": 1390933
     },
     "rajkot-india": {
       "name": "Rajkot",
