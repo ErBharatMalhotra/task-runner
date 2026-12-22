@@ -223,12 +223,8 @@ footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:44px
 {"@context":"https://schema.org","@type":"Article","headline":"Surat City Guide — Population, Weather, Hidden Places & Facts","datePublished":"2026-09-26","dateModified":"2026-12-21","author":{"@type":"Organization","name":"Bharat Digital Network"},"publisher":{"@type":"Organization","name":"Bharat Digital Network","url":"https://bharatdn.com/"},"mainEntityOfPage":"https://bharatdn.com/city/surat/","description":"Live weather, Census 2011 facts, industries, hidden places and cost of living for Surat, Gujarat."}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Why is Surat famous?","acceptedAnswer":{"@type":"Answer","text":"The diamond capital polishing most of the world’s stones, the silk and synthetic textile mills, the Tapi riverfront and Surti food."}},
-{"@type":"Question","name":"What is the population of Surat?","acceptedAnswer":{"@type":"Answer","text":"The Census 2011 municipal corporation population of Surat was 44,67,797."}},
-{"@type":"Question","name":"What are the places to visit there?","acceptedAnswer":{"@type":"Answer","text":"Surat Castle, Dutch Cemetery and Garden, Dumas beach and Gopi Talav — with Ubhrat, Bardoli and Saputara close."}},
-{"@type":"Question","name":"How do I reach Surat?","acceptedAnswer":{"@type":"Answer","text":"Surat (ST) on the Western Railway, Surat airport (STV) ~25 km, and the Mumbai–Ahmedabad highway and rail corridor."}}]}
-</script>
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is Surat famous?","acceptedAnswer":{"@type":"Answer","text":"The diamond capital polishing most of the world’s stones, the silk and synthetic textile mills, the Tapi riverfront and Surti food."}},{"@type":"Question","name":"What are the places to visit there?","acceptedAnswer":{"@type":"Answer","text":"Surat Castle, Dutch Cemetery and Garden, Dumas beach and Gopi Talav — with Ubhrat, Bardoli and Saputara close."}},{"@type":"Question","name":"How do I reach Surat?","acceptedAnswer":{"@type":"Answer","text":"Surat (ST) on the Western Railway, Surat airport (STV) ~25 km, and the Mumbai–Ahmedabad highway and rail corridor."}}]}
+  </script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -262,7 +258,7 @@ footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:44px
   <p class="fresh" style="margin:12px 0 0;font-family:var(--font-mono);font-size:.78rem;color:var(--green)"><span aria-hidden="true">●</span> <!--live:month-->Updated November 2026<!--/live:month--></p>
 
   <div class="chips">
-    <span class="chip">Population <b>44,67,797</b> <span style="color:var(--dim)">(Census 2011)</span></span>
+    
     <span class="chip">PIN <b>395001</b></span>
     <span class="chip">STD <b>0261</b></span>
     <span class="chip">Coordinates <b>21.1702, 72.8311</b></span>
@@ -315,7 +311,7 @@ footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:44px
   </div>
 
   <!-- city-source-note --><p class="note">Source verification is pending.</p>
-  <!-- FAST FACTS -->
+  <!-- FAST FACTS --><!-- city-field-review --><p class="note">Some figures are withheld pending source verification.</p>
   <div class="section-head"><h2>Fast facts</h2></div>
   <div class="grid g2">
     <div class="card" style="padding:6px 6px 6px">
@@ -355,7 +351,7 @@ footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:44px
 
   <!-- DEMOGRAPHICS -->
   <div class="section-head"><h2>Demographics · Census 2011</h2><p>Municipal corporation boundaries.</p></div>
-  <div class="grid g4"><div class="card"><div class="mono">City population</div><div class="stat">44,67,797</div><p>2011 municipal corporation</p></div></div>
+  <div class="grid g4"></div>
   <p class="note">Source: <a href="https://censusindia.gov.in/nada/index.php/catalog/42559">Census of India, 2011 Primary Census Abstract</a>. State 24, district 492, town 802629.</p>
 
   <!-- HIDDEN PLACES -->
@@ -432,7 +428,7 @@ footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:44px
   <!-- FAQ -->
   <div class="section-head" id="faq"><h2>FAQ</h2></div>
   <div class="faq"><h3>Why is Surat famous?</h3><p>The diamond capital polishing most of the world’s stones, the silk and synthetic textile mills, the Tapi riverfront and Surti food.</p></div>
-  <div class="faq"><h3>What is the population of Surat?</h3><p>The Census 2011 municipal corporation population of Surat was 44,67,797.</p></div>
+  
   <div class="faq"><h3>What are the places to visit there?</h3><p>Surat Castle, Dutch Cemetery and Garden, Dumas beach and Gopi Talav — with Ubhrat, Bardoli and Saputara close.</p></div>
   <div class="faq"><h3>How do I reach Surat?</h3><p>Surat (ST) on the Western Railway, Surat airport (STV) ~25 km, and the Mumbai–Ahmedabad highway and rail corridor.</p></div>
 
@@ -453,12 +449,12 @@ footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:44px
 <script>
 (function(){
  var L={"units":["km","mi"],"bigger":"bigger","smaller":"smaller","err":"Could not find that place — try a better-known name."};
- var SELF={"name":"Surat","pop":4467797};
+ var SELF={"name":"Surat","pop":null};
  var el=document.getElementById("exploreMore");
  var lat=parseFloat(el.getAttribute("data-lat")),lon=parseFloat(el.getAttribute("data-lon"));
  function hv(a,b,c,d){var R=6371,r=Math.PI/180,dLa=(c-a)*r,dLo=(d-b)*r;var h=Math.sin(dLa/2)*Math.sin(dLa/2)+Math.cos(a*r)*Math.cos(c*r)*Math.sin(dLo/2)*Math.sin(dLo/2);return 2*R*Math.asin(Math.sqrt(h))}
  function fmt(km){if(km<1)return"<1 "+L.units[0];if(km<1000)return Math.round(km)+" "+L.units[0];return Math.round(km*0.621371)+" "+L.units[1]}
- function fmtIN(n){return Number(n).toLocaleString("en-IN")}
+ function fmtIN(n){return n==null?"—":Number(n).toLocaleString("en-IN")}
  el.querySelectorAll(".exp-tab").forEach(function(t){t.addEventListener("click",function(){
   el.querySelectorAll(".exp-tab").forEach(function(x){x.classList.remove("on");x.setAttribute("aria-selected","false")});
   t.classList.add("on");t.setAttribute("aria-selected","true");
@@ -473,7 +469,8 @@ footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:44px
   document.getElementById("expNearby").innerHTML=near.map(function(c){
    return '<a class="exp-item" href="/city/'+c.slug+'/\"><b>'+c.name+'</b><span class="exp-d">'+fmt(c.km)+'</span><small>'+c.state+'</small></a>';
   }).join("");
-  var others=cities.filter(function(c){return c.pop>0});
+  if(!SELF.pop){document.getElementById("expCompare").textContent="—";return;}
+    var others=cities.filter(function(c){return c.pop>0});
   var bigger=others.filter(function(c){return c.pop>SELF.pop}).sort(function(a,b){return b.pop-a.pop}).slice(0,3);
   var smaller=others.filter(function(c){return c.pop<SELF.pop}).sort(function(a,b){return b.pop-a.pop}).slice(0,3);
   var maxPop=SELF.pop;bigger.concat(smaller).forEach(function(c){if(c.pop>maxPop)maxPop=c.pop});

@@ -522,7 +522,7 @@ footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:44px
  var lat=parseFloat(el.getAttribute("data-lat")),lon=parseFloat(el.getAttribute("data-lon"));
  function hv(a,b,c,d){var R=6371,r=Math.PI/180,dLa=(c-a)*r,dLo=(d-b)*r;var h=Math.sin(dLa/2)*Math.sin(dLa/2)+Math.cos(a*r)*Math.cos(c*r)*Math.sin(dLo/2)*Math.sin(dLo/2);return 2*R*Math.asin(Math.sqrt(h))}
  function fmt(km){if(km<1)return"<1 "+L.units[0];if(km<1000)return Math.round(km)+" "+L.units[0];return Math.round(km*0.621371)+" "+L.units[1]}
- function fmtIN(n){return Number(n).toLocaleString("en-IN")}
+ function fmtIN(n){return n==null?"—":Number(n).toLocaleString("en-IN")}
  el.querySelectorAll(".exp-tab").forEach(function(t){t.addEventListener("click",function(){
   el.querySelectorAll(".exp-tab").forEach(function(x){x.classList.remove("on");x.setAttribute("aria-selected","false")});
   t.classList.add("on");t.setAttribute("aria-selected","true");
