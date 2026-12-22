@@ -1903,7 +1903,7 @@
     "district": "Udupi",
     "population": null,
     "literacy": 86.2,
-    "pin": "",
+    "pin": "576101",
     "lat": 13.33467,
     "lon": 74.74617
   },
@@ -2815,7 +2815,7 @@
     "district": "Chittoor",
     "population": null,
     "literacy": 70,
-    "pin": "",
+    "pin": "517001",
     "lat": 13.21055,
     "lon": 79.0956
   },
@@ -3175,7 +3175,7 @@
     "district": "Pudukkottai",
     "population": 117630,
     "literacy": 91.35,
-    "pin": "",
+    "pin": "622001",
     "lat": 10.38128,
     "lon": 78.82141
   },
@@ -4327,7 +4327,7 @@
     "district": "Paschim Bardhaman",
     "population": 305405,
     "literacy": 76,
-    "pin": "",
+    "pin": "713343",
     "lat": 23.73166,
     "lon": 86.84372
   },
@@ -4471,7 +4471,7 @@
     "district": "Shivamogga",
     "population": 322650,
     "literacy": 82.46,
-    "pin": "",
+    "pin": "577201",
     "lat": 13.93157,
     "lon": 75.56791
   },
@@ -4735,7 +4735,7 @@
     "district": "Mau",
     "population": 246050,
     "literacy": 70,
-    "pin": "",
+    "pin": "275101",
     "lat": 25.94167,
     "lon": 83.56111
   },
@@ -4831,7 +4831,7 @@
     "district": "Tumakuru",
     "population": 307359,
     "literacy": 77.2,
-    "pin": "",
+    "pin": "572101",
     "lat": 13.34136,
     "lon": 77.1022
   },
@@ -5887,7 +5887,7 @@
     "district": "Sahāranpur",
     "population": null,
     "literacy": 71.5,
-    "pin": "",
+    "pin": "247001",
     "lat": 29.9679,
     "lon": 77.54522
   },
@@ -6367,7 +6367,7 @@
     "district": "Jalpaiguri",
     "population": null,
     "literacy": 71.4,
-    "pin": "",
+    "pin": "735101",
     "lat": 26.51667,
     "lon": 88.73333
   },
@@ -7147,7 +7147,7 @@
     "district": "Bānda",
     "population": null,
     "literacy": 67,
-    "pin": "",
+    "pin": "210001",
     "lat": 25.47758,
     "lon": 80.33491
   },
@@ -9487,7 +9487,7 @@
     "district": "Sonbhadra",
     "population": 37855,
     "literacy": 66,
-    "pin": "",
+    "pin": "231216",
     "lat": 24.6886,
     "lon": 83.06784
   },
@@ -11227,7 +11227,7 @@
     "district": "Auraiya",
     "population": null,
     "literacy": 67,
-    "pin": "",
+    "pin": "206122",
     "lat": 26.46517,
     "lon": 79.50918
   },
@@ -12586,5 +12586,41 @@
     "pin": "621306",
     "lat": 10.60772,
     "lon": 78.42582
+  },
+  {
+    "slug": "manamadurai",
+    "name": "Manamadurai",
+    "nameHi": "",
+    "state": "Tamil Nadu",
+    "district": "Sivaganga",
+    "population": 32257,
+    "literacy": 86.82,
+    "pin": "",
+    "lat": 9.67318,
+    "lon": 78.47096
+  },
+  {
+    "slug": "dhone",
+    "name": "Dhone",
+    "nameHi": "",
+    "state": "Andhra Pradesh",
+    "district": "Nandyal",
+    "population": 59272,
+    "literacy": 69.8,
+    "pin": "518222",
+    "lat": 15.3952,
+    "lon": 77.8715
+  },
+  {
+    "slug": "savarkundla",
+    "name": "Savarkundla",
+    "nameHi": "",
+    "state": "Gujarat",
+    "district": "Amreli",
+    "population": 78354,
+    "literacy": 79.44,
+    "pin": "364515",
+    "lat": 21.33726,
+    "lon": 71.3035
   }
 ]
