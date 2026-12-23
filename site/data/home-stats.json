@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T07:42:38.945Z",
-  "cityGuides": 1181,
+  "generatedAt": "2026-12-23T10:38:47.275Z",
+  "cityGuides": 1184,
   "stateHubs": 34,
   "hubs": [
     {
@@ -132,8 +132,12 @@
   ],
   "activity": [
     {
-      "at": "2026-12-23T07:42:38.900Z",
+      "at": "2026-12-23T10:38:47.233Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
+    },
+    {
+      "at": "2026-12-23T00:00:00.000Z",
+      "title": "3 city guides published — mandapeta, brajarajnagar, sihor"
     },
     {
       "at": "2026-12-22T00:00:00.000Z",
@@ -150,24 +154,20 @@
     {
       "at": "2026-12-19T00:00:00.000Z",
       "title": "13 city guides published — simdega, dongargarh, rairangpur +10 more"
-    },
-    {
-      "at": "2026-12-18T00:00:00.000Z",
-      "title": "13 city guides published — chittaranjan, repalle, uran +10 more"
     }
   ],
   "digest": [
     {
       "tag": "Network",
       "tone": "red",
-      "title": "3 new city guides — Savarkundla, Dhone, Manamadurai",
-      "desc": "81 published in the last 7 days, each live-verified.",
-      "time": "yesterday"
+      "title": "3 new city guides — Mandapeta, Brajarajnagar, Sihor",
+      "desc": "84 published in the last 7 days, each live-verified.",
+      "time": "today"
     },
     {
       "tag": "Coverage",
       "tone": "blue",
-      "title": "1181 city guides · 34 state hubs live",
+      "title": "1184 city guides · 34 state hubs live",
       "desc": "18 portals on one backbone — news, jobs, exam prep, tools and coaching.",
       "time": "daily"
     },

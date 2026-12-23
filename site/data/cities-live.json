@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T07:42:38.229Z",
-  "count": 1181,
-  "shown": 1181,
+  "generatedAt": "2026-12-23T10:38:46.552Z",
+  "count": 1184,
+  "shown": 1184,
   "latest": {
-    "slug": "savarkundla",
-    "name": "Savarkundla",
-    "lat": 21.33726,
-    "lon": 71.3035,
-    "at": "2026-12-22T10:37:38.897Z"
+    "slug": "mandapeta",
+    "name": "Mandapeta",
+    "lat": 16.86254,
+    "lon": 81.92921,
+    "at": "2026-12-23T10:38:45.155Z"
   },
   "cities": [
     {
@@ -9081,6 +9081,16 @@
       "releasedAt": "2026-11-08T10:39:43.118Z"
     },
     {
+      "slug": "brajarajnagar",
+      "name": "Brajarajnagar",
+      "state": "Odisha",
+      "lat": 21.81667,
+      "lon": 83.91667,
+      "pop": 80403,
+      "tier": 3,
+      "releasedAt": "2026-12-23T10:38:45.052Z"
+    },
+    {
       "slug": "palwancha",
       "name": "Palwancha",
       "state": "Telangana",
@@ -10121,6 +10131,16 @@
       "releasedAt": "2026-10-27T09:14:47.331Z"
     },
     {
+      "slug": "mandapeta",
+      "name": "Mandapeta",
+      "state": "Andhra Pradesh",
+      "lat": 16.86254,
+      "lon": 81.92921,
+      "pop": 56063,
+      "tier": 3,
+      "releasedAt": "2026-12-23T10:38:45.155Z"
+    },
+    {
       "slug": "tirur",
       "name": "Tirur",
       "state": "Kerala",
@@ -10209,6 +10229,16 @@
       "pop": 55194,
       "tier": 3,
       "releasedAt": "2026-12-18T09:56:10.715Z"
+    },
+    {
+      "slug": "sihor",
+      "name": "Sihor",
+      "state": "Gujarat",
+      "lat": 21.71134,
+      "lon": 71.96179,
+      "pop": 54547,
+      "tier": 3,
+      "releasedAt": "2026-12-23T10:38:44.945Z"
     },
     {
       "slug": "madhepura",

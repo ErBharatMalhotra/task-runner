@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T07:42:38.733Z",
-  "count": 1181,
+  "generatedAt": "2026-12-23T10:38:47.075Z",
+  "count": 1184,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -1091,6 +1091,11 @@
       "name": "Brahmapur",
       "url": "https://bharatdn.com/city/brahmapur-india/",
       "population": 355823
+    },
+    "brajarajnagar": {
+      "name": "Brajarajnagar",
+      "url": "https://bharatdn.com/city/brajarajnagar/",
+      "population": 80403
     },
     "budaun": {
       "name": "Budaun",
@@ -3437,6 +3442,11 @@
       "url": "https://bharatdn.com/city/mancherial-india/",
       "population": 110000
     },
+    "mandapeta": {
+      "name": "Mandapeta",
+      "url": "https://bharatdn.com/city/mandapeta/",
+      "population": 56063
+    },
     "mandoli": {
       "name": "Mandoli",
       "url": "https://bharatdn.com/city/mandoli/",
@@ -5066,6 +5076,11 @@
       "name": "Sidlaghatta",
       "url": "https://bharatdn.com/city/sidlaghatta/",
       "population": 51159
+    },
+    "sihor": {
+      "name": "Sihor",
+      "url": "https://bharatdn.com/city/sihor/",
+      "population": 54547
     },
     "sikandrabad": {
       "name": "Sikandrabad",

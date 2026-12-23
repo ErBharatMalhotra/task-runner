@@ -12606,7 +12606,7 @@
     "state": "Andhra Pradesh",
     "district": "Nandyal",
     "population": 59272,
-    "literacy": 69.8,
+    "literacy": 72.33,
     "pin": "518222",
     "lat": 15.3952,
     "lon": 77.8715
@@ -12622,5 +12622,41 @@
     "pin": "364515",
     "lat": 21.33726,
     "lon": 71.3035
+  },
+  {
+    "slug": "sihor",
+    "name": "Sihor",
+    "nameHi": "",
+    "state": "Gujarat",
+    "district": "Bhavnagar",
+    "population": 54547,
+    "literacy": 81.11,
+    "pin": "364210",
+    "lat": 21.71134,
+    "lon": 71.96179
+  },
+  {
+    "slug": "brajarajnagar",
+    "name": "Brajarajnagar",
+    "nameHi": "",
+    "state": "Odisha",
+    "district": "Jharsuguda",
+    "population": 80403,
+    "literacy": 82.48,
+    "pin": "768216",
+    "lat": 21.81667,
+    "lon": 83.91667
+  },
+  {
+    "slug": "mandapeta",
+    "name": "Mandapeta",
+    "nameHi": "",
+    "state": "Andhra Pradesh",
+    "district": "Konaseema",
+    "population": 56063,
+    "literacy": 74,
+    "pin": "533308",
+    "lat": 16.86254,
+    "lon": 81.92921
   }
 ]
