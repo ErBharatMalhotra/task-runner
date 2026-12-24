@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:35:30.952Z",
+  "generatedAt": "2026-12-24T00:19:37.792Z",
   "cityGuides": 1184,
   "stateHubs": 34,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-23T20:35:30.917Z",
+      "at": "2026-12-24T00:19:37.753Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -162,7 +162,7 @@
       "tone": "red",
       "title": "3 new city guides — Mandapeta, Brajarajnagar, Sihor",
       "desc": "71 published in the last 7 days, each live-verified.",
-      "time": "today"
+      "time": "yesterday"
     },
     {
       "tag": "Coverage",
