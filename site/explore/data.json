@@ -12653,10 +12653,46 @@
     "nameHi": "",
     "state": "Andhra Pradesh",
     "district": "Konaseema",
-    "population": 56063,
-    "literacy": 74,
+    "population": 53633,
+    "literacy": 76.84,
     "pin": "533308",
     "lat": 16.86254,
     "lon": 81.92921
+  },
+  {
+    "slug": "sulur",
+    "name": "Sulur",
+    "nameHi": "",
+    "state": "Tamil Nadu",
+    "district": "Coimbatore",
+    "population": 27909,
+    "literacy": 86.86,
+    "pin": "641402",
+    "lat": 11.02427,
+    "lon": 77.12565
+  },
+  {
+    "slug": "diglipur",
+    "name": "Diglipur",
+    "nameHi": "",
+    "state": "Andaman and Nicobar",
+    "district": "North and Middle Andaman",
+    "population": 42877,
+    "literacy": 0.82,
+    "pin": "744202",
+    "lat": 13.26667,
+    "lon": 93
+  },
+  {
+    "slug": "diamond-harbour",
+    "name": "Diamond Harbour",
+    "nameHi": "",
+    "state": "West Bengal",
+    "district": "South 24 Parganas",
+    "population": 41802,
+    "literacy": 86.8,
+    "pin": "743331",
+    "lat": 22.19268,
+    "lon": 88.18951
   }
 ]

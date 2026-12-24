@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T08:40:08.014Z",
-  "count": 1184,
-  "shown": 1184,
+  "generatedAt": "2026-12-24T10:47:19.628Z",
+  "count": 1187,
+  "shown": 1187,
   "latest": {
-    "slug": "mandapeta",
-    "name": "Mandapeta",
-    "lat": 16.86254,
-    "lon": 81.92921,
-    "at": "2026-12-23T10:38:45.155Z"
+    "slug": "diamond-harbour",
+    "name": "Diamond Harbour",
+    "lat": 22.19268,
+    "lon": 88.18951,
+    "at": "2026-12-24T10:47:18.177Z"
   },
   "cities": [
     {
@@ -10761,6 +10761,16 @@
       "releasedAt": "2026-12-19T09:30:58.410Z"
     },
     {
+      "slug": "diglipur",
+      "name": "Diglipur",
+      "state": "Andaman and Nicobar",
+      "lat": 13.26667,
+      "lon": 93,
+      "pop": 42877,
+      "tier": 3,
+      "releasedAt": "2026-12-24T10:47:18.065Z"
+    },
+    {
       "slug": "sivaganga",
       "name": "Sivaganga",
       "state": "Tamil Nadu",
@@ -10779,6 +10789,16 @@
       "pop": 42309,
       "tier": 3,
       "releasedAt": "2026-10-08T10:49:33.758Z"
+    },
+    {
+      "slug": "diamond-harbour",
+      "name": "Diamond Harbour",
+      "state": "West Bengal",
+      "lat": 22.19268,
+      "lon": 88.18951,
+      "pop": 41802,
+      "tier": 3,
+      "releasedAt": "2026-12-24T10:47:18.177Z"
     },
     {
       "slug": "paithan",
@@ -11329,6 +11349,16 @@
       "pop": 28051,
       "tier": 3,
       "releasedAt": "2026-11-16T11:53:07.564Z"
+    },
+    {
+      "slug": "sulur",
+      "name": "Sulur",
+      "state": "Tamil Nadu",
+      "lat": 11.02427,
+      "lon": 77.12565,
+      "pop": 27909,
+      "tier": 3,
+      "releasedAt": "2026-12-24T10:47:17.958Z"
     },
     {
       "slug": "vadnagar",

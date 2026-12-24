@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T08:40:08.478Z",
-  "count": 1184,
+  "generatedAt": "2026-12-24T10:47:20.172Z",
+  "count": 1187,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -1587,6 +1587,11 @@
       "url": "https://bharatdn.com/city/dhule-india/",
       "population": 375559
     },
+    "diamond-harbour": {
+      "name": "Diamond Harbour",
+      "url": "https://bharatdn.com/city/diamond-harbour/",
+      "population": 41802
+    },
     "dibrugarh": {
       "name": "Dibrugarh",
       "url": "https://bharatdn.com/city/dibrugarh/",
@@ -1596,6 +1601,11 @@
       "name": "Dibrugarh",
       "url": "https://bharatdn.com/city/dibrugarh-india/",
       "population": 154019
+    },
+    "diglipur": {
+      "name": "Diglipur",
+      "url": "https://bharatdn.com/city/diglipur/",
+      "population": 42877
     },
     "dimapur": {
       "name": "Dimāpur",
@@ -5266,6 +5276,11 @@
       "name": "Sultānpur",
       "url": "https://bharatdn.com/city/sultanpur/",
       "population": 110368
+    },
+    "sulur": {
+      "name": "Sulur",
+      "url": "https://bharatdn.com/city/sulur/",
+      "population": 27909
     },
     "sundergarh": {
       "name": "Sundergarh",
