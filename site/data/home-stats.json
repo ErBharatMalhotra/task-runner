@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:56:18.274Z",
+  "generatedAt": "2026-12-25T00:10:44.287Z",
   "cityGuides": 1187,
   "stateHubs": 34,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-24T21:56:18.237Z",
+      "at": "2026-12-25T00:10:44.242Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -162,7 +162,7 @@
       "tone": "red",
       "title": "3 new city guides — Diamond Harbour, Diglipur, Sulur",
       "desc": "61 published in the last 7 days, each live-verified.",
-      "time": "today"
+      "time": "yesterday"
     },
     {
       "tag": "Coverage",
