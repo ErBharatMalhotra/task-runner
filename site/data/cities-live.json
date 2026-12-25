@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:22:09.791Z",
+  "generatedAt": "2026-12-25T07:04:19.135Z",
   "count": 1187,
   "shown": 1187,
   "latest": {
@@ -10766,7 +10766,7 @@
       "state": "Andaman and Nicobar",
       "lat": 13.26667,
       "lon": 93,
-      "pop": 42877,
+      "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-24T10:47:18.065Z"
     },
