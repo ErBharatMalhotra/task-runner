@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:47:33.246Z",
+  "generatedAt": "2026-12-25T23:59:23.915Z",
   "cityGuides": 1190,
   "stateHubs": 34,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-25T22:47:33.204Z",
+      "at": "2026-12-25T23:59:23.872Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -162,7 +162,7 @@
       "tone": "red",
       "title": "3 new city guides — Chopda, Digboi, Badvel",
       "desc": "51 published in the last 7 days, each live-verified.",
-      "time": "today"
+      "time": "yesterday"
     },
     {
       "tag": "Coverage",
