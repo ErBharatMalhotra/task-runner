@@ -12677,7 +12677,7 @@
     "nameHi": "",
     "state": "Andaman and Nicobar",
     "district": "North and Middle Andaman",
-    "population": 42877,
+    "population": null,
     "literacy": 0.82,
     "pin": "744202",
     "lat": 13.26667,
@@ -12694,5 +12694,41 @@
     "pin": "743331",
     "lat": 22.19268,
     "lon": 88.18951
+  },
+  {
+    "slug": "badvel",
+    "name": "Badvel",
+    "nameHi": "",
+    "state": "Andhra Pradesh",
+    "district": "Kadapa",
+    "population": 70626,
+    "literacy": 67,
+    "pin": "516227",
+    "lat": 14.7451,
+    "lon": 79.06288
+  },
+  {
+    "slug": "digboi",
+    "name": "Digboi",
+    "nameHi": "",
+    "state": "Assam",
+    "district": "Tinsukia",
+    "population": 21736,
+    "literacy": 92.08,
+    "pin": "786761",
+    "lat": 27.39321,
+    "lon": 95.61839
+  },
+  {
+    "slug": "chopda",
+    "name": "Chopda",
+    "nameHi": "",
+    "state": "Maharashtra",
+    "district": "Jalgaon",
+    "population": 72783,
+    "literacy": 83.6,
+    "pin": "425107",
+    "lat": 21.24578,
+    "lon": 75.29946
   }
 ]

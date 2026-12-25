@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T10:15:07.267Z",
-  "count": 1187,
-  "shown": 1187,
+  "generatedAt": "2026-12-25T10:56:24.428Z",
+  "count": 1190,
+  "shown": 1190,
   "latest": {
-    "slug": "diamond-harbour",
-    "name": "Diamond Harbour",
-    "lat": 22.19268,
-    "lon": 88.18951,
-    "at": "2026-12-24T10:47:18.177Z"
+    "slug": "chopda",
+    "name": "Chopda",
+    "lat": 21.24578,
+    "lon": 75.29946,
+    "at": "2026-12-25T10:56:23.092Z"
   },
   "cities": [
     {
@@ -9451,6 +9451,16 @@
       "releasedAt": "2026-12-04T04:40:34.516Z"
     },
     {
+      "slug": "chopda",
+      "name": "Chopda",
+      "state": "Maharashtra",
+      "lat": 21.24578,
+      "lon": 75.29946,
+      "pop": 72783,
+      "tier": 3,
+      "releasedAt": "2026-12-25T10:56:23.092Z"
+    },
+    {
       "slug": "taliparamba",
       "name": "Taliparamba",
       "state": "Kerala",
@@ -9569,6 +9579,16 @@
       "pop": 70698,
       "tier": 3,
       "releasedAt": "2026-11-12T11:38:40.816Z"
+    },
+    {
+      "slug": "badvel",
+      "name": "Badvel",
+      "state": "Andhra Pradesh",
+      "lat": 14.7451,
+      "lon": 79.06288,
+      "pop": 70626,
+      "tier": 3,
+      "releasedAt": "2026-12-25T10:56:22.868Z"
     },
     {
       "slug": "dadri",
@@ -11569,6 +11589,16 @@
       "pop": 21834,
       "tier": 3,
       "releasedAt": "2026-12-19T09:30:57.638Z"
+    },
+    {
+      "slug": "digboi",
+      "name": "Digboi",
+      "state": "Assam",
+      "lat": 27.39321,
+      "lon": 95.61839,
+      "pop": 21736,
+      "tier": 3,
+      "releasedAt": "2026-12-25T10:56:22.986Z"
     },
     {
       "slug": "pushkar",

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T10:15:07.974Z",
-  "cityGuides": 1187,
+  "generatedAt": "2026-12-25T10:56:25.060Z",
+  "cityGuides": 1190,
   "stateHubs": 34,
   "hubs": [
     {
@@ -132,8 +132,12 @@
   ],
   "activity": [
     {
-      "at": "2026-12-25T10:15:07.934Z",
+      "at": "2026-12-25T10:56:25.023Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
+    },
+    {
+      "at": "2026-12-25T00:00:00.000Z",
+      "title": "3 city guides published — chopda, digboi, badvel"
     },
     {
       "at": "2026-12-24T00:00:00.000Z",
@@ -150,24 +154,20 @@
     {
       "at": "2026-12-21T00:00:00.000Z",
       "title": "13 city guides published — manapparai, pakur, raisen +10 more"
-    },
-    {
-      "at": "2026-12-20T00:00:00.000Z",
-      "title": "13 city guides published — gangarampur, sendhwa, palwancha +10 more"
     }
   ],
   "digest": [
     {
       "tag": "Network",
       "tone": "red",
-      "title": "3 new city guides — Diamond Harbour, Diglipur, Sulur",
-      "desc": "48 published in the last 7 days, each live-verified.",
-      "time": "yesterday"
+      "title": "3 new city guides — Chopda, Digboi, Badvel",
+      "desc": "51 published in the last 7 days, each live-verified.",
+      "time": "today"
     },
     {
       "tag": "Coverage",
       "tone": "blue",
-      "title": "1187 city guides · 34 state hubs live",
+      "title": "1190 city guides · 34 state hubs live",
       "desc": "18 portals on one backbone — news, jobs, exam prep, tools and coaching.",
       "time": "daily"
     },

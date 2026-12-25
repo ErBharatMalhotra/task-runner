@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T10:15:07.777Z",
-  "count": 1187,
+  "generatedAt": "2026-12-25T10:56:24.884Z",
+  "count": 1190,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -421,6 +421,11 @@
       "name": "Badlapur",
       "url": "https://bharatdn.com/city/badlapur/",
       "population": 174226
+    },
+    "badvel": {
+      "name": "Badvel",
+      "url": "https://bharatdn.com/city/badvel/",
+      "population": 70626
     },
     "bagaha": {
       "name": "Bagaha",
@@ -1322,6 +1327,11 @@
       "url": "https://bharatdn.com/city/chittorgarh-india/",
       "population": 116406
     },
+    "chopda": {
+      "name": "Chopda",
+      "url": "https://bharatdn.com/city/chopda/",
+      "population": 72783
+    },
     "chotila": {
       "name": "Chotila",
       "url": "https://bharatdn.com/city/chotila/",
@@ -1601,6 +1611,11 @@
       "name": "Dibrugarh",
       "url": "https://bharatdn.com/city/dibrugarh-india/",
       "population": 154019
+    },
+    "digboi": {
+      "name": "Digboi",
+      "url": "https://bharatdn.com/city/digboi/",
+      "population": 21736
     },
     "diglipur": {
       "name": "Diglipur",
