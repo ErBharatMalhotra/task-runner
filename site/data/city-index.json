@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T09:41:29.853Z",
-  "count": 1190,
+  "generatedAt": "2026-12-26T10:28:22.485Z",
+  "count": 1193,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -442,6 +442,11 @@
       "url": "https://bharatdn.com/city/bagdogra/",
       "population": 17372
     },
+    "bagru": {
+      "name": "Bagru",
+      "url": "https://bharatdn.com/city/bagru/",
+      "population": 31229
+    },
     "bahadurgarh": {
       "name": "Bahadurgarh",
       "url": "https://bharatdn.com/city/bahadurgarh/",
@@ -476,6 +481,11 @@
       "name": "Baidyabati",
       "url": "https://bharatdn.com/city/baidyabati-india/",
       "population": 121110
+    },
+    "baihar": {
+      "name": "Baihar",
+      "url": "https://bharatdn.com/city/baihar/",
+      "population": 16650
     },
     "balasore": {
       "name": "Balasore",
@@ -4321,6 +4331,11 @@
       "name": "Pattukkottai",
       "url": "https://bharatdn.com/city/pattukkottai/",
       "population": 73135
+    },
+    "pauri": {
+      "name": "Pauri",
+      "url": "https://bharatdn.com/city/pauri/",
+      "population": 26514
     },
     "payyanur": {
       "name": "Payyanur",

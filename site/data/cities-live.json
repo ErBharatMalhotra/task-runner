@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-26T09:41:29.575Z",
-  "count": 1190,
-  "shown": 1190,
+  "generatedAt": "2026-12-26T10:28:21.964Z",
+  "count": 1193,
+  "shown": 1193,
   "latest": {
-    "slug": "chopda",
-    "name": "Chopda",
-    "lat": 21.24578,
-    "lon": 75.29946,
-    "at": "2026-12-25T10:56:23.092Z"
+    "slug": "pauri",
+    "name": "Pauri",
+    "lat": 30.15286,
+    "lon": 78.7771,
+    "at": "2026-12-26T10:28:20.563Z"
   },
   "cities": [
     {
@@ -11211,6 +11211,16 @@
       "releasedAt": "2026-10-21T08:47:11.663Z"
     },
     {
+      "slug": "bagru",
+      "name": "Bagru",
+      "state": "Rajasthan",
+      "lat": 26.81067,
+      "lon": 75.54702,
+      "pop": 31229,
+      "tier": 3,
+      "releasedAt": "2026-12-26T10:28:20.456Z"
+    },
+    {
       "slug": "sholinghur",
       "name": "Sholinghur",
       "state": "Tamil Nadu",
@@ -11409,6 +11419,16 @@
       "pop": 26993,
       "tier": 3,
       "releasedAt": "2026-12-18T09:56:10.634Z"
+    },
+    {
+      "slug": "pauri",
+      "name": "Pauri",
+      "state": "Uttarakhand",
+      "lat": 30.15286,
+      "lon": 78.7771,
+      "pop": 26514,
+      "tier": 3,
+      "releasedAt": "2026-12-26T10:28:20.563Z"
     },
     {
       "slug": "renigunta",
@@ -11759,6 +11779,16 @@
       "pop": null,
       "tier": 3,
       "releasedAt": "2026-12-18T09:56:11.040Z"
+    },
+    {
+      "slug": "baihar",
+      "name": "Baihar",
+      "state": "Madhya Pradesh",
+      "lat": 22.10133,
+      "lon": 80.54967,
+      "pop": 16650,
+      "tier": 3,
+      "releasedAt": "2026-12-26T10:28:20.345Z"
     },
     {
       "slug": "nazareth",

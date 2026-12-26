@@ -12690,7 +12690,7 @@
     "state": "West Bengal",
     "district": "South 24 Parganas",
     "population": 41802,
-    "literacy": 86.8,
+    "literacy": 85.93,
     "pin": "743331",
     "lat": 22.19268,
     "lon": 88.18951
@@ -12702,7 +12702,7 @@
     "state": "Andhra Pradesh",
     "district": "Kadapa",
     "population": 70626,
-    "literacy": 67,
+    "literacy": 70.41,
     "pin": "516227",
     "lat": 14.7451,
     "lon": 79.06288
@@ -12730,5 +12730,41 @@
     "pin": "425107",
     "lat": 21.24578,
     "lon": 75.29946
+  },
+  {
+    "slug": "baihar",
+    "name": "Baihar",
+    "nameHi": "",
+    "state": "Madhya Pradesh",
+    "district": "Mandla",
+    "population": 16650,
+    "literacy": 64,
+    "pin": "481224",
+    "lat": 22.10133,
+    "lon": 80.54967
+  },
+  {
+    "slug": "bagru",
+    "name": "Bagru",
+    "nameHi": "",
+    "state": "Rajasthan",
+    "district": "Jaipur",
+    "population": 31229,
+    "literacy": 71.43,
+    "pin": "303017",
+    "lat": 26.81067,
+    "lon": 75.54702
+  },
+  {
+    "slug": "pauri",
+    "name": "Pauri",
+    "nameHi": "",
+    "state": "Uttarakhand",
+    "district": "Pauri Garhwal",
+    "population": 26514,
+    "literacy": 82.02,
+    "pin": "246001",
+    "lat": 30.15286,
+    "lon": 78.7771
   }
 ]
