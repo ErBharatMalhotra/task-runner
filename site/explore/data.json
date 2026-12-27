@@ -12766,5 +12766,41 @@
     "pin": "246001",
     "lat": 30.15286,
     "lon": 78.7771
+  },
+  {
+    "slug": "avinashi",
+    "name": "Avinashi",
+    "nameHi": "",
+    "state": "Tamil Nadu",
+    "district": "Tiruppur",
+    "population": 28868,
+    "literacy": 81.3,
+    "pin": "641654",
+    "lat": 11.19297,
+    "lon": 77.26865
+  },
+  {
+    "slug": "siruguppa",
+    "name": "Siruguppa",
+    "nameHi": "",
+    "state": "Karnataka",
+    "district": "Ballari",
+    "population": 52492,
+    "literacy": 71,
+    "pin": "583123",
+    "lat": 15.63,
+    "lon": 76.89217
+  },
+  {
+    "slug": "hodal",
+    "name": "Hodal",
+    "nameHi": "",
+    "state": "Haryana",
+    "district": "Palwal",
+    "population": 50143,
+    "literacy": 74.99,
+    "pin": "121106",
+    "lat": 27.89196,
+    "lon": 77.36744
   }
 ]

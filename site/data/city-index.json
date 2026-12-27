@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T08:03:12.298Z",
-  "count": 1193,
+  "generatedAt": "2026-12-27T10:36:49.627Z",
+  "count": 1196,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -396,6 +396,11 @@
       "name": "Avadi",
       "url": "https://bharatdn.com/city/avadi/",
       "population": 345996
+    },
+    "avinashi": {
+      "name": "Avinashi",
+      "url": "https://bharatdn.com/city/avinashi/",
+      "population": 28868
     },
     "aymanam": {
       "name": "Aymanam",
@@ -2271,6 +2276,11 @@
       "name": "Hisar",
       "url": "https://bharatdn.com/city/hisar-india/",
       "population": 307024
+    },
+    "hodal": {
+      "name": "Hodal",
+      "url": "https://bharatdn.com/city/hodal/",
+      "population": 50143
     },
     "honnavar": {
       "name": "Honnavar",
@@ -5181,6 +5191,11 @@
       "name": "Sirsa",
       "url": "https://bharatdn.com/city/sirsa/",
       "population": 182534
+    },
+    "siruguppa": {
+      "name": "Siruguppa",
+      "url": "https://bharatdn.com/city/siruguppa/",
+      "population": 52492
     },
     "sitapur": {
       "name": "Sītāpur",

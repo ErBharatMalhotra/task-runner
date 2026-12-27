@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T08:03:12.467Z",
-  "cityGuides": 1193,
+  "generatedAt": "2026-12-27T10:36:49.806Z",
+  "cityGuides": 1196,
   "stateHubs": 34,
   "hubs": [
     {
@@ -132,8 +132,12 @@
   ],
   "activity": [
     {
-      "at": "2026-12-27T08:03:12.431Z",
+      "at": "2026-12-27T10:36:49.767Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
+    },
+    {
+      "at": "2026-12-27T00:00:00.000Z",
+      "title": "3 city guides published — hodal, siruguppa, avinashi"
     },
     {
       "at": "2026-12-26T00:00:00.000Z",
@@ -150,24 +154,20 @@
     {
       "at": "2026-12-23T00:00:00.000Z",
       "title": "3 city guides published — mandapeta, brajarajnagar, sihor"
-    },
-    {
-      "at": "2026-12-22T00:00:00.000Z",
-      "title": "3 city guides published — savarkundla, dhone, manamadurai"
     }
   ],
   "digest": [
     {
       "tag": "Network",
       "tone": "red",
-      "title": "3 new city guides — Pauri, Bagru, Baihar",
-      "desc": "41 published in the last 7 days, each live-verified.",
-      "time": "yesterday"
+      "title": "3 new city guides — Hodal, Siruguppa, Avinashi",
+      "desc": "31 published in the last 7 days, each live-verified.",
+      "time": "today"
     },
     {
       "tag": "Coverage",
       "tone": "blue",
-      "title": "1193 city guides · 34 state hubs live",
+      "title": "1196 city guides · 34 state hubs live",
       "desc": "18 portals on one backbone — news, jobs, exam prep, tools and coaching.",
       "time": "daily"
     },

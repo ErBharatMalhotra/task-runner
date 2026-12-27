@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T08:03:11.898Z",
-  "count": 1193,
-  "shown": 1193,
+  "generatedAt": "2026-12-27T10:36:48.725Z",
+  "count": 1196,
+  "shown": 1196,
   "latest": {
-    "slug": "pauri",
-    "name": "Pauri",
-    "lat": 30.15286,
-    "lon": 78.7771,
-    "at": "2026-12-26T10:28:20.563Z"
+    "slug": "hodal",
+    "name": "Hodal",
+    "lat": 27.89196,
+    "lon": 77.36744,
+    "at": "2026-12-27T10:36:47.307Z"
   },
   "cities": [
     {
@@ -10371,6 +10371,16 @@
       "releasedAt": "2026-12-18T09:56:11.126Z"
     },
     {
+      "slug": "siruguppa",
+      "name": "Siruguppa",
+      "state": "Karnataka",
+      "lat": 15.63,
+      "lon": 76.89217,
+      "pop": 52492,
+      "tier": 3,
+      "releasedAt": "2026-12-27T10:36:47.216Z"
+    },
+    {
       "slug": "jangaon",
       "name": "Jangaon",
       "state": "Telangana",
@@ -10489,6 +10499,16 @@
       "pop": 50244,
       "tier": 3,
       "releasedAt": "2026-12-21T10:59:50.166Z"
+    },
+    {
+      "slug": "hodal",
+      "name": "Hodal",
+      "state": "Haryana",
+      "lat": 27.89196,
+      "lon": 77.36744,
+      "pop": 50143,
+      "tier": 3,
+      "releasedAt": "2026-12-27T10:36:47.307Z"
     },
     {
       "slug": "khagaria",
@@ -11329,6 +11349,16 @@
       "pop": 29128,
       "tier": 3,
       "releasedAt": "2026-12-17T10:16:41.320Z"
+    },
+    {
+      "slug": "avinashi",
+      "name": "Avinashi",
+      "state": "Tamil Nadu",
+      "lat": 11.19297,
+      "lon": 77.26865,
+      "pop": 28868,
+      "tier": 3,
+      "releasedAt": "2026-12-27T10:36:47.132Z"
     },
     {
       "slug": "kotagiri",
