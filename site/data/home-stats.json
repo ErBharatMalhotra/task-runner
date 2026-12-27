@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:34:56.233Z",
+  "generatedAt": "2026-12-27T23:45:01.238Z",
   "cityGuides": 1196,
   "stateHubs": 34,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-27T19:34:56.199Z",
+      "at": "2026-12-27T23:45:01.203Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -162,7 +162,7 @@
       "tone": "red",
       "title": "3 new city guides — Hodal, Siruguppa, Avinashi",
       "desc": "31 published in the last 7 days, each live-verified.",
-      "time": "today"
+      "time": "yesterday"
     },
     {
       "tag": "Coverage",
