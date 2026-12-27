@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:36:49.806Z",
+  "generatedAt": "2026-12-27T11:07:16.031Z",
   "cityGuides": 1196,
   "stateHubs": 34,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-27T10:36:49.767Z",
+      "at": "2026-12-27T11:07:16.001Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
