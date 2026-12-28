@@ -6,7 +6,7 @@
     "state": "Uttar Pradesh",
     "district": "Agra",
     "population": 1585704,
-    "literacy": 81.05,
+    "literacy": 73.11,
     "pin": "282001",
     "lat": 27.1767,
     "lon": 78.0081
@@ -809,8 +809,8 @@
     "nameHi": "",
     "state": "Uttar Pradesh",
     "district": "Bareilly",
-    "population": null,
-    "literacy": null,
+    "population": 903668,
+    "literacy": 68.25,
     "pin": "243001",
     "lat": 28.367,
     "lon": 79.4304
@@ -12802,5 +12802,41 @@
     "pin": "121106",
     "lat": 27.89196,
     "lon": 77.36744
+  },
+  {
+    "slug": "jigani",
+    "name": "Jigani",
+    "nameHi": "",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "population": 17036,
+    "literacy": 0.78,
+    "pin": "560105",
+    "lat": 12.78612,
+    "lon": 77.63855
+  },
+  {
+    "slug": "peddapalli",
+    "name": "Peddapalli",
+    "nameHi": "",
+    "state": "Telangana",
+    "district": "Peddapalli",
+    "population": 41171,
+    "literacy": 72.8,
+    "pin": "505172",
+    "lat": 18.61357,
+    "lon": 79.37442
+  },
+  {
+    "slug": "ponneri",
+    "name": "Ponneri",
+    "nameHi": "",
+    "state": "Tamil Nadu",
+    "district": "Thiruvallur",
+    "population": 31025,
+    "literacy": 86.41,
+    "pin": "601204",
+    "lat": 13.33868,
+    "lon": 80.19487
   }
 ]

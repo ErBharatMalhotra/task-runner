@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T08:43:44.922Z",
-  "cityGuides": 1196,
+  "generatedAt": "2026-12-28T12:04:49.330Z",
+  "cityGuides": 1199,
   "stateHubs": 34,
   "hubs": [
     {
@@ -132,8 +132,12 @@
   ],
   "activity": [
     {
-      "at": "2026-12-28T08:43:44.880Z",
+      "at": "2026-12-28T12:04:49.290Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
+    },
+    {
+      "at": "2026-12-28T00:00:00.000Z",
+      "title": "3 city guides published — ponneri, peddapalli, jigani"
     },
     {
       "at": "2026-12-27T00:00:00.000Z",
@@ -150,24 +154,20 @@
     {
       "at": "2026-12-24T00:00:00.000Z",
       "title": "3 city guides published — diamond harbour, diglipur, sulur"
-    },
-    {
-      "at": "2026-12-23T00:00:00.000Z",
-      "title": "3 city guides published — mandapeta, brajarajnagar, sihor"
     }
   ],
   "digest": [
     {
       "tag": "Network",
       "tone": "red",
-      "title": "3 new city guides — Hodal, Siruguppa, Avinashi",
-      "desc": "31 published in the last 7 days, each live-verified.",
-      "time": "yesterday"
+      "title": "3 new city guides — Ponneri, Peddapalli, Jigani",
+      "desc": "21 published in the last 7 days, each live-verified.",
+      "time": "today"
     },
     {
       "tag": "Coverage",
       "tone": "blue",
-      "title": "1196 city guides · 34 state hubs live",
+      "title": "1199 city guides · 34 state hubs live",
       "desc": "18 portals on one backbone — news, jobs, exam prep, tools and coaching.",
       "time": "daily"
     },

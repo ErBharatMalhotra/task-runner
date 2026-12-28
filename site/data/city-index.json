@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T08:43:44.725Z",
-  "count": 1196,
+  "generatedAt": "2026-12-28T12:04:49.152Z",
+  "count": 1199,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -2612,6 +2612,11 @@
       "url": "https://bharatdn.com/city/jhunjhunun/",
       "population": 118473
     },
+    "jigani": {
+      "name": "Jigani",
+      "url": "https://bharatdn.com/city/jigani/",
+      "population": 17036
+    },
     "jind": {
       "name": "Jīnd",
       "url": "https://bharatdn.com/city/jind/",
@@ -4352,6 +4357,11 @@
       "url": "https://bharatdn.com/city/payyanur/",
       "population": 72111
     },
+    "peddapalli": {
+      "name": "Peddapalli",
+      "url": "https://bharatdn.com/city/peddapalli/",
+      "population": 41171
+    },
     "pen": {
       "name": "Pen",
       "url": "https://bharatdn.com/city/pen/",
@@ -4426,6 +4436,11 @@
       "name": "Ponnāni",
       "url": "https://bharatdn.com/city/ponnani/",
       "population": 105512
+    },
+    "ponneri": {
+      "name": "Ponneri",
+      "url": "https://bharatdn.com/city/ponneri/",
+      "population": 31025
     },
     "porbandar": {
       "name": "Porbandar",

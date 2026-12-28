@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T08:43:44.215Z",
-  "count": 1196,
-  "shown": 1196,
+  "generatedAt": "2026-12-28T12:04:48.715Z",
+  "count": 1199,
+  "shown": 1199,
   "latest": {
-    "slug": "hodal",
-    "name": "Hodal",
-    "lat": 27.89196,
-    "lon": 77.36744,
-    "at": "2026-12-27T10:36:47.307Z"
+    "slug": "ponneri",
+    "name": "Ponneri",
+    "lat": 13.33868,
+    "lon": 80.19487,
+    "at": "2026-12-28T12:04:47.495Z"
   },
   "cities": [
     {
@@ -10861,6 +10861,16 @@
       "releasedAt": "2026-12-11T19:57:00.496Z"
     },
     {
+      "slug": "peddapalli",
+      "name": "Peddapalli",
+      "state": "Telangana",
+      "lat": 18.61357,
+      "lon": 79.37442,
+      "pop": 41171,
+      "tier": 3,
+      "releasedAt": "2026-12-28T12:04:47.383Z"
+    },
+    {
       "slug": "manapparai",
       "name": "Manapparai",
       "state": "Tamil Nadu",
@@ -11239,6 +11249,16 @@
       "pop": 31229,
       "tier": 3,
       "releasedAt": "2026-12-26T10:28:20.456Z"
+    },
+    {
+      "slug": "ponneri",
+      "name": "Ponneri",
+      "state": "Tamil Nadu",
+      "lat": 13.33868,
+      "lon": 80.19487,
+      "pop": 31025,
+      "tier": 3,
+      "releasedAt": "2026-12-28T12:04:47.495Z"
     },
     {
       "slug": "sholinghur",
@@ -11799,6 +11819,16 @@
       "pop": 17246,
       "tier": 3,
       "releasedAt": "2026-11-30T14:10:30.067Z"
+    },
+    {
+      "slug": "jigani",
+      "name": "Jigani",
+      "state": "Karnataka",
+      "lat": 12.78612,
+      "lon": 77.63855,
+      "pop": 17036,
+      "tier": 3,
+      "releasedAt": "2026-12-28T12:04:47.282Z"
     },
     {
       "slug": "konark",
