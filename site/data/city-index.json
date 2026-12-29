@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T08:47:17.378Z",
-  "count": 1199,
+  "generatedAt": "2026-12-29T11:28:08.748Z",
+  "count": 1202,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -4212,6 +4212,11 @@
       "url": "https://bharatdn.com/city/pali-india/",
       "population": 229956
     },
+    "pali-madhya-pradesh": {
+      "name": "Pāli",
+      "url": "https://bharatdn.com/city/pali-madhya-pradesh/",
+      "population": 22324
+    },
     "pallavaram": {
       "name": "Pallāvaram",
       "url": "https://bharatdn.com/city/pallavaram/",
@@ -4366,6 +4371,11 @@
       "name": "Pen",
       "url": "https://bharatdn.com/city/pen/",
       "population": 37852
+    },
+    "periyakulam": {
+      "name": "Periyakulam",
+      "url": "https://bharatdn.com/city/periyakulam/",
+      "population": 42976
     },
     "perumbavoor": {
       "name": "Perumbavoor",
@@ -5926,6 +5936,11 @@
       "name": "Vizianagaram",
       "url": "https://bharatdn.com/city/vizianagaram-india/",
       "population": 228720
+    },
+    "walajapet": {
+      "name": "Walajapet",
+      "url": "https://bharatdn.com/city/walajapet/",
+      "population": 47498
     },
     "warangal": {
       "name": "Warangal",

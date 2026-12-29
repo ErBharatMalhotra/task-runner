@@ -1133,7 +1133,7 @@
     "nameHi": "",
     "state": "Meghalaya",
     "district": "East Khasi Hills",
-    "population": 354325,
+    "population": null,
     "literacy": 92.8,
     "pin": "793001",
     "lat": 25.5788,
@@ -12838,5 +12838,41 @@
     "pin": "601204",
     "lat": 13.33868,
     "lon": 80.19487
+  },
+  {
+    "slug": "periyakulam",
+    "name": "Periyakulam",
+    "nameHi": "",
+    "state": "Tamil Nadu",
+    "district": "Theni",
+    "population": 42976,
+    "literacy": 88.25,
+    "pin": "625601",
+    "lat": 10.12268,
+    "lon": 77.54372
+  },
+  {
+    "slug": "pali-madhya-pradesh",
+    "name": "Pāli",
+    "nameHi": "",
+    "state": "Madhya Pradesh",
+    "district": "Umaria",
+    "population": 22324,
+    "literacy": 77.73,
+    "pin": "484551",
+    "lat": 23.36453,
+    "lon": 81.04374
+  },
+  {
+    "slug": "walajapet",
+    "name": "Walajapet",
+    "nameHi": "",
+    "state": "Tamil Nadu",
+    "district": "Ranipet",
+    "population": 47498,
+    "literacy": null,
+    "pin": "632501",
+    "lat": 12.9251,
+    "lon": 79.36626
   }
 ]

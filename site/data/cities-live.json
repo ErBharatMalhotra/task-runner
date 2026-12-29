@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T08:47:16.978Z",
-  "count": 1199,
-  "shown": 1199,
+  "generatedAt": "2026-12-29T11:28:08.245Z",
+  "count": 1202,
+  "shown": 1200,
   "latest": {
-    "slug": "ponneri",
-    "name": "Ponneri",
-    "lat": 13.33868,
-    "lon": 80.19487,
-    "at": "2026-12-28T12:04:47.495Z"
+    "slug": "walajapet",
+    "name": "Walajapet",
+    "lat": 12.9251,
+    "lon": 79.36626,
+    "at": "2026-12-29T11:28:07.117Z"
   },
   "cities": [
     {
@@ -10551,6 +10551,16 @@
       "releasedAt": "2026-12-20T09:39:07.565Z"
     },
     {
+      "slug": "walajapet",
+      "name": "Walajapet",
+      "state": "Tamil Nadu",
+      "lat": 12.9251,
+      "lon": 79.36626,
+      "pop": 47498,
+      "tier": 3,
+      "releasedAt": "2026-12-29T11:28:07.117Z"
+    },
+    {
       "slug": "koraput",
       "name": "Koraput",
       "state": "Odisha",
@@ -10789,6 +10799,16 @@
       "pop": 43000,
       "tier": 3,
       "releasedAt": "2026-10-19T09:11:36.552Z"
+    },
+    {
+      "slug": "periyakulam",
+      "name": "Periyakulam",
+      "state": "Tamil Nadu",
+      "lat": 10.12268,
+      "lon": 77.54372,
+      "pop": 42976,
+      "tier": 3,
+      "releasedAt": "2026-12-29T11:28:06.936Z"
     },
     {
       "slug": "simdega",
@@ -11631,6 +11651,16 @@
       "releasedAt": "2026-11-17T12:15:10.648Z"
     },
     {
+      "slug": "pali-madhya-pradesh",
+      "name": "Pāli",
+      "state": "Madhya Pradesh",
+      "lat": 23.36453,
+      "lon": 81.04374,
+      "pop": 22324,
+      "tier": 3,
+      "releasedAt": "2026-12-29T11:28:07.029Z"
+    },
+    {
       "slug": "ankola",
       "name": "Ankola",
       "state": "Karnataka",
@@ -11979,26 +12009,6 @@
       "pop": 8096,
       "tier": 3,
       "releasedAt": "2026-09-26T11:53:38.887Z"
-    },
-    {
-      "slug": "dari",
-      "name": "Dari",
-      "state": "Jharkhand",
-      "lat": 23.7219,
-      "lon": 85.38427,
-      "pop": 6405,
-      "tier": 3,
-      "releasedAt": "2026-10-14T08:56:11.033Z"
-    },
-    {
-      "slug": "kasauli",
-      "name": "Kasauli",
-      "state": "Himachal Pradesh",
-      "lat": 30.89856,
-      "lon": 76.96587,
-      "pop": null,
-      "tier": 3,
-      "releasedAt": "2026-12-17T10:16:41.418Z"
     }
   ]
 }
