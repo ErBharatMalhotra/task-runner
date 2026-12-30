@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T08:19:28.233Z",
-  "count": 1202,
+  "generatedAt": "2026-12-30T11:03:34.801Z",
+  "count": 1205,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -1686,6 +1686,11 @@
       "name": "Dongargarh",
       "url": "https://bharatdn.com/city/dongargarh/",
       "population": 37372
+    },
+    "duliajan": {
+      "name": "Duliajan",
+      "url": "https://bharatdn.com/city/duliajan/",
+      "population": 28626
     },
     "dum-dum": {
       "name": "Dum Dum",
@@ -4267,6 +4272,11 @@
       "url": "https://bharatdn.com/city/panipat/",
       "population": 442274
     },
+    "panjim": {
+      "name": "Panjim",
+      "url": "https://bharatdn.com/city/panjim/",
+      "population": 70991
+    },
     "panruti": {
       "name": "Panruti",
       "url": "https://bharatdn.com/city/panruti/",
@@ -5641,6 +5651,11 @@
       "name": "Tonk",
       "url": "https://bharatdn.com/city/tonk-india/",
       "population": 165363
+    },
+    "trimbak": {
+      "name": "Trimbak",
+      "url": "https://bharatdn.com/city/trimbak/",
+      "population": 12056
     },
     "tumakuru": {
       "name": "Tumakuru",

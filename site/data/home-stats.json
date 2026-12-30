@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T08:19:28.410Z",
-  "cityGuides": 1202,
+  "generatedAt": "2026-12-30T11:03:34.973Z",
+  "cityGuides": 1205,
   "stateHubs": 34,
   "hubs": [
     {
@@ -132,8 +132,12 @@
   ],
   "activity": [
     {
-      "at": "2026-12-30T08:19:28.375Z",
+      "at": "2026-12-30T11:03:34.937Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
+    },
+    {
+      "at": "2026-12-30T00:00:00.000Z",
+      "title": "3 city guides published — trimbak, duliajan, panjim"
     },
     {
       "at": "2026-12-29T00:00:00.000Z",
@@ -150,24 +154,20 @@
     {
       "at": "2026-12-26T00:00:00.000Z",
       "title": "3 city guides published — pauri, bagru, baihar"
-    },
-    {
-      "at": "2026-12-25T00:00:00.000Z",
-      "title": "3 city guides published — chopda, digboi, badvel"
     }
   ],
   "digest": [
     {
       "tag": "Network",
       "tone": "red",
-      "title": "3 new city guides — Walajapet, Pali Madhya Pradesh, Periyakulam",
+      "title": "3 new city guides — Trimbak, Duliajan, Panjim",
       "desc": "21 published in the last 7 days, each live-verified.",
-      "time": "yesterday"
+      "time": "today"
     },
     {
       "tag": "Coverage",
       "tone": "blue",
-      "title": "1202 city guides · 34 state hubs live",
+      "title": "1205 city guides · 34 state hubs live",
       "desc": "18 portals on one backbone — news, jobs, exam prep, tools and coaching.",
       "time": "daily"
     },

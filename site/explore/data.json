@@ -12874,5 +12874,41 @@
     "pin": "632501",
     "lat": 12.9251,
     "lon": 79.36626
+  },
+  {
+    "slug": "panjim",
+    "name": "Panjim",
+    "nameHi": "",
+    "state": "Goa",
+    "district": "North Goa",
+    "population": 70991,
+    "literacy": 88.7,
+    "pin": "403001",
+    "lat": 15.49574,
+    "lon": 73.82624
+  },
+  {
+    "slug": "duliajan",
+    "name": "Duliajan",
+    "nameHi": "",
+    "state": "Assam",
+    "district": "Dibrugarh",
+    "population": 28626,
+    "literacy": 88.5,
+    "pin": "786602",
+    "lat": 27.36035,
+    "lon": 95.31806
+  },
+  {
+    "slug": "trimbak",
+    "name": "Trimbak",
+    "nameHi": "",
+    "state": "Maharashtra",
+    "district": "Nashik",
+    "population": 12056,
+    "literacy": 89.61,
+    "pin": "422401",
+    "lat": 19.93268,
+    "lon": 73.52907
   }
 ]

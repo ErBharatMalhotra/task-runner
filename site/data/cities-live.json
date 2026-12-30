@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-30T08:19:27.802Z",
-  "count": 1202,
+  "generatedAt": "2026-12-30T11:03:34.393Z",
+  "count": 1205,
   "shown": 1200,
   "latest": {
-    "slug": "walajapet",
-    "name": "Walajapet",
-    "lat": 12.9251,
-    "lon": 79.36626,
-    "at": "2026-12-29T11:28:07.117Z"
+    "slug": "trimbak",
+    "name": "Trimbak",
+    "lat": 19.93268,
+    "lon": 73.52907,
+    "at": "2026-12-30T11:03:33.257Z"
   },
   "cities": [
     {
@@ -9561,6 +9561,16 @@
       "releasedAt": "2026-11-26T12:58:49.599Z"
     },
     {
+      "slug": "panjim",
+      "name": "Panjim",
+      "state": "Goa",
+      "lat": 15.49574,
+      "lon": 73.82624,
+      "pop": 70991,
+      "tier": 3,
+      "releasedAt": "2026-12-30T11:03:33.073Z"
+    },
+    {
       "slug": "beypore",
       "name": "Beypore",
       "state": "Kerala",
@@ -11421,6 +11431,16 @@
       "releasedAt": "2026-12-14T19:51:27.150Z"
     },
     {
+      "slug": "duliajan",
+      "name": "Duliajan",
+      "state": "Assam",
+      "lat": 27.36035,
+      "lon": 95.31806,
+      "pop": 28626,
+      "tier": 3,
+      "releasedAt": "2026-12-30T11:03:33.160Z"
+    },
+    {
       "slug": "mavelikkara",
       "name": "Mavelikkara",
       "state": "Kerala",
@@ -11941,6 +11961,16 @@
       "releasedAt": "2026-12-13T18:11:13.494Z"
     },
     {
+      "slug": "trimbak",
+      "name": "Trimbak",
+      "state": "Maharashtra",
+      "lat": 19.93268,
+      "lon": 73.52907,
+      "pop": 12056,
+      "tier": 3,
+      "releasedAt": "2026-12-30T11:03:33.257Z"
+    },
+    {
       "slug": "yercaud",
       "name": "Yercaud",
       "state": "Tamil Nadu",
@@ -11979,36 +12009,6 @@
       "pop": 11060,
       "tier": 3,
       "releasedAt": "2026-10-23T08:44:52.783Z"
-    },
-    {
-      "slug": "sitapur-chhattisgarh",
-      "name": "Sitapur",
-      "state": "Chhattisgarh",
-      "lat": 22.78072,
-      "lon": 83.49545,
-      "pop": 9361,
-      "tier": 3,
-      "releasedAt": "2026-12-15T23:36:55.064Z"
-    },
-    {
-      "slug": "puttaparthi",
-      "name": "Puttaparthi",
-      "state": "Andhra Pradesh",
-      "lat": 14.1652,
-      "lon": 77.8117,
-      "pop": 9000,
-      "tier": 3,
-      "releasedAt": "2026-12-12T18:43:58.344Z"
-    },
-    {
-      "slug": "manali",
-      "name": "Manali",
-      "state": "Himachal Pradesh",
-      "lat": 32.2396,
-      "lon": 77.1887,
-      "pop": 8096,
-      "tier": 3,
-      "releasedAt": "2026-09-26T11:53:38.887Z"
     }
   ]
 }
