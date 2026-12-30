@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T23:25:46.867Z",
+  "generatedAt": "2026-12-30T03:04:44.670Z",
   "cityGuides": 1202,
   "stateHubs": 34,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-29T23:25:46.831Z",
+      "at": "2026-12-30T03:04:44.623Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -162,7 +162,7 @@
       "tone": "red",
       "title": "3 new city guides — Walajapet, Pali Madhya Pradesh, Periyakulam",
       "desc": "21 published in the last 7 days, each live-verified.",
-      "time": "today"
+      "time": "yesterday"
     },
     {
       "tag": "Coverage",
