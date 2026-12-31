@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:54:32.904Z",
+  "generatedAt": "2026-12-31T23:25:44.575Z",
   "cityGuides": 1208,
   "stateHubs": 34,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2026-12-31T19:54:32.870Z",
+      "at": "2026-12-31T23:25:44.540Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -162,7 +162,7 @@
       "tone": "red",
       "title": "3 new city guides — Attibele, Lunglei, Gadhinglaj",
       "desc": "21 published in the last 7 days, each live-verified.",
-      "time": "today"
+      "time": "yesterday"
     },
     {
       "tag": "Coverage",
