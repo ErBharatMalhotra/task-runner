@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T09:12:47.260Z",
-  "count": 1205,
+  "generatedAt": "2026-12-31T11:24:49.142Z",
+  "count": 1208,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -361,6 +361,11 @@
       "name": "Ashoknagar Kalyangarh",
       "url": "https://bharatdn.com/city/ashoknagar-kalyangarh/",
       "population": 111475
+    },
+    "attibele": {
+      "name": "Attibele",
+      "url": "https://bharatdn.com/city/attibele/",
+      "population": 20532
     },
     "attingal": {
       "name": "Attingal",
@@ -1862,6 +1867,11 @@
       "url": "https://bharatdn.com/city/gadag-betageri-india/",
       "population": 172813
     },
+    "gadhinglaj": {
+      "name": "Gadhinglaj",
+      "url": "https://bharatdn.com/city/gadhinglaj/",
+      "population": 27185
+    },
     "gajraula": {
       "name": "Gajraula",
       "url": "https://bharatdn.com/city/gajraula/",
@@ -3301,6 +3311,11 @@
       "name": "Ludhiana",
       "url": "https://bharatdn.com/city/ludhiana/",
       "population": 1618879
+    },
+    "lunglei": {
+      "name": "Lunglei",
+      "url": "https://bharatdn.com/city/lunglei/",
+      "population": 57011
     },
     "machilipatnam": {
       "name": "Machilipatnam",

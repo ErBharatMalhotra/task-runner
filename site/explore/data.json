@@ -12910,5 +12910,41 @@
     "pin": "422401",
     "lat": 19.93268,
     "lon": 73.52907
+  },
+  {
+    "slug": "gadhinglaj",
+    "name": "Gadhinglaj",
+    "nameHi": "",
+    "state": "Maharashtra",
+    "district": "Kolhapur",
+    "population": 27185,
+    "literacy": 89.36,
+    "pin": "416502",
+    "lat": 16.22291,
+    "lon": 74.3501
+  },
+  {
+    "slug": "lunglei",
+    "name": "Lunglei",
+    "nameHi": "",
+    "state": "Mizoram",
+    "district": "Lunglei",
+    "population": 57011,
+    "literacy": 98.27,
+    "pin": "798601",
+    "lat": 22.89247,
+    "lon": 92.74218
+  },
+  {
+    "slug": "attibele",
+    "name": "Attibele",
+    "nameHi": "",
+    "state": "Karnataka",
+    "district": "Bengaluru Urban",
+    "population": 20532,
+    "literacy": 84,
+    "pin": "560099",
+    "lat": 12.77809,
+    "lon": 77.77259
   }
 ]
