@@ -12946,5 +12946,41 @@
     "pin": "560099",
     "lat": 12.77809,
     "lon": 77.77259
+  },
+  {
+    "slug": "bidadi",
+    "name": "Bidadi",
+    "nameHi": "",
+    "state": "Karnataka",
+    "district": "Ramanagara",
+    "population": 9917,
+    "literacy": 87.8,
+    "pin": "562109",
+    "lat": 12.7993,
+    "lon": 77.38655
+  },
+  {
+    "slug": "mandideep",
+    "name": "Mandideep",
+    "nameHi": "",
+    "state": "Madhya Pradesh",
+    "district": "Raisen",
+    "population": 59654,
+    "literacy": 83.76,
+    "pin": "462046",
+    "lat": 23.08166,
+    "lon": 77.53328
+  },
+  {
+    "slug": "borsad",
+    "name": "Borsad",
+    "nameHi": "",
+    "state": "Gujarat",
+    "district": "Anand",
+    "population": 63377,
+    "literacy": 88.05,
+    "pin": "388540",
+    "lat": 22.40788,
+    "lon": 72.89817
   }
 ]

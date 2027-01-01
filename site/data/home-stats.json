@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T08:49:30.057Z",
-  "cityGuides": 1208,
+  "generatedAt": "2027-01-01T11:37:40.176Z",
+  "cityGuides": 1211,
   "stateHubs": 34,
   "hubs": [
     {
@@ -132,8 +132,12 @@
   ],
   "activity": [
     {
-      "at": "2027-01-01T08:49:30.018Z",
+      "at": "2027-01-01T11:37:40.135Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
+    },
+    {
+      "at": "2027-01-01T00:00:00.000Z",
+      "title": "3 city guides published — borsad, mandideep, bidadi"
     },
     {
       "at": "2026-12-31T00:00:00.000Z",
@@ -150,24 +154,20 @@
     {
       "at": "2026-12-28T00:00:00.000Z",
       "title": "3 city guides published — ponneri, peddapalli, jigani"
-    },
-    {
-      "at": "2026-12-27T00:00:00.000Z",
-      "title": "3 city guides published — hodal, siruguppa, avinashi"
     }
   ],
   "digest": [
     {
       "tag": "Network",
       "tone": "red",
-      "title": "3 new city guides — Attibele, Lunglei, Gadhinglaj",
+      "title": "3 new city guides — Borsad, Mandideep, Bidadi",
       "desc": "21 published in the last 7 days, each live-verified.",
-      "time": "yesterday"
+      "time": "today"
     },
     {
       "tag": "Coverage",
       "tone": "blue",
-      "title": "1208 city guides · 34 state hubs live",
+      "title": "1211 city guides · 34 state hubs live",
       "desc": "18 portals on one backbone — news, jobs, exam prep, tools and coaching.",
       "time": "daily"
     },

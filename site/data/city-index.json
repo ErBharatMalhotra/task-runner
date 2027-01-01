@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T08:49:29.876Z",
-  "count": 1208,
+  "generatedAt": "2027-01-01T11:37:39.988Z",
+  "count": 1211,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -1012,6 +1012,11 @@
       "url": "https://bharatdn.com/city/bhusawal/",
       "population": 187421
     },
+    "bidadi": {
+      "name": "Bidadi",
+      "url": "https://bharatdn.com/city/bidadi/",
+      "population": 9917
+    },
     "bidar": {
       "name": "Bidar",
       "url": "https://bharatdn.com/city/bidar/",
@@ -1101,6 +1106,11 @@
       "name": "Borivali",
       "url": "https://bharatdn.com/city/borivali/",
       "population": 609617
+    },
+    "borsad": {
+      "name": "Borsad",
+      "url": "https://bharatdn.com/city/borsad/",
+      "population": 63377
     },
     "botad": {
       "name": "Botad",
@@ -3516,6 +3526,11 @@
       "name": "Mandapeta",
       "url": "https://bharatdn.com/city/mandapeta/",
       "population": 56063
+    },
+    "mandideep": {
+      "name": "Mandideep",
+      "url": "https://bharatdn.com/city/mandideep/",
+      "population": 59654
     },
     "mandoli": {
       "name": "Mandoli",
