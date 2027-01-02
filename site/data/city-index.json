@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T08:09:23.618Z",
-  "count": 1211,
+  "generatedAt": "2027-01-02T10:41:40.788Z",
+  "count": 1214,
   "cities": {
     "abohar": {
       "name": "Abohar",
@@ -11,6 +11,11 @@
       "name": "Achalpur",
       "url": "https://bharatdn.com/city/achalpur/",
       "population": 112311
+    },
+    "addanki": {
+      "name": "Addanki",
+      "url": "https://bharatdn.com/city/addanki/",
+      "population": 28547
     },
     "adilabad": {
       "name": "Adilabad",
@@ -3657,6 +3662,11 @@
       "url": "https://bharatdn.com/city/meerut-india/",
       "population": 1571434
     },
+    "mehkar": {
+      "name": "Mehkar",
+      "url": "https://bharatdn.com/city/mehkar/",
+      "population": 45248
+    },
     "mehsana": {
       "name": "Mehsana",
       "url": "https://bharatdn.com/city/mehsana/",
@@ -5941,6 +5951,11 @@
       "name": "Vijayawada",
       "url": "https://bharatdn.com/city/vijayawada-india/",
       "population": 1048240
+    },
+    "villupuram": {
+      "name": "Villupuram",
+      "url": "https://bharatdn.com/city/villupuram/",
+      "population": 97380
     },
     "vinukonda": {
       "name": "Vinukonda",

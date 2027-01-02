@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-02T08:09:23.319Z",
-  "count": 1211,
+  "generatedAt": "2027-01-02T10:41:40.242Z",
+  "count": 1214,
   "shown": 1200,
   "latest": {
-    "slug": "borsad",
-    "name": "Borsad",
-    "lat": 22.40788,
-    "lon": 72.89817,
-    "at": "2027-01-01T11:37:38.064Z"
+    "slug": "villupuram",
+    "name": "Villupuram",
+    "lat": 11.93975,
+    "lon": 79.49244,
+    "at": "2027-01-02T10:41:38.698Z"
   },
   "cities": [
     {
@@ -8571,6 +8571,16 @@
       "releasedAt": "2026-11-10T11:30:02.144Z"
     },
     {
+      "slug": "villupuram",
+      "name": "Villupuram",
+      "state": "Tamil Nadu",
+      "lat": 11.93975,
+      "lon": 79.49244,
+      "pop": 97380,
+      "tier": 3,
+      "releasedAt": "2027-01-02T10:41:38.698Z"
+    },
+    {
       "slug": "amalner",
       "name": "Amalner",
       "state": "Maharashtra",
@@ -10761,6 +10771,16 @@
       "releasedAt": "2026-12-18T09:56:11.523Z"
     },
     {
+      "slug": "mehkar",
+      "name": "Mehkar",
+      "state": "Maharashtra",
+      "lat": 20.1505,
+      "lon": 76.56841,
+      "pop": 45248,
+      "tier": 3,
+      "releasedAt": "2027-01-02T10:41:38.475Z"
+    },
+    {
       "slug": "sundergarh",
       "name": "Sundergarh",
       "state": "Odisha",
@@ -11471,6 +11491,16 @@
       "releasedAt": "2026-12-30T11:03:33.160Z"
     },
     {
+      "slug": "addanki",
+      "name": "Addanki",
+      "state": "Andhra Pradesh",
+      "lat": 15.81061,
+      "lon": 79.97338,
+      "pop": 28547,
+      "tier": 3,
+      "releasedAt": "2027-01-02T10:41:38.585Z"
+    },
+    {
       "slug": "mavelikkara",
       "name": "Mavelikkara",
       "state": "Kerala",
@@ -11979,36 +12009,6 @@
       "pop": 14847,
       "tier": 3,
       "releasedAt": "2026-12-21T10:59:51.010Z"
-    },
-    {
-      "slug": "moth",
-      "name": "Moth",
-      "state": "Uttar Pradesh",
-      "lat": 25.72595,
-      "lon": 78.95029,
-      "pop": null,
-      "tier": 3,
-      "releasedAt": "2026-10-06T10:37:29.635Z"
-    },
-    {
-      "slug": "ziro",
-      "name": "Ziro",
-      "state": "Arunachal Pradesh",
-      "lat": 27.59497,
-      "lon": 93.83854,
-      "pop": null,
-      "tier": 3,
-      "releasedAt": "2026-11-24T14:05:35.799Z"
-    },
-    {
-      "slug": "pachmarhi",
-      "name": "Pachmarhi",
-      "state": "Madhya Pradesh",
-      "lat": 22.46791,
-      "lon": 78.43312,
-      "pop": 12062,
-      "tier": 3,
-      "releasedAt": "2026-12-13T18:11:13.494Z"
     }
   ]
 }

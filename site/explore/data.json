@@ -8465,7 +8465,7 @@
     "nameHi": "",
     "state": "India",
     "district": "Amravati",
-    "population": 549370,
+    "population": null,
     "literacy": 82,
     "pin": "",
     "lat": 20.933333333,
@@ -12982,5 +12982,41 @@
     "pin": "388540",
     "lat": 22.40788,
     "lon": 72.89817
+  },
+  {
+    "slug": "mehkar",
+    "name": "Mehkar",
+    "nameHi": "",
+    "state": "Maharashtra",
+    "district": "Buldhana",
+    "population": 45248,
+    "literacy": 82.5,
+    "pin": "443301",
+    "lat": 20.1505,
+    "lon": 76.56841
+  },
+  {
+    "slug": "addanki",
+    "name": "Addanki",
+    "nameHi": "",
+    "state": "Andhra Pradesh",
+    "district": "Bapatla",
+    "population": 28547,
+    "literacy": 68.4,
+    "pin": "523201",
+    "lat": 15.81061,
+    "lon": 79.97338
+  },
+  {
+    "slug": "villupuram",
+    "name": "Villupuram",
+    "nameHi": "",
+    "state": "Tamil Nadu",
+    "district": "Villupuram",
+    "population": 97380,
+    "literacy": 78,
+    "pin": "605601",
+    "lat": 11.93975,
+    "lon": 79.49244
   }
 ]
