@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:17:08.121Z",
+  "generatedAt": "2027-01-02T03:20:32.606Z",
   "cityGuides": 1211,
   "stateHubs": 34,
   "hubs": [
@@ -132,7 +132,7 @@
   ],
   "activity": [
     {
-      "at": "2027-01-01T22:17:08.087Z",
+      "at": "2027-01-02T03:20:32.563Z",
       "title": "pipeline run OK — 0 guides refreshed, 0 failures"
     },
     {
@@ -162,7 +162,7 @@
       "tone": "red",
       "title": "3 new city guides — Borsad, Mandideep, Bidadi",
       "desc": "21 published in the last 7 days, each live-verified.",
-      "time": "today"
+      "time": "yesterday"
     },
     {
       "tag": "Coverage",
