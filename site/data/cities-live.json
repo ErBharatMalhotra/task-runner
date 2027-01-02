@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:26:00.337Z",
+  "generatedAt": "2027-01-02T07:20:04.448Z",
   "count": 1211,
   "shown": 1200,
   "latest": {
@@ -1726,7 +1726,7 @@
       "state": "India",
       "lat": 20.933333333,
       "lon": 77.75,
-      "pop": 549370,
+      "pop": null,
       "tier": 2,
       "releasedAt": "2026-11-18T12:02:09.126Z"
     },
